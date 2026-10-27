@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-07",
+  "documents": [
+    {
+      "file": "ProPlay-Detailed-Research-Dossier.docx",
+      "bytes": 3698319,
+      "hyperlink_relationships": 93
+    },
+    {
+      "file": "ProPlay-F1-Beginner-Glossary.docx",
+      "bytes": 45036,
+      "hyperlink_relationships": 12
+    },
+    {
+      "file": "ProPlay-Private-Role-and-Negotiation.docx",
+      "bytes": 48425,
+      "hyperlink_relationships": 5
+    },
+    {
+      "file": "ProPlay-Client-Proposition-Draft.docx",
+      "bytes": 41067,
+      "hyperlink_relationships": 0
+    }
+  ]
+}

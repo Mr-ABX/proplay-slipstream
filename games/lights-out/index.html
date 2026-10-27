@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="An original Slipstream five-light reaction game. Play five rounds and compare your own local results.">
+<title>Lights Out — Slipstream Interactive</title>
+<style>
+:root{--canvas:#080a0e;--surface:#111419;--raised:#1b2028;--line:#2b3039;--red:#fb010b;--ink:#f4f5f7;--muted:#a7afbc;--good:#72dbc3;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--canvas);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 88% -15%,#70161c66,transparent 48%),var(--canvas)}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}button:disabled{cursor:default}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #ff8c92;outline-offset:5px}header,main,footer{max-width:1160px;margin:auto}header{padding:28px 28px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #ffffff0c}.brand{display:flex;align-items:center;gap:12px;font-family:Manrope,Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:.02em}.mark{width:46px;height:17px;fill:var(--red)}.header-link{font-size:12px;color:var(--muted)}main{padding:42px 28px 28px}.intro{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}.eyebrow{font-size:10px;letter-spacing:.18em;font-weight:700;color:#ff767e;margin:0 0 14px}.intro h1{font-family:Manrope,Inter,sans-serif;font-size:clamp(34px,5vw,58px);letter-spacing:-.045em;line-height:1.05;margin:0}.intro p{color:var(--muted);font-size:14px;line-height:1.6;max-width:410px;margin:12px 0 0}.local-tag{white-space:nowrap;font-size:11px;font-weight:600;display:flex;align-items:center;gap:8px;color:var(--muted)}.local-tag:before{content:"";width:6px;height:6px;background:var(--good);border-radius:50%}.layout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:22px;align-items:start}.arena{border:1px solid var(--line);border-radius:24px;background:linear-gradient(155deg,#191a20,#101318 48%,#0d1015);overflow:hidden;box-shadow:0 20px 70px #0003}.arena-top{padding:22px 24px;display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #ffffff0a;font-size:11px;font-weight:700;letter-spacing:.08em}.mode-label{color:var(--muted)}.pad{display:block;position:relative;width:100%;min-height:344px;border:0;padding:26px 28px 24px;color:var(--ink);background:radial-gradient(ellipse at 50% 10%,#fb010b0c,transparent 65%);touch-action:manipulation;user-select:none;-webkit-user-select:none}.pad:focus-visible{outline-offset:-7px}.lamp-rig{display:flex;justify-content:center;gap:clamp(7px,2vw,18px);padding:18px 10px 25px}.lamp-pod{width:clamp(40px,6.3vw,68px);height:clamp(66px,9vw,94px);padding:9px 7px;display:flex;flex-direction:column;justify-content:center;gap:8px;border-radius:14px;background:linear-gradient(145deg,#20252d,#11151b);border:1px solid #303741;box-shadow:0 8px 16px #0003}.lamp{display:block;aspect-ratio:1;border-radius:50%;background:#281116;border:1px solid #542329;box-shadow:inset 0 2px 6px #0009}.lamp-pod.lit .lamp{background:var(--red);border-color:#ff4f56;box-shadow:0 0 22px #fb010b40,inset 0 1px 3px #ffffff2a}.readout{font-family:"Chakra Petch",Manrope,Inter,sans-serif;font-size:clamp(40px,6vw,68px);letter-spacing:-.04em;font-weight:800;line-height:1.05;min-height:72px;display:flex;align-items:baseline;justify-content:center;gap:8px;margin-top:8px}.unit{font-family:Inter,sans-serif;font-size:16px;font-weight:600;letter-spacing:0;color:var(--muted)}.cue{font-family:Manrope,Inter,sans-serif;font-size:17px;font-weight:700;min-height:26px;margin:10px 0 0}.helper{font-size:12px;line-height:1.5;color:var(--muted);max-width:450px;margin:8px auto 0;min-height:36px}.pad[data-state=go]{background:radial-gradient(ellipse at center,#ffffff09,transparent 60%)}.pad[data-state=go] .readout{color:#fff}.pad[data-state=result] .readout,.pad[data-state=complete] .readout{color:var(--good)}.pad[data-outcome=false_start] .readout{color:#ff8b91}.controls{display:flex;gap:12px;padding:0 24px 24px;align-items:center;flex-wrap:wrap}.primary,.secondary{border:1px solid transparent;border-radius:12px;min-height:48px;padding:13px 22px;font-weight:700;font-size:13px}.primary{background:#d40009;color:#fff;min-width:200px}.primary:hover{background:#e10b15}.primary[hidden]{display:none}.secondary{background:#1c222b;border-color:#313946;color:var(--ink)}.secondary:hover{background:#252d38}.action-note{font-size:11px;color:var(--muted);line-height:1.5;max-width:200px}.summary-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);background:#0b0e13}.summary-stat{padding:20px 18px;border-right:1px solid var(--line)}.summary-stat:last-child{border:0}.summary-stat label{display:block;font-size:9px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:10px}.summary-stat strong{font-family:"Chakra Petch",Manrope,Inter,sans-serif;display:block;font-size:24px;font-weight:700}.summary-stat strong small{font-family:Inter,sans-serif;font-size:10px;font-weight:500;color:var(--muted);margin-left:3px}.rounds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;list-style:none;margin:18px 0 0;padding:0}.rounds li{border:1px solid var(--line);border-radius:12px;background:#111419;padding:12px 9px;min-height:70px}.rounds li.active{border-color:#915058}.rounds li span{display:block;font-size:9px;letter-spacing:.06em;color:var(--muted);margin-bottom:10px}.rounds strong{font-size:12px;white-space:nowrap}.rounds .false{color:#ff8b91}.rounds .valid{color:var(--good)}.side-card{padding:22px 20px;background:#101318;border:1px solid var(--line);border-radius:20px;margin-bottom:16px}.side-card h2{font-family:Manrope,Inter,sans-serif;font-size:15px;margin:0 0 16px}.how-list{list-style:none;padding:0;margin:0;counter-reset:steps}.how-list li{position:relative;padding:0 0 18px 29px;font-size:12px;line-height:1.6;color:var(--muted);counter-increment:steps}.how-list li:last-child{padding-bottom:0}.how-list li:before{content:counter(steps,decimal-leading-zero);position:absolute;left:0;font-size:10px;font-weight:700;color:#ff767e}.how-list strong{color:var(--ink);font-weight:600}.keys{display:flex;gap:7px;margin-top:20px;font-size:10px;color:var(--muted);align-items:center}.key{padding:5px 8px;border:1px solid #3b4551;border-bottom-width:3px;border-radius:6px;color:var(--ink);font-weight:700}.history-list{list-style:none;padding:0;margin:0;display:grid;gap:12px}.history-list li{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #ffffff09;padding-bottom:11px}.history-list li:last-child{border:0;padding-bottom:0}.history-list time{color:var(--muted);font-size:10px}.history-list strong{font-family:"Chakra Petch",Manrope,Inter,sans-serif;font-size:17px}.history-list small{font-size:9px;color:var(--muted)}.empty{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.text-button{background:none;color:#b9c0cb;border:0;padding:10px 0 0;font-size:11px;text-align:left;text-decoration:underline;text-underline-offset:4px;min-height:36px}.storage-note{font-size:10px;color:var(--muted);line-height:1.5;margin:14px 0 0}.fairness{margin-top:22px;padding:16px 20px;border:1px solid #2b3039;border-radius:14px;font-size:11px;line-height:1.7;color:var(--muted);background:#101318}.fairness strong{color:#d5dbe4}.toast{font-size:12px;line-height:1.6;min-height:20px;color:#ffb1b6;margin:12px 0 0}.footer{padding:10px 28px 28px;color:#77818f;font-size:10px;line-height:1.6;display:flex;justify-content:space-between;gap:20px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}[data-embed=true] header,[data-embed=true] .intro,[data-embed=true] .history-panel,[data-embed=true] .footer{display:none}[data-embed=true] main{padding:12px;max-width:1000px}[data-embed=true] .layout{grid-template-columns:1fr}[data-embed=true] .instructions-card{display:none}[data-embed=true] .pad{min-height:300px}[data-embed=true] .fairness{margin-top:14px}
+.layout>div,.sidebar,.pad{min-width:0}.lamp-pod{flex:0 1 68px;min-width:0}
+@media(max-width:760px){main{padding-top:30px}.layout{grid-template-columns:minmax(0,1fr)}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:16px}.side-card{margin:0}.intro{align-items:start}.local-tag{display:none}.pad{min-height:320px}.arena-top{padding:20px}.controls{padding:0 20px 22px}.rounds li{padding:11px 7px}.summary-stat{padding:18px 14px}}
+@media(max-width:480px){header{padding:20px}.header-link{font-size:10px}main{padding:28px 16px 20px}.intro h1{font-size:40px}.intro p{font-size:13px}.sidebar{grid-template-columns:1fr}.arena{border-radius:20px}.pad{padding:14px 14px 22px;min-height:310px}.lamp-rig{gap:8px}.lamp-pod{width:48px;height:76px;padding:8px 6px;gap:7px}.readout{font-size:56px}.cue{font-size:15px}.controls .primary{width:100%}.controls .secondary{flex:1}.action-note{max-width:none;width:100%;text-align:center}.summary-stat strong{font-size:22px}.summary-stat label{font-size:8px;line-height:1.5}.rounds{gap:5px}.rounds strong{font-size:10px}.fairness{padding:14px}.footer{padding:10px 20px 24px;display:block}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../../44-interactive-launch/index.html" aria-label="Slipstream home"><svg class="mark" aria-hidden="true" width="46" height="17" viewBox="0 0 46 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M33.8683 0.050293H37.5857C38.0545 0.050293 38.4564 0.21766 38.7913 0.552393L45.8242 7.88305C46.0586 8.11737 46.0586 8.35168 45.8242 8.58599L38.7411 15.2639C38.4062 15.5652 37.9876 15.7158 37.4852 15.7158H34.1697L41.7049 8.23452L33.8683 0.050293Z" fill="#FB010B"/>
+<path d="M1.11499 0.10042L30.6532 0C31.323 0 31.8756 0.217577 32.3109 0.65273L39.9969 7.98339C40.2313 8.2177 40.2313 8.45202 39.9969 8.68633L32.5119 15.2638C32.1435 15.5316 31.6579 15.6823 31.0551 15.7157L6.49014 16.2178L30.3015 12.7533C30.8039 12.6864 31.2393 12.4688 31.6076 12.1006L35.4757 8.33486L30.0504 3.11302C29.682 2.77829 29.2131 2.57745 28.6438 2.5105L1.11499 0.10042Z" fill="#FB010B"/>
+<path d="M0 4.13232H5.8775V5.5382H2.31081L2.76293 6.44198C2.24783 6.99324 1.92987 7.69947 1.8587 8.45039L0 4.13232Z" fill="#FB010B"/>
+<path d="M4.72214 11.965C6.16483 11.965 7.33436 10.7961 7.33436 9.35408C7.33436 7.91211 6.16483 6.74316 4.72214 6.74316C3.27946 6.74316 2.10992 7.91211 2.10992 9.35408C2.10992 10.7961 3.27946 11.965 4.72214 11.965Z" fill="#FB010B"/>
+<path d="M7.5353 8.24951C11.7048 8.24951 15.4724 8.34993 17.1302 8.75161C18.3358 9.05287 18.8382 9.75581 19.6419 10.3583C20.4457 10.8604 21.4504 11.1115 22.656 11.1617H7.18365C7.47317 10.7407 7.65638 10.256 7.71762 9.7488C7.77886 9.24166 7.7163 8.72723 7.5353 8.24951Z" fill="#FB010B"/>
+<path d="M6.27942 6.34146C9.09258 5.13642 11.8053 4.43348 15.1208 4.43348V4.08201H14.8194C14.4677 4.08201 14.4677 3.47949 14.8194 3.47949H16.3264C16.6781 3.47949 16.6781 4.08201 16.3264 4.08201H16.025V4.43348L16.6781 4.58411L16.9795 5.98999C18.8382 5.63852 20.0438 5.83936 21.5006 6.84356C22.3546 7.29545 23.6607 7.49629 25.1678 7.64692C24.7444 8.15408 24.5133 8.794 24.5147 9.45448H20.7471C20.5964 9.45448 20.5964 9.75574 20.8978 9.95658C21.6513 10.4085 22.9574 10.8102 24.2636 11.1616H22.656C20.9983 11.0612 19.8429 10.4587 19.0391 9.50469C18.2856 8.60091 17.4316 8.29965 15.4724 8.19923C12.81 8.0486 9.94657 8.0486 7.53529 8.09881C7.33589 7.38391 6.89134 6.76185 6.27942 6.34146ZM13.664 7.34566C15.3217 6.74314 16.8288 6.39167 17.9339 6.39167C18.9386 6.39167 19.6419 6.84356 20.1443 7.49629C19.3405 7.69713 16.5274 7.59671 13.664 7.34566Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FB010B"/>
+<path d="M27.2274 11.6136C28.4759 11.6136 29.488 10.602 29.488 9.35418C29.488 8.10632 28.4759 7.09473 27.2274 7.09473C25.9789 7.09473 24.9668 8.10632 24.9668 9.35418C24.9668 10.602 25.9789 11.6136 27.2274 11.6136Z" fill="#FB010B"/>
+<path d="M29.6387 8.2998L32.7532 9.50484L31.4974 11.1618H29.287C29.4763 10.9359 29.6288 10.6818 29.7391 10.4086H30.0908C30.4927 10.4086 30.4927 9.65548 29.9903 9.65548H29.9401C29.9546 9.1855 29.851 8.7194 29.6387 8.2998Z" fill="#FB010B"/>
+</svg><span>SLIPSTREAM</span></a>
+<a class="header-link" href="../../44-interactive-launch/index.html#interactive">← Back to Interactive</a>
+</header>
+<main>
+<section class="intro" aria-labelledby="title">
+<div><p class="eyebrow">SLIPSTREAM INTERACTIVE / ORIGINAL MINI GAME</p><h1 id="title">Lights Out.</h1><p>Five lights. One cue. Wait for the blackout, then react. Find your rhythm over five rounds.</p></div>
+<span class="local-tag">No sign-in. No leaderboard. Just your run.</span>
+</section>
+<div class="layout">
+<div>
+<section class="arena" aria-label="Reaction game">
+<div class="arena-top"><span id="round-label">ROUND 01 / 05</span><span class="mode-label">VISUAL REACTION</span></div>
+<button class="pad" id="pad" type="button" data-state="idle" aria-label="Reaction area. Wait for all five red lights to go out, then press." aria-describedby="game-help">
+<div class="lamp-rig" aria-hidden="true"><span class="lamp-pod"><i class="lamp"></i><i class="lamp"></i></span><span class="lamp-pod"><i class="lamp"></i><i class="lamp"></i></span><span class="lamp-pod"><i class="lamp"></i><i class="lamp"></i></span><span class="lamp-pod"><i class="lamp"></i><i class="lamp"></i></span><span class="lamp-pod"><i class="lamp"></i><i class="lamp"></i></span></div>
+<div class="readout"><span id="result-value">READY</span><span class="unit" id="result-unit" hidden>ms</span></div>
+<p class="cue" id="cue">Wait for the lights. Then make your move.</p>
+<p class="helper" id="game-help">Start a run below. Tap this area or press Space only when the red lights go out.</p>
+</button>
+<div class="controls"><button class="primary" id="primary" type="button">Start 5-round run</button><button class="secondary" id="restart" type="button" hidden>New run</button><span class="action-note" id="control-note">5 attempts · false starts count as an attempt</span></div>
+<div class="summary-strip" aria-label="Run statistics"><div class="summary-stat"><label>Run median / valid rounds</label><strong id="median">—</strong></div><div class="summary-stat"><label>Run best</label><strong id="run-best">—</strong></div><div class="summary-stat"><label>Best saved / this browser</label><strong id="saved-best">—</strong></div></div>
+</section>
+<ol class="rounds" id="rounds" aria-label="Five round results"></ol>
+<div class="fairness"><strong>A game, not a calibrated test.</strong> Timing begins in the animation frame that changes the lights. Display, browser and input delays affect the number. Compare on the same device and input; this does not measure real driving ability.</div>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+<div class="sr-only" id="status" role="status" aria-live="polite" aria-atomic="true"></div>
+</div>
+<aside class="sidebar">
+<section class="side-card instructions-card"><h2>The simple rule</h2><ol class="how-list"><li><strong>Get set.</strong> Five red light groups turn on in sequence.</li><li><strong>Hold.</strong> The final wait is random. Do not anticipate it.</li><li><strong>React.</strong> All red lights go out together. Tap or press Space.</li></ol><div class="keys"><span class="key">SPACE</span><span>or</span><span class="key">TAP</span><span>in the game area</span></div></section>
+<section class="side-card history-panel"><h2>Your recent runs</h2><ul class="history-list" id="history"></ul><p class="storage-note" id="storage-note">Stored only in this browser. Nothing is sent anywhere.</p><button class="text-button" id="clear" type="button">Clear saved results</button></section>
+</aside>
+</div>
+</main>
+<footer class="footer"><span>Original Slipstream mini game · no official affiliation is implied.</span><span>Leave the tab and the active round is cancelled.</span></footer>
+<script id="reaction-engine">
+(function(global){
+"use strict";
+var ACTIVE = ["countdown","armed","cuePending","go"];
+function summarize(rounds){
+  var values=rounds.filter(function(r){return r.kind==="valid" && Number.isFinite(r.ms);}).map(function(r){return r.ms;}).sort(function(a,b){return a-b;});
+  var n=values.length;
+  return {valid:n,falseStarts:rounds.filter(function(r){return r.kind==="false_start";}).length,best:n?values[0]:null,median:n?(n%2?values[(n-1)/2]:(values[n/2-1]+values[n/2])/2):null};
+}
+function ReactionEngine(options){
+  options=options||{};
+  this.now=options.now||function(){return performance.now();};
+  this.schedule=options.schedule||function(fn,delay){return setTimeout(fn,delay);};
+  this.cancelSchedule=options.cancelSchedule||function(id){clearTimeout(id);};
+  this.frame=options.frame||function(fn){return requestAnimationFrame(fn);};
+  this.cancelFrame=options.cancelFrame||function(id){cancelAnimationFrame(id);};
+  this.random=options.random||Math.random;
+  this.onChange=options.onChange||function(){};
+  this.stageMs=options.stageMs||500;
+  this.minHoldMs=options.minHoldMs||1200;
+  this.holdRangeMs=options.holdRangeMs||2600;
+  this.maxGoMs=options.maxGoMs||10000;
+  this.state="idle";this.lights=0;this.results=[];this.sessionId=0;this.goAt=null;this.message="";
+  this.generation=0;this.timers=new Set();this.frames=new Set();
+}
+ReactionEngine.prototype.snapshot=function(){
+  return {state:this.state,lights:this.lights,results:this.results.map(function(r){return Object.assign({},r);}),round:Math.min(this.results.length+1,5),summary:summarize(this.results),last:this.results.length?Object.assign({},this.results[this.results.length-1]):null,message:this.message,sessionId:this.sessionId};
+};
+ReactionEngine.prototype.emit=function(){this.onChange(this.snapshot());};
+ReactionEngine.prototype.active=function(){return ACTIVE.indexOf(this.state)!==-1;};
+ReactionEngine.prototype.clear=function(){
+  this.generation++;
+  this.timers.forEach(this.cancelSchedule);this.frames.forEach(this.cancelFrame);
+  this.timers.clear();this.frames.clear();this.goAt=null;
+};
+ReactionEngine.prototype.queue=function(delay,fn){
+  var self=this,token=this.generation,id;
+  id=this.schedule(function(){self.timers.delete(id);if(token===self.generation)fn();},delay);
+  this.timers.add(id);
+};
+ReactionEngine.prototype.queueFrame=function(fn){
+  var self=this,token=this.generation,id;
+  id=this.frame(function(timestamp){self.frames.delete(id);if(token===self.generation)fn(timestamp);});
+  this.frames.add(id);
+};
+ReactionEngine.prototype.startSession=function(){
+  this.clear();this.state="idle";this.lights=0;this.results=[];this.sessionId++;this.message="";return this.startRound();
+};
+ReactionEngine.prototype.startRound=function(){
+  if(this.active()||this.results.length>=5)return false;
+  this.clear();this.state="countdown";this.lights=1;this.message="";this.emit();
+  var self=this;
+  function addLight(){
+    self.lights++;
+    if(self.lights<5){self.emit();self.queue(self.stageMs,addLight);}
+    else{
+      self.state="armed";self.emit();
+      var r=Number(self.random());if(!Number.isFinite(r))r=0;
+      r=Math.min(Math.max(r,0),0.999999999);
+      self.queue(self.minHoldMs+r*self.holdRangeMs,function(){
+        self.state="cuePending";self.emit();
+        self.queueFrame(function(){
+          self.state="go";self.lights=0;self.goAt=self.now();self.emit();
+          self.queue(self.maxGoMs,function(){self.cancel("No response was recorded. Restart this round when ready.");});
+        });
+      });
+    }
+  }
+  this.queue(this.stageMs,addLight);
+  return true;
+};
+ReactionEngine.prototype.react=function(){
+  if(this.state==="countdown"||this.state==="armed"||this.state==="cuePending"){
+    this.finish({kind:"false_start"});return true;
+  }
+  if(this.state==="go"&&this.goAt!==null){
+    var ms=this.now()-this.goAt;
+    if(!Number.isFinite(ms)||ms<0){this.cancel("The browser clock changed. Restart this round.");return false;}
+    if(ms>this.maxGoMs){this.cancel("No response was recorded. Restart this round when ready.");return false;}
+    this.finish({kind:"valid",ms:ms});return true;
+  }
+  return false;
+};
+ReactionEngine.prototype.finish=function(outcome){
+  if(!this.active())return false;
+  this.clear();this.lights=0;this.results.push(outcome);this.state=this.results.length===5?"complete":"result";this.message="";this.emit();return true;
+};
+ReactionEngine.prototype.nextRound=function(){
+  if(this.state!=="result"&&this.state!=="cancelled")return false;
+  return this.startRound();
+};
+ReactionEngine.prototype.cancel=function(message){
+  if(!this.active())return false;
+  this.clear();this.lights=0;this.state="cancelled";this.message=message||"Round cancelled. No result was saved.";this.emit();return true;
+};
+ReactionEngine.summarize=summarize;
+global.SlipstreamReactionEngine=ReactionEngine;
+})(globalThis);
+</script>
+<script>
+(function(){
+"use strict";
+var embed=window.SLIPSTREAM_EMBED===true||new URLSearchParams(location.search).get("embed")==="1";
+if(embed)document.body.dataset.embed="true";
+var byId=function(id){return document.getElementById(id);};
+var pad=byId("pad"),primary=byId("primary"),restart=byId("restart"),historyNode=byId("history"),status=byId("status"),toast=byId("toast");
+var lampPods=Array.from(document.querySelectorAll(".lamp-pod"));
+var storageKey="slipstream.lights-out.v1",history=[],storageAvailable=true,savedSession=-1,lastAnnouncement="",pressedPointers=new Set();
+function cleanRun(run){
+  if(!run||typeof run!=="object"||!Array.isArray(run.rounds)||run.rounds.length!==5)return null;
+  var rounds=run.rounds.map(function(r){return r&&r.kind==="valid"&&Number.isFinite(r.ms)&&r.ms>=0&&r.ms<=10000?{kind:"valid",ms:r.ms}:r&&r.kind==="false_start"?{kind:"false_start"}:null;});
+  if(rounds.some(function(r){return r===null;}))return null;
+  var at=typeof run.at==="string"&&Number.isFinite(Date.parse(run.at))?run.at:null;
+  if(!at)return null;
+  return {at:at,rounds:rounds};
+}
+try{
+  var parsed=JSON.parse(localStorage.getItem(storageKey)||"null");
+  if(parsed&&parsed.version===1&&Array.isArray(parsed.runs))history=parsed.runs.map(cleanRun).filter(Boolean).slice(0,20);
+}catch(e){storageAvailable=false;}
+function persist(){
+  try{localStorage.setItem(storageKey,JSON.stringify({version:1,runs:history.slice(0,20)}));storageAvailable=true;}
+  catch(e){storageAvailable=false;toast.textContent="Browser storage is unavailable. This run is kept in memory only.";}
+}
+function pretty(ms){return ms===null?"—":String(Math.round(ms));}
+function summaryHTML(ms){return ms===null?"—":pretty(ms)+"<small>ms</small>";}
+function paintHistory(){
+  historyNode.textContent="";
+  if(!history.length){var empty=document.createElement("li");empty.className="empty";empty.textContent="Finish a five-round run to start your local history.";historyNode.appendChild(empty);}
+  history.slice(0,4).forEach(function(run){
+    var s=SlipstreamReactionEngine.summarize(run.rounds),li=document.createElement("li"),left=document.createElement("div"),time=document.createElement("time"),small=document.createElement("small"),strong=document.createElement("strong");
+    time.dateTime=run.at;time.textContent=new Date(run.at).toLocaleString(undefined,{month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"});
+    small.textContent=s.valid+" clean / 5 attempts";small.style.display="block";small.style.marginTop="5px";left.append(time,small);
+    strong.textContent=s.median===null?"No clean starts":pretty(s.median)+" ms";li.append(left,strong);historyNode.appendChild(li);
+  });
+  var all=history.reduce(function(a,r){return a.concat(r.rounds);},[]),best=SlipstreamReactionEngine.summarize(all).best;
+  byId("saved-best").innerHTML=summaryHTML(best);
+  byId("storage-note").textContent=storageAvailable?"Stored only in this browser. Nothing is sent anywhere.":"Storage unavailable. Results last only until this page closes.";
+}
+function announce(text){if(text!==lastAnnouncement){status.textContent=text;lastAnnouncement=text;}}
+function render(s){
+  lampPods.forEach(function(p,i){p.classList.toggle("lit",i<s.lights);});
+  pad.dataset.state=s.state;pad.dataset.outcome=s.last?s.last.kind:"";
+  byId("round-label").textContent=(s.state==="complete"?"RUN COMPLETE":"ROUND "+String(s.round).padStart(2,"0")+" / 05");
+  var value="READY",unit=false,cue="Wait for the lights. Then make your move.",help="Start a run below. Tap this area or press Space only when the red lights go out.";
+  if(s.state==="countdown"){value="HOLD";cue="Wait for all five lights.";help="Red lights mean hold. The final delay is random.";}
+  if(s.state==="armed"||s.state==="cuePending"){value="HOLD";cue="Five red. Stay ready.";help="Do not move until all the red lights go out.";}
+  if(s.state==="go"){value="GO";cue="Lights out. React now.";help="Tap this area or press Space.";}
+  if(s.state==="result"){
+    if(s.last.kind==="false_start"){value="TOO SOON";cue="That was a false start.";help="This attempt counts. Wait for the blackout in the next round.";}
+    else{value=pretty(s.last.ms);unit=true;cue="Clean start.";help=s.last.ms<80?"A very short response can reflect anticipation or device timing. Keep the same input for your next round.":"Keep the same device and input for a fairer personal comparison.";}
+  }
+  if(s.state==="complete"){value=s.summary.median===null?"FINISHED":pretty(s.summary.median);unit=s.summary.median!==null;cue="Five attempts. One personal benchmark.";help=s.summary.valid+" clean start"+(s.summary.valid===1?"":"s")+" · "+s.summary.falseStarts+" false start"+(s.summary.falseStarts===1?"":"s")+". The number above is the median of valid rounds.";}
+  if(s.state==="cancelled"){value="PAUSED";cue="Round cancelled, no score recorded.";help=s.message;}
+  byId("result-value").textContent=value;byId("result-unit").hidden=!unit;byId("cue").textContent=cue;byId("game-help").textContent=help;
+  byId("median").innerHTML=summaryHTML(s.summary.median);byId("run-best").innerHTML=summaryHTML(s.summary.best);
+  primary.hidden=["countdown","armed","cuePending","go"].indexOf(s.state)!==-1;
+  primary.textContent=s.state==="complete"?"Play another 5 rounds":s.state==="result"?"Next round →":s.state==="cancelled"?"Restart this round":"Start 5-round run";
+  restart.hidden=s.state==="idle"||s.state==="complete";
+  byId("control-note").textContent=s.state==="complete"?"Median uses clean starts only.":"5 attempts · false starts count as an attempt";
+  var rounds=byId("rounds");rounds.textContent="";
+  for(var i=0;i<5;i++){var li=document.createElement("li"),label=document.createElement("span"),strong=document.createElement("strong"),r=s.results[i];label.textContent="ROUND "+String(i+1).padStart(2,"0");strong.textContent=r?(r.kind==="valid"?pretty(r.ms)+" ms":"Early"):"—";if(r)strong.className=r.kind==="valid"?"valid":"false";if(!r&&i===s.results.length&&s.state!=="idle"&&s.state!=="complete")li.className="active";li.append(label,strong);rounds.appendChild(li);}
+  if(s.state==="complete"&&savedSession!==s.sessionId){savedSession=s.sessionId;history.unshift({at:new Date().toISOString(),rounds:s.results});history=history.slice(0,20);persist();paintHistory();}
+  var stateText=s.state==="countdown"?"Red lights: "+s.lights+" of 5. Hold.":s.state==="armed"?"All five red lights are on. Wait.":s.state==="cuePending"?null:cue+" "+(unit?value+" milliseconds. ":"")+help;
+  if(stateText)announce(stateText);
+}
+function random(){try{var n=new Uint32Array(1);crypto.getRandomValues(n);return n[0]/4294967296;}catch(e){return Math.random();}}
+var engine=new SlipstreamReactionEngine({random:random,onChange:render});
+window.slipstreamReactionGame=engine;
+function startOrNext(){
+  toast.textContent="";
+  if(engine.active())return;
+  var s=engine.snapshot();if(s.state==="result"||s.state==="cancelled")engine.nextRound();else engine.startSession();
+  pad.focus({preventScroll:true});
+}
+primary.addEventListener("click",startOrNext);
+restart.addEventListener("click",function(){
+  if(!confirm("Start a new run? The current unfinished run will be discarded. Saved browser history stays."))return;
+  toast.textContent="";engine.startSession();
+});
+pad.addEventListener("pointerdown",function(e){
+  if(!e.isPrimary||e.button!==0)return;
+  e.preventDefault();
+  if(pressedPointers.has(e.pointerId))return;
+  pressedPointers.add(e.pointerId);
+  if(engine.state==="idle"||engine.state==="complete")startOrNext();else engine.react();
+});
+window.addEventListener("pointerup",function(e){pressedPointers.delete(e.pointerId);});
+window.addEventListener("pointercancel",function(e){pressedPointers.delete(e.pointerId);});
+pad.addEventListener("click",function(e){if(e.detail===0){if(engine.state==="idle"||engine.state==="complete")startOrNext();else engine.react();}});
+document.addEventListener("keydown",function(e){
+  if(e.code!=="Space"||e.repeat)return;
+  var t=e.target;
+  if(t&&t!==pad&&t.closest&&t.closest("button,a,input,textarea,select,summary"))return;
+  e.preventDefault();if(engine.state==="idle"||engine.state==="complete")startOrNext();else if(engine.state==="result"||engine.state==="cancelled")engine.nextRound();else engine.react();
+});
+function cancelForVisibility(){pressedPointers.clear();engine.cancel("You left the active game. Restart this round when ready.");}
+document.addEventListener("visibilitychange",function(){if(document.hidden)cancelForVisibility();});
+window.addEventListener("blur",cancelForVisibility);
+window.addEventListener("pagehide",cancelForVisibility);
+byId("clear").addEventListener("click",function(){
+  if(!confirm("Delete the reaction runs saved in this browser? This only affects this device/browser. Nothing is stored on a server."))return;
+  history=[];
+  try{localStorage.removeItem(storageKey);storageAvailable=true;toast.textContent="Saved runs cleared from this browser.";}
+  catch(e){storageAvailable=false;toast.textContent="Current history view cleared. Browser storage is unavailable, so previously saved data could not be removed.";}
+  paintHistory();
+});
+paintHistory();render(engine.snapshot());
+})();
+</script>
+</body></html>
