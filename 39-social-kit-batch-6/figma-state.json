@@ -1,0 +1,1665 @@
+{
+  "date": "2026-10-24",
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "fileVerifiedBy": "Figwright routed session",
+  "fileKey": null,
+  "pageId": "0:1",
+  "pageName": "Final Designs/Systems",
+  "sections": [
+    {
+      "key": "guideSection",
+      "nodeId": "72:8458",
+      "name": "18 / SOCIAL KIT — Research, styles & how to use",
+      "x": 22000,
+      "y": -10930,
+      "width": 5000,
+      "height": 2200
+    },
+    {
+      "key": "portraitSection",
+      "nodeId": "72:8459",
+      "name": "19 / SOCIAL KIT — Portrait · 1080 × 1350",
+      "x": 22000,
+      "y": -8200,
+      "width": 5080,
+      "height": 3200
+    },
+    {
+      "key": "squareSection",
+      "nodeId": "72:8460",
+      "name": "20 / SOCIAL KIT — Square · 1080 × 1080",
+      "x": 22000,
+      "y": -4500,
+      "width": 5080,
+      "height": 2660
+    },
+    {
+      "key": "verticalSection",
+      "nodeId": "72:8461",
+      "name": "21 / SOCIAL KIT — Story & Reel covers · 1080 × 1920",
+      "x": 27600,
+      "y": -10930,
+      "width": 5080,
+      "height": 4420
+    }
+  ],
+  "masterComponents": [
+    {
+      "key": "p1",
+      "nodeId": "72:9194",
+      "oldFrameId": "72:8501",
+      "family": "Weekend guide",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Weekend guide"
+    },
+    {
+      "key": "p2",
+      "nodeId": "72:9195",
+      "oldFrameId": "72:8502",
+      "family": "News update",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "News update"
+    },
+    {
+      "key": "p3",
+      "nodeId": "72:9196",
+      "oldFrameId": "72:8503",
+      "family": "Result summary",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Result summary"
+    },
+    {
+      "key": "p4",
+      "nodeId": "72:9197",
+      "oldFrameId": "72:8504",
+      "family": "Driver spotlight",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Driver spotlight"
+    },
+    {
+      "key": "p5",
+      "nodeId": "72:9198",
+      "oldFrameId": "72:8505",
+      "family": "Carousel cover",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Carousel cover"
+    },
+    {
+      "key": "p6",
+      "nodeId": "72:9199",
+      "oldFrameId": "72:8506",
+      "family": "Explainer slide",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Explainer slide"
+    },
+    {
+      "key": "p7",
+      "nodeId": "72:9200",
+      "oldFrameId": "72:8507",
+      "family": "Closing CTA",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Closing CTA"
+    },
+    {
+      "key": "p8",
+      "nodeId": "72:9201",
+      "oldFrameId": "72:8508",
+      "family": "Reel cover / product",
+      "format": "p",
+      "width": 1080,
+      "height": 1350,
+      "title": "Reel cover / product"
+    },
+    {
+      "key": "s1",
+      "nodeId": "72:9202",
+      "oldFrameId": "72:8511",
+      "family": "Weekend guide",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Weekend guide"
+    },
+    {
+      "key": "s2",
+      "nodeId": "72:9203",
+      "oldFrameId": "72:8512",
+      "family": "News update",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "News update"
+    },
+    {
+      "key": "s3",
+      "nodeId": "72:9204",
+      "oldFrameId": "72:8513",
+      "family": "Result summary",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Result summary"
+    },
+    {
+      "key": "s4",
+      "nodeId": "72:9205",
+      "oldFrameId": "72:8514",
+      "family": "Driver spotlight",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Driver spotlight"
+    },
+    {
+      "key": "s5",
+      "nodeId": "72:9206",
+      "oldFrameId": "72:8515",
+      "family": "Carousel cover",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Carousel cover"
+    },
+    {
+      "key": "s6",
+      "nodeId": "72:9207",
+      "oldFrameId": "72:8516",
+      "family": "Explainer slide",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Explainer slide"
+    },
+    {
+      "key": "s7",
+      "nodeId": "72:9208",
+      "oldFrameId": "72:8517",
+      "family": "Closing CTA",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Closing CTA"
+    },
+    {
+      "key": "s8",
+      "nodeId": "72:9209",
+      "oldFrameId": "72:8518",
+      "family": "Reel cover / product",
+      "format": "s",
+      "width": 1080,
+      "height": 1080,
+      "title": "Reel cover / product"
+    },
+    {
+      "key": "v1",
+      "nodeId": "72:9210",
+      "oldFrameId": "72:8521",
+      "family": "Weekend guide",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Weekend guide"
+    },
+    {
+      "key": "v2",
+      "nodeId": "72:9211",
+      "oldFrameId": "72:8522",
+      "family": "News update",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "News update"
+    },
+    {
+      "key": "v3",
+      "nodeId": "72:9212",
+      "oldFrameId": "72:8523",
+      "family": "Result summary",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Result summary"
+    },
+    {
+      "key": "v4",
+      "nodeId": "72:9213",
+      "oldFrameId": "72:8524",
+      "family": "Driver spotlight",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Driver spotlight"
+    },
+    {
+      "key": "v5",
+      "nodeId": "72:9214",
+      "oldFrameId": "72:8525",
+      "family": "Carousel cover",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Carousel cover"
+    },
+    {
+      "key": "v6",
+      "nodeId": "72:9215",
+      "oldFrameId": "72:8526",
+      "family": "Explainer slide",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Explainer slide"
+    },
+    {
+      "key": "v7",
+      "nodeId": "72:9216",
+      "oldFrameId": "72:8527",
+      "family": "Closing CTA",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Closing CTA"
+    },
+    {
+      "key": "v8",
+      "nodeId": "72:9217",
+      "oldFrameId": "72:8528",
+      "family": "Reel cover / product",
+      "format": "v",
+      "width": 1080,
+      "height": 1920,
+      "title": "Reel cover / product"
+    }
+  ],
+  "brandMasters": {
+    "dark": "72:8477",
+    "paper": "72:8488"
+  },
+  "demoInstance": {
+    "ok": true,
+    "nodeId": "72:9249",
+    "name": "EDIT ME / Weekend guide instance",
+    "type": "INSTANCE"
+  },
+  "textStyles": {
+    "Display": "S:422017cb955dcc120c333693445bca3997a73a5e,",
+    "Headline": "S:f2ac61a983f4b88b2f8b1a84b74a1c153de96d7c,",
+    "Subhead": "S:bdd0b54c5fb6d593c158765a7bbd89f54053d155,",
+    "Title": "S:955f9506c7b23c57c9b00c254d23fc6ddc73b504,",
+    "Body": "S:1567e6cdbeedf4e40f93822f8448cb026da46449,",
+    "Metadata": "S:5e47709791d296148540e3fc358a2cf95e893b60,",
+    "Label": "S:89f459c0278e5a9fc9d2443afc718b49218b41f4,",
+    "Number": "S:1e681448d267e49d8889c743dd817b4e630acfbb,"
+  },
+  "variableCollection": {
+    "ok": true,
+    "collectionId": "VariableCollectionId:72:8462",
+    "defaultModeId": "72:1",
+    "name": "Slipstream / Social kit foundations"
+  },
+  "palette": {
+    "canvas": {
+      "id": "VariableID:42:3053",
+      "value": {
+        "r": 0.0313725508749485,
+        "g": 0.03921568766236305,
+        "b": 0.054901961237192154,
+        "a": 1,
+        "hex": "#080A0E"
+      }
+    },
+    "surface": {
+      "id": "VariableID:42:3054",
+      "value": {
+        "r": 0.06666667014360428,
+        "g": 0.0784313753247261,
+        "b": 0.09803921729326248,
+        "a": 1,
+        "hex": "#111419"
+      }
+    },
+    "elevated": {
+      "id": "VariableID:42:3055",
+      "value": {
+        "r": 0.125490203499794,
+        "g": 0.1411764770746231,
+        "b": 0.1725490242242813,
+        "a": 1,
+        "hex": "#20242C"
+      }
+    },
+    "text": {
+      "id": "VariableID:42:3056",
+      "value": {
+        "r": 0.95686274766922,
+        "g": 0.9607843160629272,
+        "b": 0.9686274528503418,
+        "a": 1,
+        "hex": "#F4F5F7"
+      }
+    },
+    "muted": {
+      "id": "VariableID:42:3057",
+      "value": {
+        "r": 0.6549019813537598,
+        "g": 0.686274528503418,
+        "b": 0.7372549176216125,
+        "a": 1,
+        "hex": "#A7AFBC"
+      }
+    },
+    "border": {
+      "id": "VariableID:42:3058",
+      "value": {
+        "r": 0.16862745583057404,
+        "g": 0.1882352977991104,
+        "b": 0.2235294133424759,
+        "a": 1,
+        "hex": "#2B3039"
+      }
+    },
+    "brand": {
+      "id": "VariableID:42:3059",
+      "value": {
+        "r": 0.9843137264251709,
+        "g": 0.003921568859368563,
+        "b": 0.04313725605607033,
+        "a": 1,
+        "hex": "#FB010B"
+      }
+    },
+    "teamMercedes": {
+      "id": "VariableID:42:3060",
+      "value": {
+        "r": 0,
+        "g": 0.8117647171020508,
+        "b": 0.7686274647712708,
+        "a": 1,
+        "hex": "#00CFC4"
+      }
+    },
+    "teamFerrari": {
+      "id": "VariableID:42:3061",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.027450980618596077,
+        "b": 0.21568627655506134,
+        "a": 1,
+        "hex": "#FA0737"
+      }
+    },
+    "teamMcLaren": {
+      "id": "VariableID:42:3062",
+      "value": {
+        "r": 1,
+        "g": 0.6078431606292725,
+        "b": 0.250980406999588,
+        "a": 1,
+        "hex": "#FF9B40"
+      }
+    },
+    "paper": {
+      "id": "VariableID:72:8471",
+      "value": {
+        "r": 0.9568627450980393,
+        "g": 0.9450980392156862,
+        "b": 0.9215686274509803,
+        "a": 1
+      }
+    },
+    "ink": {
+      "id": "VariableID:72:8472",
+      "value": {
+        "r": 0.06666666666666667,
+        "g": 0.0784313725490196,
+        "b": 0.09803921568627451,
+        "a": 1
+      }
+    },
+    "paperMuted": {
+      "id": "VariableID:72:8473",
+      "value": {
+        "r": 0.33725490196078434,
+        "g": 0.3686274509803922,
+        "b": 0.4117647058823529,
+        "a": 1
+      }
+    },
+    "paperBorder": {
+      "id": "VariableID:72:8474",
+      "value": {
+        "r": 0.8352941176470589,
+        "g": 0.8196078431372549,
+        "b": 0.792156862745098,
+        "a": 1
+      }
+    },
+    "sectorPurple": {
+      "id": "VariableID:72:8475",
+      "value": {
+        "r": 0.6470588235294118,
+        "g": 0.5450980392156862,
+        "b": 1,
+        "a": 1
+      }
+    },
+    "sectorGreen": {
+      "id": "VariableID:72:8476",
+      "value": {
+        "r": 0.4117647058823529,
+        "g": 0.8274509803921568,
+        "b": 0.6901960784313725,
+        "a": 1
+      }
+    }
+  },
+  "componentAPIs": [
+    {
+      "key": "p1",
+      "api": {
+        "id": "72:9194",
+        "name": "Slipstream / Social / Weekend guide / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:11": {
+            "type": "TEXT",
+            "defaultValue": "AUSTIN.\nRACE WEEKEND."
+          },
+          "Editorial label#72:12": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND GUIDE"
+          },
+          "Source & credit#72:13": {
+            "type": "TEXT",
+            "defaultValue": "Source: Formula1.com · Checked 23 Oct 2026\nVenue concept: AI illustration"
+          },
+          "Detail copy#72:91": {
+            "type": "TEXT",
+            "defaultValue": "23–25 OCT 2026  /  EUROPE·LONDON"
+          }
+        }
+      }
+    },
+    {
+      "key": "p2",
+      "api": {
+        "id": "72:9195",
+        "name": "Slipstream / Social / News update / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:14": {
+            "type": "TEXT",
+            "defaultValue": "SUNDAY’S RACE.\n20:00 GMT."
+          },
+          "Editorial label#72:15": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND UPDATE"
+          },
+          "Source & credit#72:16": {
+            "type": "TEXT",
+            "defaultValue": "Sources: Formula1.com timetable + GOV.UK clock changes\nVenue concept: AI illustration · Checked 23 Oct 2026"
+          },
+          "Detail copy#72:92": {
+            "type": "TEXT",
+            "defaultValue": "UK clocks go back on 25 October.\nYour Sunday race time uses GMT."
+          }
+        }
+      }
+    },
+    {
+      "key": "p3",
+      "api": {
+        "id": "72:9196",
+        "name": "Slipstream / Social / Result summary / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:17": {
+            "type": "TEXT",
+            "defaultValue": "SINGAPORE.\nTHE TOP THREE."
+          },
+          "Editorial label#72:18": {
+            "type": "TEXT",
+            "defaultValue": "RACE RESULT"
+          },
+          "Source & credit#72:19": {
+            "type": "TEXT",
+            "defaultValue": "Published classification: Formula1.com · Checked 23 Oct 2026\nArchive portrait: Steffen Prößdorf / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Detail copy#72:93": {
+            "type": "TEXT",
+            "defaultValue": "GRAND PRIX  /  11 OCTOBER 2026"
+          }
+        }
+      }
+    },
+    {
+      "key": "p4",
+      "api": {
+        "id": "72:9197",
+        "name": "Slipstream / Social / Driver spotlight / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:20": {
+            "type": "TEXT",
+            "defaultValue": "ANDREA KIMI\nANTONELLI"
+          },
+          "Editorial label#72:21": {
+            "type": "TEXT",
+            "defaultValue": "DRIVER FILE"
+          },
+          "Source & credit#72:22": {
+            "type": "TEXT",
+            "defaultValue": "Identity: Formula1.com · Checked 23 Oct 2026\nArchive photo: Kuyper / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Detail copy#72:94": {
+            "type": "TEXT",
+            "defaultValue": "ITALY\nMERCEDES"
+          }
+        }
+      }
+    },
+    {
+      "key": "p5",
+      "api": {
+        "id": "72:9198",
+        "name": "Slipstream / Social / Carousel cover / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:23": {
+            "type": "TEXT",
+            "defaultValue": "WHAT DOES\nA PURPLE\nSECTOR MEAN?"
+          },
+          "Editorial label#72:24": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:25": {
+            "type": "TEXT",
+            "defaultValue": "Race basics · 1 of 3 · Swipe to understand →\nOriginal diagram · Informational example"
+          },
+          "Detail copy#72:95": {
+            "type": "TEXT",
+            "defaultValue": "Three sectors. Two comparisons.\nHere’s the difference."
+          },
+          "Sequence / kicker#72:96": {
+            "type": "TEXT",
+            "defaultValue": "01 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "p6",
+      "api": {
+        "id": "72:9199",
+        "name": "Slipstream / Social / Explainer slide / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:26": {
+            "type": "TEXT",
+            "defaultValue": "PURPLE =\nSESSION BEST."
+          },
+          "Editorial label#72:27": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:28": {
+            "type": "TEXT",
+            "defaultValue": "Source: TAG Heuer timing glossary · Colour-code section\nOriginal explanation and diagram · 2 of 3"
+          },
+          "Detail copy#72:97": {
+            "type": "TEXT",
+            "defaultValue": "A purple sector can be beaten later in the same session."
+          },
+          "Sequence / kicker#72:98": {
+            "type": "TEXT",
+            "defaultValue": "02 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "p7",
+      "api": {
+        "id": "72:9200",
+        "name": "Slipstream / Social / Closing CTA / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:29": {
+            "type": "TEXT",
+            "defaultValue": "LESS GUESSING.\nMORE RACING."
+          },
+          "Editorial label#72:30": {
+            "type": "TEXT",
+            "defaultValue": "STAY IN THE LOOP"
+          },
+          "Source & credit#72:31": {
+            "type": "TEXT",
+            "defaultValue": "Race basics · 3 of 3\nIndependent racing companion"
+          },
+          "Detail copy#72:99": {
+            "type": "TEXT",
+            "defaultValue": "Save this guide for your next session.\nFollow Slipstream for race-weekend clarity."
+          },
+          "Sequence / kicker#72:100": {
+            "type": "TEXT",
+            "defaultValue": "03 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "p8",
+      "api": {
+        "id": "72:9201",
+        "name": "Slipstream / Social / Reel cover / product / Portrait",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:32": {
+            "type": "TEXT",
+            "defaultValue": "YOUR RACE\nWEEKEND.\nONE VIEW."
+          },
+          "Editorial label#72:33": {
+            "type": "TEXT",
+            "defaultValue": "PRODUCT PREVIEW"
+          },
+          "Source & credit#72:34": {
+            "type": "TEXT",
+            "defaultValue": "Slipstream design preview\nA clearer view of your race weekend."
+          },
+          "Detail copy#72:101": {
+            "type": "TEXT",
+            "defaultValue": "Calendar +\nsession agenda."
+          }
+        }
+      }
+    },
+    {
+      "key": "s1",
+      "api": {
+        "id": "72:9202",
+        "name": "Slipstream / Social / Weekend guide / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:35": {
+            "type": "TEXT",
+            "defaultValue": "AUSTIN.\nALL FIVE SESSIONS."
+          },
+          "Editorial label#72:36": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND GUIDE"
+          },
+          "Source & credit#72:37": {
+            "type": "TEXT",
+            "defaultValue": "Source: Formula1.com · Checked 23 Oct 2026\nSession times: Europe/London"
+          },
+          "Detail copy#72:102": {
+            "type": "TEXT",
+            "defaultValue": "23–25 OCT 2026  /  EUROPE·LONDON"
+          }
+        }
+      }
+    },
+    {
+      "key": "s2",
+      "api": {
+        "id": "72:9203",
+        "name": "Slipstream / Social / News update / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:38": {
+            "type": "TEXT",
+            "defaultValue": "SUNDAY.\n20:00 GMT."
+          },
+          "Editorial label#72:39": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND UPDATE"
+          },
+          "Source & credit#72:40": {
+            "type": "TEXT",
+            "defaultValue": "Sources: Formula1.com timetable + GOV.UK clock changes\nVenue concept: AI illustration · Checked 23 Oct 2026"
+          },
+          "Detail copy#72:103": {
+            "type": "TEXT",
+            "defaultValue": "UK clocks go back on 25 October.\nYour Sunday race time uses GMT."
+          }
+        }
+      }
+    },
+    {
+      "key": "s3",
+      "api": {
+        "id": "72:9204",
+        "name": "Slipstream / Social / Result summary / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:41": {
+            "type": "TEXT",
+            "defaultValue": "SINGAPORE.\nTHE TOP THREE."
+          },
+          "Editorial label#72:42": {
+            "type": "TEXT",
+            "defaultValue": "RACE RESULT"
+          },
+          "Source & credit#72:43": {
+            "type": "TEXT",
+            "defaultValue": "Published classification: Formula1.com · Checked 23 Oct 2026\nArchive portrait: Steffen Prößdorf / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Detail copy#72:104": {
+            "type": "TEXT",
+            "defaultValue": "GRAND PRIX  /  11 OCTOBER 2026"
+          }
+        }
+      }
+    },
+    {
+      "key": "s4",
+      "api": {
+        "id": "72:9205",
+        "name": "Slipstream / Social / Driver spotlight / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:44": {
+            "type": "TEXT",
+            "defaultValue": "ANDREA KIMI\nANTONELLI"
+          },
+          "Editorial label#72:45": {
+            "type": "TEXT",
+            "defaultValue": "DRIVER FILE"
+          },
+          "Source & credit#72:46": {
+            "type": "TEXT",
+            "defaultValue": "Identity: Formula1.com · Checked 23 Oct 2026\nArchive photo: Kuyper / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Detail copy#72:105": {
+            "type": "TEXT",
+            "defaultValue": "ITALY\nMERCEDES"
+          }
+        }
+      }
+    },
+    {
+      "key": "s5",
+      "api": {
+        "id": "72:9206",
+        "name": "Slipstream / Social / Carousel cover / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:47": {
+            "type": "TEXT",
+            "defaultValue": "WHAT DOES\nA PURPLE\nSECTOR MEAN?"
+          },
+          "Editorial label#72:48": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:49": {
+            "type": "TEXT",
+            "defaultValue": "Race basics · What purple means\nRead the explanation in the caption"
+          },
+          "Detail copy#72:106": {
+            "type": "TEXT",
+            "defaultValue": "Three sectors. Two comparisons.\nHere’s the difference."
+          },
+          "Sequence / kicker#72:107": {
+            "type": "TEXT",
+            "defaultValue": "QUICK EXPLAINER"
+          }
+        }
+      }
+    },
+    {
+      "key": "s6",
+      "api": {
+        "id": "72:9207",
+        "name": "Slipstream / Social / Explainer slide / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:50": {
+            "type": "TEXT",
+            "defaultValue": "PURPLE =\nSESSION BEST."
+          },
+          "Editorial label#72:51": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:52": {
+            "type": "TEXT",
+            "defaultValue": "Source: TAG Heuer timing glossary · Colour-code section\nPurple: session best · Green: personal best"
+          },
+          "Detail copy#72:108": {
+            "type": "TEXT",
+            "defaultValue": "A purple sector can be beaten later in the same session."
+          },
+          "Sequence / kicker#72:109": {
+            "type": "TEXT",
+            "defaultValue": "QUICK EXPLAINER"
+          }
+        }
+      }
+    },
+    {
+      "key": "s7",
+      "api": {
+        "id": "72:9208",
+        "name": "Slipstream / Social / Closing CTA / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:53": {
+            "type": "TEXT",
+            "defaultValue": "LESS GUESSING.\nMORE RACING."
+          },
+          "Editorial label#72:54": {
+            "type": "TEXT",
+            "defaultValue": "STAY IN THE LOOP"
+          },
+          "Source & credit#72:55": {
+            "type": "TEXT",
+            "defaultValue": "Race basics\nIndependent racing companion"
+          },
+          "Detail copy#72:110": {
+            "type": "TEXT",
+            "defaultValue": "Save this guide for your next session.\nFollow Slipstream for race-weekend clarity."
+          },
+          "Sequence / kicker#72:111": {
+            "type": "TEXT",
+            "defaultValue": "KEEP LEARNING"
+          }
+        }
+      }
+    },
+    {
+      "key": "s8",
+      "api": {
+        "id": "72:9209",
+        "name": "Slipstream / Social / Reel cover / product / Square",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:56": {
+            "type": "TEXT",
+            "defaultValue": "YOUR RACE\nWEEKEND.\nONE VIEW."
+          },
+          "Editorial label#72:57": {
+            "type": "TEXT",
+            "defaultValue": "PRODUCT PREVIEW"
+          },
+          "Source & credit#72:58": {
+            "type": "TEXT",
+            "defaultValue": "Slipstream design preview\nA clearer view of your race weekend."
+          },
+          "Detail copy#72:112": {
+            "type": "TEXT",
+            "defaultValue": "Calendar +\nsession agenda."
+          }
+        }
+      }
+    },
+    {
+      "key": "v1",
+      "api": {
+        "id": "72:9210",
+        "name": "Slipstream / Social / Weekend guide / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:59": {
+            "type": "TEXT",
+            "defaultValue": "AUSTIN.\nRACE WEEKEND."
+          },
+          "Editorial label#72:60": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND GUIDE"
+          },
+          "Source & credit#72:61": {
+            "type": "TEXT",
+            "defaultValue": "Source: Formula1.com · Checked 23 Oct 2026\nVenue concept: AI illustration"
+          },
+          "Show working guides#72:62": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:113": {
+            "type": "TEXT",
+            "defaultValue": "23–25 OCT 2026  /  EUROPE·LONDON"
+          }
+        }
+      }
+    },
+    {
+      "key": "v2",
+      "api": {
+        "id": "72:9211",
+        "name": "Slipstream / Social / News update / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:63": {
+            "type": "TEXT",
+            "defaultValue": "SUNDAY’S RACE.\n20:00 GMT."
+          },
+          "Editorial label#72:64": {
+            "type": "TEXT",
+            "defaultValue": "WEEKEND UPDATE"
+          },
+          "Source & credit#72:65": {
+            "type": "TEXT",
+            "defaultValue": "Sources: Formula1.com timetable + GOV.UK clock changes\nVenue concept: AI illustration · Checked 23 Oct 2026"
+          },
+          "Show working guides#72:66": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:114": {
+            "type": "TEXT",
+            "defaultValue": "UK clocks go back on 25 October.\nYour Sunday race time uses GMT."
+          }
+        }
+      }
+    },
+    {
+      "key": "v3",
+      "api": {
+        "id": "72:9212",
+        "name": "Slipstream / Social / Result summary / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:67": {
+            "type": "TEXT",
+            "defaultValue": "SINGAPORE.\nTHE TOP THREE."
+          },
+          "Editorial label#72:68": {
+            "type": "TEXT",
+            "defaultValue": "RACE RESULT"
+          },
+          "Source & credit#72:69": {
+            "type": "TEXT",
+            "defaultValue": "Published classification: Formula1.com · Checked 23 Oct 2026\nArchive portrait: Steffen Prößdorf / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Show working guides#72:70": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:115": {
+            "type": "TEXT",
+            "defaultValue": "GRAND PRIX  /  11 OCTOBER 2026"
+          }
+        }
+      }
+    },
+    {
+      "key": "v4",
+      "api": {
+        "id": "72:9213",
+        "name": "Slipstream / Social / Driver spotlight / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:71": {
+            "type": "TEXT",
+            "defaultValue": "ANDREA KIMI\nANTONELLI"
+          },
+          "Editorial label#72:72": {
+            "type": "TEXT",
+            "defaultValue": "DRIVER FILE"
+          },
+          "Source & credit#72:73": {
+            "type": "TEXT",
+            "defaultValue": "Identity: Formula1.com · Checked 23 Oct 2026\nArchive photo: Kuyper / crop Mb2437 · CC BY-SA 4.0"
+          },
+          "Show working guides#72:74": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:116": {
+            "type": "TEXT",
+            "defaultValue": "ITALY\nMERCEDES"
+          }
+        }
+      }
+    },
+    {
+      "key": "v5",
+      "api": {
+        "id": "72:9214",
+        "name": "Slipstream / Social / Carousel cover / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:75": {
+            "type": "TEXT",
+            "defaultValue": "WHAT DOES\nA PURPLE\nSECTOR MEAN?"
+          },
+          "Editorial label#72:76": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:77": {
+            "type": "TEXT",
+            "defaultValue": "Race basics · 1 of 3 · Swipe to understand →\nOriginal diagram · Informational example"
+          },
+          "Show working guides#72:78": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:117": {
+            "type": "TEXT",
+            "defaultValue": "Three sectors. Two comparisons.\nHere’s the difference."
+          },
+          "Sequence / kicker#72:118": {
+            "type": "TEXT",
+            "defaultValue": "01 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "v6",
+      "api": {
+        "id": "72:9215",
+        "name": "Slipstream / Social / Explainer slide / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:79": {
+            "type": "TEXT",
+            "defaultValue": "PURPLE =\nSESSION BEST."
+          },
+          "Editorial label#72:80": {
+            "type": "TEXT",
+            "defaultValue": "RACE BASICS"
+          },
+          "Source & credit#72:81": {
+            "type": "TEXT",
+            "defaultValue": "Source: TAG Heuer timing glossary · Colour-code section\nOriginal explanation and diagram · 2 of 3"
+          },
+          "Show working guides#72:82": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:119": {
+            "type": "TEXT",
+            "defaultValue": "A purple sector can be beaten later in the same session."
+          },
+          "Sequence / kicker#72:120": {
+            "type": "TEXT",
+            "defaultValue": "02 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "v7",
+      "api": {
+        "id": "72:9216",
+        "name": "Slipstream / Social / Closing CTA / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:83": {
+            "type": "TEXT",
+            "defaultValue": "LESS GUESSING.\nMORE RACING."
+          },
+          "Editorial label#72:84": {
+            "type": "TEXT",
+            "defaultValue": "STAY IN THE LOOP"
+          },
+          "Source & credit#72:85": {
+            "type": "TEXT",
+            "defaultValue": "Race basics · 3 of 3\nIndependent racing companion"
+          },
+          "Show working guides#72:86": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          },
+          "Detail copy#72:121": {
+            "type": "TEXT",
+            "defaultValue": "Save this guide for your next session.\nFollow Slipstream for race-weekend clarity."
+          },
+          "Sequence / kicker#72:122": {
+            "type": "TEXT",
+            "defaultValue": "03 / 03"
+          }
+        }
+      }
+    },
+    {
+      "key": "v8",
+      "api": {
+        "id": "72:9217",
+        "name": "Slipstream / Social / Reel cover / product / Vertical",
+        "type": "COMPONENT",
+        "properties": {
+          "Headline#72:87": {
+            "type": "TEXT",
+            "defaultValue": "YOUR RACE\nWEEKEND.\nONE VIEW."
+          },
+          "Editorial label#72:88": {
+            "type": "TEXT",
+            "defaultValue": "PRODUCT PREVIEW"
+          },
+          "Source & credit#72:89": {
+            "type": "TEXT",
+            "defaultValue": "Slipstream design preview\nA clearer view of your race weekend."
+          },
+          "Show working guides#72:90": {
+            "type": "BOOLEAN",
+            "defaultValue": false
+          }
+        }
+      }
+    }
+  ],
+  "cropGuides": [
+    {
+      "templateKey": "v1",
+      "id": "72:9154"
+    },
+    {
+      "templateKey": "v2",
+      "id": "72:9155"
+    },
+    {
+      "templateKey": "v3",
+      "id": "72:9156"
+    },
+    {
+      "templateKey": "v4",
+      "id": "72:9157"
+    },
+    {
+      "templateKey": "v5",
+      "id": "72:9158"
+    },
+    {
+      "templateKey": "v6",
+      "id": "72:9159"
+    },
+    {
+      "templateKey": "v7",
+      "id": "72:9160"
+    },
+    {
+      "templateKey": "v8",
+      "id": "72:9161"
+    }
+  ],
+  "nodeIds": {
+    "guideSection": "72:8458",
+    "portraitSection": "72:8459",
+    "squareSection": "72:8460",
+    "verticalSection": "72:8461",
+    "portraitSectionHeading": "72:8499",
+    "portraitSectionDesc": "72:8500",
+    "p1": "72:9194",
+    "p2": "72:9195",
+    "p3": "72:9196",
+    "p4": "72:9197",
+    "p5": "72:9198",
+    "p6": "72:9199",
+    "p7": "72:9200",
+    "p8": "72:9201",
+    "squareSectionHeading": "72:8509",
+    "squareSectionDesc": "72:8510",
+    "s1": "72:9202",
+    "s2": "72:9203",
+    "s3": "72:9204",
+    "s4": "72:9205",
+    "s5": "72:9206",
+    "s6": "72:9207",
+    "s7": "72:9208",
+    "s8": "72:9209",
+    "verticalSectionHeading": "72:8519",
+    "verticalSectionDesc": "72:8520",
+    "v1": "72:9210",
+    "v2": "72:9211",
+    "v3": "72:9212",
+    "v4": "72:9213",
+    "v5": "72:9214",
+    "v6": "72:9215",
+    "v7": "72:9216",
+    "v8": "72:9217",
+    "p1category": "72:8529",
+    "p1redRule": "72:8530",
+    "p1title": "72:8531",
+    "p1date": "72:8532",
+    "p1r0": "72:8533",
+    "p1rail0": "72:8534",
+    "p1d0": "72:8535",
+    "p1n0": "72:8536",
+    "p1time0": "72:8537",
+    "p1r1": "72:8538",
+    "p1rail1": "72:8539",
+    "p1d1": "72:8540",
+    "p1n1": "72:8541",
+    "p1time1": "72:8542",
+    "p1r2": "72:8543",
+    "p1rail2": "72:8544",
+    "p1d2": "72:8545",
+    "p1n2": "72:8546",
+    "p1time2": "72:8547",
+    "p1r3": "72:8548",
+    "p1rail3": "72:8549",
+    "p1d3": "72:8550",
+    "p1n3": "72:8551",
+    "p1time3": "72:8552",
+    "p1r4": "72:8553",
+    "p1rail4": "72:8554",
+    "p1d4": "72:8555",
+    "p1n4": "72:8556",
+    "p1time4": "72:8557",
+    "p1note": "72:8558",
+    "p1rule": "72:8559",
+    "p1source": "72:8560",
+    "p2category": "72:8561",
+    "p2redRule": "72:8562",
+    "p2title": "72:8563",
+    "p2context": "72:8564",
+    "p2newsRibbon": "72:8565",
+    "p2ribbonText": "72:8566",
+    "p2rule": "72:8567",
+    "p2source": "72:8568",
+    "p3category": "72:8569",
+    "p3redRule": "72:8570",
+    "p3title": "72:8571",
+    "p3resultDate": "72:8572",
+    "p3position": "72:8573",
+    "p3winner": "72:8574",
+    "p3line0": "72:8575",
+    "p3rank0": "72:8576",
+    "p3driver0": "72:8577",
+    "p3line1": "72:8578",
+    "p3rank1": "72:8579",
+    "p3driver1": "72:8580",
+    "p3line2": "72:8581",
+    "p3rank2": "72:8582",
+    "p3driver2": "72:8583",
+    "p3rule": "72:8584",
+    "p3source": "72:8585",
+    "p4category": "72:8586",
+    "p4redRule": "72:8587",
+    "p4title": "72:8588",
+    "p4number": "72:8589",
+    "p4facts": "72:8590",
+    "p4story": "72:8591",
+    "p4rule": "72:8592",
+    "p4source": "72:8593",
+    "p5category": "72:8594",
+    "p5redRule": "72:8595",
+    "p5step": "72:8596",
+    "p5title": "72:8597",
+    "p5sector0": "72:8598",
+    "p5sl0": "72:8599",
+    "p5sv0": "72:8600",
+    "p5sector1": "72:8601",
+    "p5sl1": "72:8602",
+    "p5sv1": "72:8603",
+    "p5sector2": "72:8604",
+    "p5sl2": "72:8605",
+    "p5sv2": "72:8606",
+    "p5hook": "72:8607",
+    "p5rule": "72:8608",
+    "p5source": "72:8609",
+    "p6category": "72:8610",
+    "p6redRule": "72:8611",
+    "p6step": "72:8612",
+    "p6title": "72:8613",
+    "p6purple": "72:8614",
+    "p6green": "72:8615",
+    "p6small": "72:8616",
+    "p6rule": "72:8617",
+    "p6source": "72:8618",
+    "p7category": "72:8619",
+    "p7redRule": "72:8620",
+    "p7step": "72:8621",
+    "p7title": "72:8622",
+    "p7benefit": "72:8623",
+    "p7cta": "72:8624",
+    "p7question": "72:8625",
+    "p7rule": "72:8626",
+    "p7source": "72:8627",
+    "p8category": "72:8628",
+    "p8redRule": "72:8629",
+    "p8title": "72:8630",
+    "p8phone": "72:8631",
+    "p8previewLabel": "72:8632",
+    "p8feature": "72:8633",
+    "p8rule": "72:8634",
+    "p8source": "72:8635",
+    "s1category": "72:8636",
+    "s1redRule": "72:8637",
+    "s1title": "72:8638",
+    "s1date": "72:8639",
+    "s1r0": "72:8640",
+    "s1rail0": "72:8641",
+    "s1d0": "72:8642",
+    "s1n0": "72:8643",
+    "s1time0": "72:8644",
+    "s1r1": "72:8645",
+    "s1rail1": "72:8646",
+    "s1d1": "72:8647",
+    "s1n1": "72:8648",
+    "s1time1": "72:8649",
+    "s1r2": "72:8650",
+    "s1rail2": "72:8651",
+    "s1d2": "72:8652",
+    "s1n2": "72:8653",
+    "s1time2": "72:8654",
+    "s1r3": "72:8655",
+    "s1rail3": "72:8656",
+    "s1d3": "72:8657",
+    "s1n3": "72:8658",
+    "s1time3": "72:8659",
+    "s1r4": "72:8660",
+    "s1rail4": "72:8661",
+    "s1d4": "72:8662",
+    "s1n4": "72:8663",
+    "s1time4": "72:8664",
+    "s1note": "72:8665",
+    "s1rule": "72:8666",
+    "s1source": "72:8667",
+    "s2category": "72:8668",
+    "s2redRule": "72:8669",
+    "s2title": "72:8670",
+    "s2context": "72:8671",
+    "s2newsRibbon": "72:8672",
+    "s2ribbonText": "72:8673",
+    "s2rule": "72:8674",
+    "s2source": "72:8675",
+    "s3category": "72:8676",
+    "s3redRule": "72:8677",
+    "s3title": "72:8678",
+    "s3resultDate": "72:8679",
+    "s3position": "72:8680",
+    "s3winner": "72:8681",
+    "s3line0": "72:8682",
+    "s3rank0": "72:8683",
+    "s3driver0": "72:8684",
+    "s3line1": "72:8685",
+    "s3rank1": "72:8686",
+    "s3driver1": "72:8687",
+    "s3line2": "72:8688",
+    "s3rank2": "72:8689",
+    "s3driver2": "72:8690",
+    "s3rule": "72:8691",
+    "s3source": "72:8692",
+    "s4category": "72:8693",
+    "s4redRule": "72:8694",
+    "s4title": "72:8695",
+    "s4number": "72:8696",
+    "s4facts": "72:8697",
+    "s4story": "72:8698",
+    "s4rule": "72:8699",
+    "s4source": "72:8700",
+    "s5category": "72:8701",
+    "s5redRule": "72:8702",
+    "s5step": "72:8703",
+    "s5title": "72:8704",
+    "s5sector0": "72:8705",
+    "s5sl0": "72:8706",
+    "s5sv0": "72:8707",
+    "s5sector1": "72:8708",
+    "s5sl1": "72:8709",
+    "s5sv1": "72:8710",
+    "s5sector2": "72:8711",
+    "s5sl2": "72:8712",
+    "s5sv2": "72:8713",
+    "s5hook": "72:8714",
+    "s5rule": "72:8715",
+    "s5source": "72:8716",
+    "s6category": "72:8717",
+    "s6redRule": "72:8718",
+    "s6step": "72:8719",
+    "s6title": "72:8720",
+    "s6purple": "72:8721",
+    "s6green": "72:8722",
+    "s6small": "72:8723",
+    "s6rule": "72:8724",
+    "s6source": "72:8725",
+    "s7category": "72:8726",
+    "s7redRule": "72:8727",
+    "s7step": "72:8728",
+    "s7title": "72:8729",
+    "s7benefit": "72:8730",
+    "s7cta": "72:8731",
+    "s7question": "72:8732",
+    "s7rule": "72:8733",
+    "s7source": "72:8734",
+    "s8category": "72:8735",
+    "s8redRule": "72:8736",
+    "s8title": "72:8737",
+    "s8phone": "72:8738",
+    "s8previewLabel": "72:8739",
+    "s8feature": "72:8740",
+    "s8rule": "72:8741",
+    "s8source": "72:8742",
+    "v1category": "72:8743",
+    "v1redRule": "72:8744",
+    "v1title": "72:8745",
+    "v1date": "72:8746",
+    "v1r0": "72:8747",
+    "v1rail0": "72:8748",
+    "v1d0": "72:8749",
+    "v1n0": "72:8750",
+    "v1time0": "72:8751",
+    "v1r1": "72:8752",
+    "v1rail1": "72:8753",
+    "v1d1": "72:8754",
+    "v1n1": "72:8755",
+    "v1time1": "72:8756",
+    "v1r2": "72:8757",
+    "v1rail2": "72:8758",
+    "v1d2": "72:8759",
+    "v1n2": "72:8760",
+    "v1time2": "72:8761",
+    "v1r3": "72:8762",
+    "v1rail3": "72:8763",
+    "v1d3": "72:8764",
+    "v1n3": "72:8765",
+    "v1time3": "72:8766",
+    "v1r4": "72:8767",
+    "v1rail4": "72:8768",
+    "v1d4": "72:8769",
+    "v1n4": "72:8770",
+    "v1time4": "72:8771",
+    "v1note": "72:8772",
+    "v1rule": "72:8773",
+    "v1source": "72:8774",
+    "v2category": "72:8775",
+    "v2redRule": "72:8776",
+    "v2title": "72:8777",
+    "v2context": "72:8778",
+    "v2newsRibbon": "72:8779",
+    "v2ribbonText": "72:8780",
+    "v2rule": "72:8781",
+    "v2source": "72:8782",
+    "v3category": "72:8783",
+    "v3redRule": "72:8784",
+    "v3title": "72:8785",
+    "v3resultDate": "72:8786",
+    "v3position": "72:8787",
+    "v3winner": "72:8788",
+    "v3line0": "72:8789",
+    "v3rank0": "72:8790",
+    "v3driver0": "72:8791",
+    "v3line1": "72:8792",
+    "v3rank1": "72:8793",
+    "v3driver1": "72:8794",
+    "v3line2": "72:8795",
+    "v3rank2": "72:8796",
+    "v3driver2": "72:8797",
+    "v3rule": "72:8798",
+    "v3source": "72:8799",
+    "v4category": "72:8800",
+    "v4redRule": "72:8801",
+    "v4title": "72:8802",
+    "v4number": "72:8803",
+    "v4facts": "72:8804",
+    "v4story": "72:8805",
+    "v4rule": "72:8806",
+    "v4source": "72:8807",
+    "v5category": "72:8808",
+    "v5redRule": "72:8809",
+    "v5step": "72:8810",
+    "v5title": "72:8811",
+    "v5sector0": "72:8812",
+    "v5sl0": "72:8813",
+    "v5sv0": "72:8814",
+    "v5sector1": "72:8815",
+    "v5sl1": "72:8816",
+    "v5sv1": "72:8817",
+    "v5sector2": "72:8818",
+    "v5sl2": "72:8819",
+    "v5sv2": "72:8820",
+    "v5hook": "72:8821",
+    "v5rule": "72:8822",
+    "v5source": "72:8823",
+    "v6category": "72:8824",
+    "v6redRule": "72:8825",
+    "v6step": "72:8826",
+    "v6title": "72:8827",
+    "v6purple": "72:8828",
+    "v6green": "72:8829",
+    "v6small": "72:8830",
+    "v6rule": "72:8831",
+    "v6source": "72:8832",
+    "v7category": "72:8833",
+    "v7redRule": "72:8834",
+    "v7step": "72:8835",
+    "v7title": "72:8836",
+    "v7benefit": "72:8837",
+    "v7cta": "72:8838",
+    "v7question": "72:8839",
+    "v7rule": "72:8840",
+    "v7source": "72:8841",
+    "v8category": "72:8842",
+    "v8redRule": "72:8843",
+    "v8title": "72:8844",
+    "v8phone": "72:8845",
+    "v8previewLabel": "72:8846",
+    "v8rule": "72:8847",
+    "v8source": "72:8848",
+    "p6purpleSwatch": "72:8849",
+    "p6purpleLabel": "72:8850",
+    "p6purpleBody": "72:8851",
+    "p6greenSwatch": "72:8852",
+    "p6greenLabel": "72:8853",
+    "p6greenBody": "72:8854",
+    "p7ctaRail": "72:8855",
+    "p7ctaText": "72:8856",
+    "s6purpleSwatch": "72:8857",
+    "s6purpleLabel": "72:8858",
+    "s6purpleBody": "72:8859",
+    "s6greenSwatch": "72:8860",
+    "s6greenLabel": "72:8861",
+    "s6greenBody": "72:8862",
+    "s7ctaRail": "72:8863",
+    "s7ctaText": "72:8864",
+    "v6purpleSwatch": "72:8865",
+    "v6purpleLabel": "72:8866",
+    "v6purpleBody": "72:8867",
+    "v6greenSwatch": "72:8868",
+    "v6greenLabel": "72:8869",
+    "v6greenBody": "72:8870",
+    "v7ctaRail": "72:8871",
+    "v7ctaText": "72:8872",
+    "p1brand": "72:8873",
+    "p1photo": "72:8884",
+    "p2brand": "72:8885",
+    "p2photo": "72:8896",
+    "p3brand": "72:8897",
+    "p3photo": "72:8908",
+    "p4brand": "72:8909",
+    "p4photo": "72:8920",
+    "p5brand": "72:8921",
+    "p6brand": "72:8932",
+    "p7brand": "72:8943",
+    "p8brand": "72:8954",
+    "p8app": "72:8965",
+    "s1brand": "72:8966",
+    "s2brand": "72:8977",
+    "s2photo": "72:8988",
+    "s3brand": "72:8989",
+    "s3photo": "72:9000",
+    "s4brand": "72:9001",
+    "s4photo": "72:9012",
+    "s5brand": "72:9013",
+    "s6brand": "72:9024",
+    "s7brand": "72:9035",
+    "s8brand": "72:9046",
+    "s8app": "72:9057",
+    "v1brand": "72:9058",
+    "v1photo": "72:9069",
+    "v2brand": "72:9070",
+    "v2photo": "72:9081",
+    "v3brand": "72:9082",
+    "v3photo": "72:9093",
+    "v4brand": "72:9094",
+    "v4photo": "72:9105",
+    "v5brand": "72:9106",
+    "v6brand": "72:9117",
+    "v7brand": "72:9128",
+    "v8brand": "72:9139",
+    "v8app": "72:9150",
+    "p8viewport": "72:9151",
+    "s8viewport": "72:9152",
+    "v8viewport": "72:9153",
+    "guideTitle": "72:9218",
+    "guideSubtitle": "72:9219",
+    "researchBoard": "72:9220",
+    "workflowBoard": "72:9221",
+    "guideExampleH": "72:9222",
+    "guideBrandH": "72:9223",
+    "researchTitle": "72:9224",
+    "researchLead": "72:9225",
+    "researchH0": "72:9226",
+    "researchB0": "72:9227",
+    "researchH1": "72:9228",
+    "researchB1": "72:9229",
+    "researchH2": "72:9230",
+    "researchB2": "72:9231",
+    "researchH3": "72:9232",
+    "researchB3": "72:9233",
+    "researchRule": "72:9234",
+    "researchRefs": "72:9235",
+    "workflowTitle": "72:9236",
+    "workflowH0": "72:9237",
+    "workflowB0": "72:9238",
+    "workflowH1": "72:9239",
+    "workflowB1": "72:9240",
+    "workflowH2": "72:9241",
+    "workflowB2": "72:9242",
+    "workflowH3": "72:9243",
+    "workflowB3": "72:9244",
+    "workflowH4": "72:9245",
+    "workflowB4": "72:9246",
+    "workflowH5": "72:9247",
+    "workflowB5": "72:9248"
+  },
+  "audit": {
+    "originalNodes": 10773,
+    "finalNodes": 11574,
+    "missingOriginalNodes": [],
+    "changedOriginalNodes": [],
+    "newTextBoundsOverflow": [],
+    "textPairOverlapAudit": [],
+    "componentPropertyCount": 112,
+    "hiddenCropGuidesVerified": true
+  },
+  "limitations": [
+    "Platform requirements and feeds had access limits; chosen sizes and working crop guides are recommendations, not official certification.",
+    "Templates are native editable layers and components; photos and the app screenshot remain image fills.",
+    "No new imagery was generated; existing AI venue concept and archival portraits were reused with provenance.",
+    "Static example sporting facts are a23Oct2026 snapshot, not live reporting. Refresh before publishing.",
+    "Product cover is explicitly a design preview and is not a released feature or finished video.",
+    "Native composer crop, accessibility text, captions, asset rights and approved links require publication review.",
+    "No external messages, scheduling or publishing occurred. Buffer context was read locally only."
+  ]
+}

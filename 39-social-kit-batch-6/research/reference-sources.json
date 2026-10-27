@@ -1,0 +1,175 @@
+{
+  "researchedAt": "2026-10-23",
+  "project": "Slipstream / ProPlay",
+  "purpose": "First-party reference patterns before social template design",
+  "evidenceLimits": [
+    "Website observations are not social feed observations.",
+    "No competitor performance, conversion, profit or revenue has been established.",
+    "No reference assets downloaded; no publishing performed."
+  ],
+  "sources": [
+    {
+      "id": "f1-home",
+      "url": "https://www.formula1.com/",
+      "owner": "Formula 1",
+      "type": "first-party",
+      "access": "Accessible via research fetch and visually inspected in browser",
+      "observations": [
+        "Photo-led dominant story with subordinate cards",
+        "Editorial labels and race/session strip"
+      ],
+      "usedFor": [
+        "news hierarchy",
+        "schedule utility"
+      ],
+      "notEvidenceFor": [
+        "Instagram feed performance",
+        "licence to reuse media"
+      ]
+    },
+    {
+      "id": "f1-weekend",
+      "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-united-states-grand-prix.3yCUtnzlXLwOvhVtmsdVRK",
+      "owner": "Formula 1",
+      "type": "first-party",
+      "access": "Article text accessible",
+      "publishedAt": "2026-10-22",
+      "observations": [
+        "Repeatable event guide with track facts, strategy and historical context"
+      ],
+      "usedFor": [
+        "weekend editorial structure"
+      ],
+      "notEvidenceFor": [
+        "performance of a social post"
+      ]
+    },
+    {
+      "id": "f1-beginners",
+      "url": "https://www.formula1.com/en/page/what-is-f1",
+      "owner": "Formula 1",
+      "type": "first-party",
+      "access": "Text accessible",
+      "observations": [
+        "Question-led learning routes and terminology hub"
+      ],
+      "usedFor": [
+        "beginner carousel structure"
+      ]
+    },
+    {
+      "id": "dream-home",
+      "url": "https://www.formuladream.app/",
+      "owner": "Formula Dream",
+      "type": "first-party",
+      "access": "Text accessible and visually inspected in browser",
+      "observations": [
+        "Dark orange-glow hero with three phone screens",
+        "Single prominent app CTA and grouped capability benefits"
+      ],
+      "usedFor": [
+        "product demonstration pattern"
+      ],
+      "notEvidenceFor": [
+        "verified monthly app users",
+        "Slipstream permitted access to data/media",
+        "copying brand graphics"
+      ]
+    },
+    {
+      "id": "dream-blog",
+      "url": "https://www.formuladream.app/blog",
+      "owner": "Formula Dream",
+      "type": "first-party",
+      "access": "Text accessible",
+      "observations": [
+        "Guides, Race Analysis and Tech categories",
+        "Question/event-led headlines"
+      ],
+      "usedFor": [
+        "content families"
+      ],
+      "notEvidenceFor": [
+        "independent verification of reported race facts"
+      ]
+    },
+    {
+      "id": "dream-gap",
+      "url": "https://www.formuladream.app/f1-interactive/tools/f1-gap-visualizer",
+      "owner": "Formula Dream",
+      "type": "first-party",
+      "access": "Text accessible",
+      "observations": [
+        "Explains a time-gap-to-distance visualisation and calculation limits"
+      ],
+      "usedFor": [
+        "original explanatory diagram pattern"
+      ],
+      "notEvidenceFor": [
+        "permission to reuse graphics or dataset"
+      ]
+    },
+    {
+      "id": "neon-store",
+      "url": "https://www.formula-neon.com/",
+      "owner": "Formula Neon",
+      "type": "first-party",
+      "access": "Text accessible and visually inspected in browser",
+      "observations": [
+        "Product hero and product family organisation",
+        "App cross-promotion",
+        "Footer links instagram.com/formulaneon_/"
+      ],
+      "usedFor": [
+        "separate merchandising objective"
+      ],
+      "notEvidenceFor": [
+        "revenue",
+        "profit",
+        "share of revenue from merchandise"
+      ]
+    },
+    {
+      "id": "f1-instagram",
+      "url": "https://www.instagram.com/f1/",
+      "owner": "Formula 1",
+      "type": "first-party",
+      "access": "Research fetch failed: HTTP 429",
+      "observations": [],
+      "usedFor": []
+    },
+    {
+      "id": "dream-instagram",
+      "url": "https://www.instagram.com/formuladream_/",
+      "owner": "User-provided reference",
+      "type": "first-party profile URL",
+      "access": "Research fetch failed",
+      "observations": [],
+      "usedFor": []
+    },
+    {
+      "id": "neon-f1-instagram",
+      "url": "https://www.instagram.com/formulaneonf1/",
+      "owner": "User-provided reference",
+      "type": "first-party profile URL",
+      "access": "Research fetch failed",
+      "observations": [],
+      "usedFor": []
+    },
+    {
+      "id": "neon-store-instagram",
+      "url": "https://www.instagram.com/formulaneon_/",
+      "owner": "Formula Neon store-linked profile",
+      "type": "first-party profile URL",
+      "access": "Research fetch failed: cache miss; account link verified on store footer",
+      "observations": [],
+      "usedFor": []
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Everything Formula",
+      "reason": "Ambiguous third-party search results; intended Instagram account not verified through a first-party cross-link. No visual or performance claims made."
+    }
+  ]
+}

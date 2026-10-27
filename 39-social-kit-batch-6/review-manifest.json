@@ -1,0 +1,242 @@
+[
+  {
+    "key": "p1",
+    "title": "Weekend guide",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9194",
+    "image": "previews/72-9194.png",
+    "png": "exports/png/portrait/01-weekend-guide.png",
+    "pdf": "exports/p1.pdf"
+  },
+  {
+    "key": "p2",
+    "title": "News update",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9195",
+    "image": "previews/72-9195.png",
+    "png": "exports/png/portrait/02-news-update.png",
+    "pdf": "exports/p2.pdf"
+  },
+  {
+    "key": "p3",
+    "title": "Result summary",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9196",
+    "image": "previews/72-9196.png",
+    "png": "exports/png/portrait/03-result-summary.png",
+    "pdf": "exports/p3.pdf"
+  },
+  {
+    "key": "p4",
+    "title": "Driver spotlight",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9197",
+    "image": "previews/72-9197.png",
+    "png": "exports/png/portrait/04-driver-spotlight.png",
+    "pdf": "exports/p4.pdf"
+  },
+  {
+    "key": "p5",
+    "title": "Carousel cover",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9198",
+    "image": "previews/72-9198.png",
+    "png": "exports/png/portrait/05-carousel-cover.png",
+    "pdf": "exports/p5.pdf"
+  },
+  {
+    "key": "p6",
+    "title": "Explainer slide",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9199",
+    "image": "previews/72-9199.png",
+    "png": "exports/png/portrait/06-explainer-slide.png",
+    "pdf": "exports/p6.pdf"
+  },
+  {
+    "key": "p7",
+    "title": "Closing CTA",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9200",
+    "image": "previews/72-9200.png",
+    "png": "exports/png/portrait/07-closing-cta.png",
+    "pdf": "exports/p7.pdf"
+  },
+  {
+    "key": "p8",
+    "title": "Reel cover / product",
+    "format": "portrait",
+    "size": "1080 \u00d7 1350",
+    "nodeId": "72:9201",
+    "image": "previews/72-9201.png",
+    "png": "exports/png/portrait/08-reel-cover-product.png",
+    "pdf": "exports/p8.pdf"
+  },
+  {
+    "key": "s1",
+    "title": "Weekend guide",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9202",
+    "image": "previews/72-9202.png",
+    "png": "exports/png/square/01-weekend-guide.png",
+    "pdf": "exports/s1.pdf"
+  },
+  {
+    "key": "s2",
+    "title": "News update",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9203",
+    "image": "previews/72-9203.png",
+    "png": "exports/png/square/02-news-update.png",
+    "pdf": "exports/s2.pdf"
+  },
+  {
+    "key": "s3",
+    "title": "Result summary",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9204",
+    "image": "previews/72-9204.png",
+    "png": "exports/png/square/03-result-summary.png",
+    "pdf": "exports/s3.pdf"
+  },
+  {
+    "key": "s4",
+    "title": "Driver spotlight",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9205",
+    "image": "previews/72-9205.png",
+    "png": "exports/png/square/04-driver-spotlight.png",
+    "pdf": "exports/s4.pdf"
+  },
+  {
+    "key": "s5",
+    "title": "Carousel cover",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9206",
+    "image": "previews/72-9206.png",
+    "png": "exports/png/square/05-carousel-cover.png",
+    "pdf": "exports/s5.pdf"
+  },
+  {
+    "key": "s6",
+    "title": "Explainer slide",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9207",
+    "image": "previews/72-9207.png",
+    "png": "exports/png/square/06-explainer-slide.png",
+    "pdf": "exports/s6.pdf"
+  },
+  {
+    "key": "s7",
+    "title": "Closing CTA",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9208",
+    "image": "previews/72-9208.png",
+    "png": "exports/png/square/07-closing-cta.png",
+    "pdf": "exports/s7.pdf"
+  },
+  {
+    "key": "s8",
+    "title": "Reel cover / product",
+    "format": "square",
+    "size": "1080 \u00d7 1080",
+    "nodeId": "72:9209",
+    "image": "previews/72-9209.png",
+    "png": "exports/png/square/08-reel-cover-product.png",
+    "pdf": "exports/s8.pdf"
+  },
+  {
+    "key": "v1",
+    "title": "Weekend guide",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9210",
+    "image": "previews/72-9210.png",
+    "png": "exports/png/vertical/01-weekend-guide.png",
+    "pdf": "exports/v1.pdf"
+  },
+  {
+    "key": "v2",
+    "title": "News update",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9211",
+    "image": "previews/72-9211.png",
+    "png": "exports/png/vertical/02-news-update.png",
+    "pdf": "exports/v2.pdf"
+  },
+  {
+    "key": "v3",
+    "title": "Result summary",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9212",
+    "image": "previews/72-9212.png",
+    "png": "exports/png/vertical/03-result-summary.png",
+    "pdf": "exports/v3.pdf"
+  },
+  {
+    "key": "v4",
+    "title": "Driver spotlight",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9213",
+    "image": "previews/72-9213.png",
+    "png": "exports/png/vertical/04-driver-spotlight.png",
+    "pdf": "exports/v4.pdf"
+  },
+  {
+    "key": "v5",
+    "title": "Carousel cover",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9214",
+    "image": "previews/72-9214.png",
+    "png": "exports/png/vertical/05-carousel-cover.png",
+    "pdf": "exports/v5.pdf"
+  },
+  {
+    "key": "v6",
+    "title": "Explainer slide",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9215",
+    "image": "previews/72-9215.png",
+    "png": "exports/png/vertical/06-explainer-slide.png",
+    "pdf": "exports/v6.pdf"
+  },
+  {
+    "key": "v7",
+    "title": "Closing CTA",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9216",
+    "image": "previews/72-9216.png",
+    "png": "exports/png/vertical/07-closing-cta.png",
+    "pdf": "exports/v7.pdf"
+  },
+  {
+    "key": "v8",
+    "title": "Reel cover / product",
+    "format": "vertical",
+    "size": "1080 \u00d7 1920",
+    "nodeId": "72:9217",
+    "image": "previews/72-9217.png",
+    "png": "exports/png/vertical/08-reel-cover-product.png",
+    "pdf": "exports/v8.pdf"
+  }
+]

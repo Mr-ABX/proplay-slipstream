@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-24",
+  "purpose": "Top-aligned native clipping preserves the full cap/hair in tighter portrait boxes; raw source files remain unchanged.",
+  "viewports": [
+    {
+      "key": "s4photo",
+      "nodeId": "73:9295",
+      "kind": "Top-aligned native portrait viewport"
+    },
+    {
+      "key": "s3photo",
+      "nodeId": "73:9296",
+      "kind": "Top-aligned native portrait viewport"
+    },
+    {
+      "key": "p3photo",
+      "nodeId": "73:9297",
+      "kind": "Top-aligned native portrait viewport"
+    }
+  ],
+  "newNodeCount": 3,
+  "templatesReexported": [
+    "s4",
+    "s3",
+    "p3"
+  ]
+}

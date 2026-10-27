@@ -1,0 +1,900 @@
+{
+  "date": "2026-10-26",
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "page": {
+    "id": "0:1",
+    "name": "Final Designs/Systems"
+  },
+  "fileKey": null,
+  "sections": {
+    "lightMajor": "115:5181",
+    "dark": "121:7492",
+    "light": "121:7493",
+    "handoff": "121:7494",
+    "selectedStates": "127:8077"
+  },
+  "sourceSection": {
+    "id": "2:487",
+    "name": "04 / MAJOR SCREENS \u2014 Current app designs"
+  },
+  "majorScreens": [
+    {
+      "sourceId": "2:488",
+      "nodeId": "115:5182",
+      "name": "Slipstream / Home / Refined artwork & components",
+      "w": 390,
+      "h": 1392
+    },
+    {
+      "sourceId": "2:618",
+      "nodeId": "115:5312",
+      "name": "Slipstream / News / Editable trace v1",
+      "w": 390,
+      "h": 847.2177734375
+    },
+    {
+      "sourceId": "2:705",
+      "nodeId": "115:5399",
+      "name": "Slipstream / Driver Standings / Editable trace v1",
+      "w": 390,
+      "h": 696
+    },
+    {
+      "sourceId": "2:737",
+      "nodeId": "115:5430",
+      "name": "Slipstream / Constructors / Dark \u00b7 balanced imagery",
+      "w": 390,
+      "h": 696
+    },
+    {
+      "sourceId": "2:768",
+      "nodeId": "115:5460",
+      "name": "Slipstream / Upcoming Races / Dark \u00b7 balanced imagery",
+      "w": 390,
+      "h": 786.2177734375
+    },
+    {
+      "sourceId": "2:826",
+      "nodeId": "115:5518",
+      "name": "Slipstream / Completed Races / Dark",
+      "w": 390,
+      "h": 594.2177734375
+    },
+    {
+      "sourceId": "2:872",
+      "nodeId": "115:5563",
+      "name": "Slipstream / More / Dark \u00b7 balanced imagery",
+      "w": 390,
+      "h": 1151.017822265625
+    }
+  ],
+  "onboarding": {
+    "dark": {
+      "splash": "127:7495",
+      "welcome": "127:7496",
+      "driver": "127:7497",
+      "team": "127:7498",
+      "notifications": "127:7499",
+      "complete": "127:7500"
+    },
+    "light": {
+      "splash": "127:7501",
+      "welcome": "127:7502",
+      "driver": "127:7503",
+      "team": "127:7504",
+      "notifications": "127:7505",
+      "complete": "127:7506"
+    }
+  },
+  "selectionStates": [
+    {
+      "theme": "dark",
+      "type": "driver",
+      "i": 0,
+      "source": "127:7497",
+      "nodeId": "127:8078"
+    },
+    {
+      "theme": "dark",
+      "type": "driver",
+      "i": 1,
+      "source": "127:7497",
+      "nodeId": "127:8123"
+    },
+    {
+      "theme": "dark",
+      "type": "driver",
+      "i": 2,
+      "source": "127:7497",
+      "nodeId": "127:8168"
+    },
+    {
+      "theme": "dark",
+      "type": "driver",
+      "i": 3,
+      "source": "127:7497",
+      "nodeId": "127:8213"
+    },
+    {
+      "theme": "dark",
+      "type": "team",
+      "i": 0,
+      "source": "127:7498",
+      "nodeId": "127:8258"
+    },
+    {
+      "theme": "dark",
+      "type": "team",
+      "i": 1,
+      "source": "127:7498",
+      "nodeId": "127:8299"
+    },
+    {
+      "theme": "dark",
+      "type": "team",
+      "i": 2,
+      "source": "127:7498",
+      "nodeId": "127:8340"
+    },
+    {
+      "theme": "dark",
+      "type": "team",
+      "i": 3,
+      "source": "127:7498",
+      "nodeId": "127:8381"
+    },
+    {
+      "theme": "light",
+      "type": "driver",
+      "i": 0,
+      "source": "127:7503",
+      "nodeId": "127:8422"
+    },
+    {
+      "theme": "light",
+      "type": "driver",
+      "i": 1,
+      "source": "127:7503",
+      "nodeId": "127:8467"
+    },
+    {
+      "theme": "light",
+      "type": "driver",
+      "i": 2,
+      "source": "127:7503",
+      "nodeId": "127:8512"
+    },
+    {
+      "theme": "light",
+      "type": "driver",
+      "i": 3,
+      "source": "127:7503",
+      "nodeId": "127:8557"
+    },
+    {
+      "theme": "light",
+      "type": "team",
+      "i": 0,
+      "source": "127:7504",
+      "nodeId": "127:8602"
+    },
+    {
+      "theme": "light",
+      "type": "team",
+      "i": 1,
+      "source": "127:7504",
+      "nodeId": "127:8643"
+    },
+    {
+      "theme": "light",
+      "type": "team",
+      "i": 2,
+      "source": "127:7504",
+      "nodeId": "127:8684"
+    },
+    {
+      "theme": "light",
+      "type": "team",
+      "i": 3,
+      "source": "127:7504",
+      "nodeId": "127:8725"
+    }
+  ],
+  "buttons": {
+    "dark": {
+      "primary": {
+        "id": "127:7509",
+        "text": "127:7508",
+        "prop": "Label#127:0"
+      },
+      "secondary": {
+        "id": "127:7512",
+        "text": "127:7511",
+        "prop": "Label#127:1"
+      }
+    },
+    "light": {
+      "primary": {
+        "id": "127:7515",
+        "text": "127:7514",
+        "prop": "Label#127:2"
+      },
+      "secondary": {
+        "id": "127:7518",
+        "text": "127:7517",
+        "prop": "Label#127:3"
+      }
+    }
+  },
+  "lightCollection": {
+    "ok": true,
+    "collectionId": "VariableCollectionId:121:7475",
+    "defaultModeId": "121:0",
+    "name": "Slipstream / App / Light"
+  },
+  "lightPalette": {
+    "canvas": {
+      "id": "VariableID:121:7476",
+      "hex": "#F5F6F8",
+      "value": {
+        "r": 0.9607843137254902,
+        "g": 0.9647058823529412,
+        "b": 0.9725490196078431,
+        "a": 1
+      }
+    },
+    "surface": {
+      "id": "VariableID:121:7477",
+      "hex": "#FFFFFF",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1
+      }
+    },
+    "elevated": {
+      "id": "VariableID:121:7478",
+      "hex": "#EBEEF2",
+      "value": {
+        "r": 0.9215686274509803,
+        "g": 0.9333333333333333,
+        "b": 0.9490196078431372,
+        "a": 1
+      }
+    },
+    "text": {
+      "id": "VariableID:121:7479",
+      "hex": "#15191F",
+      "value": {
+        "r": 0.08235294117647059,
+        "g": 0.09803921568627451,
+        "b": 0.12156862745098039,
+        "a": 1
+      }
+    },
+    "muted": {
+      "id": "VariableID:121:7480",
+      "hex": "#586271",
+      "value": {
+        "r": 0.34509803921568627,
+        "g": 0.3843137254901961,
+        "b": 0.44313725490196076,
+        "a": 1
+      }
+    },
+    "border": {
+      "id": "VariableID:121:7481",
+      "hex": "#D8DEE7",
+      "value": {
+        "r": 0.8470588235294118,
+        "g": 0.8705882352941177,
+        "b": 0.9058823529411765,
+        "a": 1
+      }
+    },
+    "brand": {
+      "id": "VariableID:121:7482",
+      "hex": "#FB010B",
+      "value": {
+        "r": 0.984313725490196,
+        "g": 0.00392156862745098,
+        "b": 0.043137254901960784,
+        "a": 1
+      }
+    },
+    "brandText": {
+      "id": "VariableID:121:7483",
+      "hex": "#C9000A",
+      "value": {
+        "r": 0.788235294117647,
+        "g": 0,
+        "b": 0.0392156862745098,
+        "a": 1
+      }
+    },
+    "action": {
+      "id": "VariableID:121:7484",
+      "hex": "#D40009",
+      "value": {
+        "r": 0.8313725490196079,
+        "g": 0,
+        "b": 0.03529411764705882,
+        "a": 1
+      }
+    },
+    "selected": {
+      "id": "VariableID:121:7485",
+      "hex": "#FFF0F1",
+      "value": {
+        "r": 1,
+        "g": 0.9411764705882353,
+        "b": 0.9450980392156862,
+        "a": 1
+      }
+    },
+    "teamMercedes": {
+      "id": "VariableID:121:7486",
+      "hex": "#006B65",
+      "value": {
+        "r": 0,
+        "g": 0.4196078431372549,
+        "b": 0.396078431372549,
+        "a": 1
+      }
+    },
+    "teamFerrari": {
+      "id": "VariableID:121:7487",
+      "hex": "#B90D30",
+      "value": {
+        "r": 0.7254901960784313,
+        "g": 0.050980392156862744,
+        "b": 0.18823529411764706,
+        "a": 1
+      }
+    },
+    "teamMcLaren": {
+      "id": "VariableID:121:7488",
+      "hex": "#A64B0B",
+      "value": {
+        "r": 0.6509803921568628,
+        "g": 0.29411764705882354,
+        "b": 0.043137254901960784,
+        "a": 1
+      }
+    },
+    "teamRedBull": {
+      "id": "VariableID:121:7489",
+      "hex": "#2D5E9F",
+      "value": {
+        "r": 0.17647058823529413,
+        "g": 0.3686274509803922,
+        "b": 0.6235294117647059,
+        "a": 1
+      }
+    },
+    "warning": {
+      "id": "VariableID:121:7490",
+      "hex": "#895800",
+      "value": {
+        "r": 0.5372549019607843,
+        "g": 0.34509803921568627,
+        "b": 0,
+        "a": 1
+      }
+    },
+    "success": {
+      "id": "VariableID:121:7491",
+      "hex": "#16754D",
+      "value": {
+        "r": 0.08627450980392157,
+        "g": 0.4588235294117647,
+        "b": 0.30196078431372547,
+        "a": 1
+      }
+    }
+  },
+  "guideFrame": "128:9669",
+  "items": [
+    {
+      "id": "115:5182",
+      "label": "Home",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5312",
+      "label": "News",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5399",
+      "label": "Drivers",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5430",
+      "label": "Constructors",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5460",
+      "label": "Upcoming races",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5518",
+      "label": "Completed races",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5563",
+      "label": "More",
+      "group": "major-light"
+    },
+    {
+      "id": "127:7495",
+      "label": "Splash",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7496",
+      "label": "Welcome",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7497",
+      "label": "Favourite driver",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7498",
+      "label": "Favourite team",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7499",
+      "label": "Reminder information",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7500",
+      "label": "Setup complete",
+      "theme": "dark",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7501",
+      "label": "Splash",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7502",
+      "label": "Welcome",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7503",
+      "label": "Favourite driver",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7504",
+      "label": "Favourite team",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7505",
+      "label": "Reminder information",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7506",
+      "label": "Setup complete",
+      "theme": "light",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:8078",
+      "label": "driver selected 0",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8123",
+      "label": "driver selected 1",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8168",
+      "label": "driver selected 2",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8213",
+      "label": "driver selected 3",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8258",
+      "label": "team selected 0",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8299",
+      "label": "team selected 1",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8340",
+      "label": "team selected 2",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8381",
+      "label": "team selected 3",
+      "theme": "dark",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8422",
+      "label": "driver selected 0",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8467",
+      "label": "driver selected 1",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8512",
+      "label": "driver selected 2",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8557",
+      "label": "driver selected 3",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8602",
+      "label": "team selected 0",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8643",
+      "label": "team selected 1",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8684",
+      "label": "team selected 2",
+      "theme": "light",
+      "group": "supporting"
+    },
+    {
+      "id": "127:8725",
+      "label": "team selected 3",
+      "theme": "light",
+      "group": "supporting"
+    }
+  ],
+  "pngs": [
+    {
+      "nodeId": "115:5182",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5182.png"
+    },
+    {
+      "nodeId": "115:5312",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5312.png"
+    },
+    {
+      "nodeId": "115:5399",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5399.png"
+    },
+    {
+      "nodeId": "115:5430",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5430.png"
+    },
+    {
+      "nodeId": "115:5460",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5460.png"
+    },
+    {
+      "nodeId": "115:5518",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5518.png"
+    },
+    {
+      "nodeId": "115:5563",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/115-5563.png"
+    },
+    {
+      "nodeId": "127:7495",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7495.png"
+    },
+    {
+      "nodeId": "127:7496",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7496.png"
+    },
+    {
+      "nodeId": "127:7497",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7497.png"
+    },
+    {
+      "nodeId": "127:7498",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7498.png"
+    },
+    {
+      "nodeId": "127:7499",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7499.png"
+    },
+    {
+      "nodeId": "127:7500",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7500.png"
+    },
+    {
+      "nodeId": "127:7501",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7501.png"
+    },
+    {
+      "nodeId": "127:7502",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7502.png"
+    },
+    {
+      "nodeId": "127:7503",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7503.png"
+    },
+    {
+      "nodeId": "127:7504",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7504.png"
+    },
+    {
+      "nodeId": "127:7505",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7505.png"
+    },
+    {
+      "nodeId": "127:7506",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-7506.png"
+    },
+    {
+      "nodeId": "127:8078",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8078.png"
+    },
+    {
+      "nodeId": "127:8123",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8123.png"
+    },
+    {
+      "nodeId": "127:8168",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8168.png"
+    },
+    {
+      "nodeId": "127:8213",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8213.png"
+    },
+    {
+      "nodeId": "127:8258",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8258.png"
+    },
+    {
+      "nodeId": "127:8299",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8299.png"
+    },
+    {
+      "nodeId": "127:8340",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8340.png"
+    },
+    {
+      "nodeId": "127:8381",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8381.png"
+    },
+    {
+      "nodeId": "127:8422",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8422.png"
+    },
+    {
+      "nodeId": "127:8467",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8467.png"
+    },
+    {
+      "nodeId": "127:8512",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8512.png"
+    },
+    {
+      "nodeId": "127:8557",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8557.png"
+    },
+    {
+      "nodeId": "127:8602",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8602.png"
+    },
+    {
+      "nodeId": "127:8643",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8643.png"
+    },
+    {
+      "nodeId": "127:8684",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8684.png"
+    },
+    {
+      "nodeId": "127:8725",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/previews/127-8725.png"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "115:5182",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5182.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5312",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5312.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5399",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5399.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5430",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5430.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5460",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5460.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5518",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5518.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "115:5563",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/major-light-115-5563.pdf",
+      "group": "major-light"
+    },
+    {
+      "id": "127:7495",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7495.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7496",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7496.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7497",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7497.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7498",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7498.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7499",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7499.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7500",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-dark-127-7500.pdf",
+      "group": "onboarding-dark"
+    },
+    {
+      "id": "127:7501",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7501.pdf",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7502",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7502.pdf",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7503",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7503.pdf",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7504",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7504.pdf",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7505",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7505.pdf",
+      "group": "onboarding-light"
+    },
+    {
+      "id": "127:7506",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/40-light-mode-and-onboarding/exports/pages/onboarding-light-127-7506.pdf",
+      "group": "onboarding-light"
+    }
+  ],
+  "preservation": {
+    "baselineNodes": 11574,
+    "afterNodes": 15766,
+    "missing": [],
+    "changed": []
+  },
+  "sectionOverlaps": [],
+  "links": {
+    "checked": 173,
+    "bad": []
+  },
+  "prototypeLimits": [
+    "Linked picker examples do not persist preferences; implement actual single-select storage in Flutter.",
+    "Inner screens were outside the light-theme scope and retain their existing dark designs.",
+    "Splash is tappable in Figma; app startup must not add an artificial delay.",
+    "Notification onboarding is informational, not a mock OS prompt; defer permission until the first reminder action."
+  ],
+  "sourceRegisters": [
+    "../25-screen-consistency-polish/asset-credits.md",
+    "../21-home-refinement/asset-credits.md",
+    "../28-standings-identities/asset-credits.md",
+    "research/sources.json"
+  ]
+}

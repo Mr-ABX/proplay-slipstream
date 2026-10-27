@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-10-23",
+  "scope": "Official primary-source platform guidance for organic Instagram and WhatsApp static templates/covers",
+  "recommendedAuthoringSizes": [
+    {"width":1080,"height":1350,"ratio":"4:5","use":"feed and carousel","status":"design recommendation; not required exact platform pixels"},
+    {"width":1080,"height":1080,"ratio":"1:1","use":"square sharing update","status":"design recommendation; not WhatsApp official requirement"},
+    {"width":1080,"height":1920,"ratio":"9:16","use":"Story and Reel-cover authoring","status":"design recommendation; final placement crop preview required"}
+  ],
+  "sources": [
+    {"id":"instagram-photo","title":"Image resolution of photos you share on Instagram","url":"https://help.instagram.com/1631821640426723","publisher":"Instagram / Meta","access":"HTTP 429","verifiedClaims":[],"limitation":"Current full ratio range not freshly verified; do not claim 4:5 is the current maximum."},
+    {"id":"instagram-reel","title":"Reel size and aspect ratios on Instagram","url":"https://help.instagram.com/1038071743007909","publisher":"Instagram / Meta","access":"HTTP 429; Facebook equivalent login/temporary-block page","verifiedClaims":[],"limitation":"No fresh official cover-pixel or universal crop-safe claim established."},
+    {"id":"meta-story-ads","title":"Instagram Stories image ad specifications","url":"https://www.facebook.com/business/ads-guide/image/instagram-story","publisher":"Meta","access":"login/temporary-block response","verifiedClaims":[],"limitation":"Ad specifications must not be assumed to be organic rules."},
+    {"id":"meta-story-design","title":"Stories design requirements","url":"https://www.facebook.com/business/help/2222978001316177","publisher":"Meta","access":"login/temporary-block response","verifiedClaims":[],"limitation":"No official safe-zone pixel values asserted."},
+    {"id":"meta-publishing-api","title":"Instagram content publishing","url":"https://developers.facebook.com/docs/instagram-platform/content-publishing/","publisher":"Meta for Developers","access":"HTTP 429","verifiedClaims":[],"limitation":"Publishing API constraints not freshly verified."},
+    {"id":"whatsapp-introduction","title":"Introducing WhatsApp Channels: A Private Way to Follow What Matters","url":"https://blog.whatsapp.com/introducing-whatsapp-channels-a-private-way-to-follow-what-matters","publisher":"WhatsApp","access":"official search content accessible","verifiedClaims":["Channels are one-way broadcasts with text, photos, videos, stickers and polls"],"limitation":"Launch source; current page used for present-day channel capabilities where available."},
+    {"id":"whatsapp-current","title":"Follow what matters with Channels","url":"https://www.whatsapp.com/channels","publisher":"WhatsApp","access":"full official page accessible","verifiedClaims":["Channels are separate from personal chats and calls","Channel notifications are muted by default","Channel links or QR codes can be shared through Status and chats","Polls and voice messages supported"],"limitation":"No official image pixel requirement established."},
+    {"id":"whatsapp-create","title":"About creating a WhatsApp Channel","url":"https://faq.whatsapp.com/265055289421317","publisher":"WhatsApp Help Center","access":"official search content accessible; direct render empty","verifiedClaims":["Channel updates support images, videos, text, links, audio, stickers and polls","Channel updates are one-way; followers can react and vote"],"limitation":"No exact image specification established."}
+  ],
+  "safeAreaStatus":"Any numeric guides added to the design are Slipstream working recommendations, not official certified platform-safe pixels.",
+  "notPerformed":["publishing","account changes","native upload preview","scheduler/API upload test"]
+}

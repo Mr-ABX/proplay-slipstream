@@ -1,0 +1,173 @@
+{
+  "preparedAt": "2026-10-24",
+  "researchSnapshotDate": "2026-10-23",
+  "project": "Slipstream / ProPlay",
+  "purpose": "Review copy for eight static template families, each adapted to portrait, square and vertical layouts; not a dated publishing queue.",
+  "publicationStatus": "DRAFT_REVIEW_ONLY_NOT_PUBLISHED",
+  "placeholderRule": "Replace every {{...}} token with a verified approved destination or remove the CTA. No public Slipstream app URL, download link or handle is established here.",
+  "families": [
+    {
+      "id": "weekend-schedule",
+      "title": "Austin weekend schedule — 23–25 October 2026",
+      "instagramCaption": "Austin, at a glance. UK session times for 23–25 October 2026:\nFriday: Practice 1 18:30 BST · Practice 2 22:00 BST\nSaturday: Practice 3 18:30 BST · Qualifying 22:00 BST\nSunday: Grand Prix 20:00 GMT.\nThe UK clocks go back on Sunday, so check the timezone before setting your reminder. Save this guide.\nSources: Formula1.com US weekend timetable; GOV.UK clock-change guide.",
+      "whatsappCaption": "Austin 23–25 Oct · UK times\nFri: FP1 18:30 / FP2 22:00 BST\nSat: FP3 18:30 / Qualifying 22:00 BST\nSun: Race 20:00 GMT — clocks go back Sunday.\nFull verified schedule: {{APPROVED_SCHEDULE_URL}}",
+      "altTextSeed": "Slipstream Austin weekend schedule, 23–25 October 2026. Friday practice at 18:30 and 22:00 BST; Saturday practice at 18:30 and qualifying at 22:00 BST; Sunday race at 20:00 GMT. UK clock change noted. Describe any decorative circuit artwork as illustration, not a real event photograph.",
+      "sourceIds": [
+        "f1-us-timetable",
+        "uk-clocks"
+      ],
+      "refreshStatus": "TIME_SENSITIVE. Research snapshot 23 Oct. Built 24 Oct, after Friday sessions: do not publish unchanged as a future full-weekend reminder. Refresh session state, start times and timezone immediately before use.",
+      "rightsStatus": "Original layout/native schedule text; circuit artwork is an existing AI concept, not documentary race imagery. Confirm artwork/provenance and any marks before distribution.",
+      "publicationStatus": "REVIEW_ONLY_REFRESH_REQUIRED"
+    },
+    {
+      "id": "news-clock-change",
+      "title": "UK clock-change / race-time update",
+      "instagramCaption": "UK fans: Sunday's Austin race starts at 20:00 GMT on 25 October 2026. The UK clocks go back that morning, ending British Summer Time. Check that any manually set reminder uses GMT for Sunday. Save or share this reminder with someone watching in the UK.\nSources: official US weekend timetable and GOV.UK.",
+      "whatsappCaption": "UK reminder: Austin race, Sunday 25 Oct 2026, 20:00 GMT. Clocks go back that morning. Check manually set reminders. Schedule and explanation: {{APPROVED_TIME_UPDATE_URL}}",
+      "altTextSeed": "A Slipstream time update reading Sunday 25 October, 20:00 GMT, with a UK clock-change note. It is an editorial reminder, not a live alert.",
+      "sourceIds": [
+        "f1-us-timetable",
+        "uk-clocks"
+      ],
+      "refreshStatus": "Recheck official race start and clock-change date immediately before use. Retire after 25 Oct 2026 or clearly label archival example.",
+      "rightsStatus": "Native clock/type graphic. If a background photograph is added, complete its own rights and attribution review; source facts do not licence imagery.",
+      "publicationStatus": "REVIEW_ONLY_REFRESH_REQUIRED"
+    },
+    {
+      "id": "singapore-result",
+      "title": "Singapore published top three — 11 October 2026",
+      "instagramCaption": "Singapore, 11 October 2026: Max Verstappen leads the published race classification, ahead of Charles Leclerc and Kimi Antonelli. This is an archive result example, not a live update.\nSource: Formula1.com published race classification, research snapshot 23 October.\nImage credit: Steffen Prößdorf; source crop Mb2437; cropped archival photo.\nSource: https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(headshot).jpg\nLicence: https://creativecommons.org/licenses/by-sa/4.0/",
+      "whatsappCaption": "Singapore archive · 11 Oct 2026\n1 Verstappen · 2 Leclerc · 3 Antonelli\nFrom Formula1.com's published race classification; check the latest source for amendments. Full classification: {{APPROVED_CLASSIFICATION_URL}}",
+      "altTextSeed": "Off-white Slipstream Singapore race-result card,11 October 2026. Max Verstappen is listed first, Charles Leclerc second and Kimi Antonelli third. An archival portrait of Verstappen in racing overalls illustrates the winner.",
+      "sourceIds": [
+        "f1-singapore-classification",
+        "verstappen-photo"
+      ],
+      "refreshStatus": "Check the published classification for amendments before reuse. Keep race date and archive label. Do not mark FIA-final without the relevant FIA document.",
+      "rightsStatus": "If the prepared Verstappen portrait is retained: Steffen Prößdorf, source crop Mb2437, CC BY-SA 4.0; archival August 2024. Retain source/licence/change notice and review the editorial/personality-rights notice. Do not imply he endorses Slipstream.",
+      "publicationStatus": "REVIEW_ONLY_CLASSIFICATION_AND_ASSET_CHECK"
+    },
+    {
+      "id": "antonelli-spotlight",
+      "title": "Kimi Antonelli identity spotlight",
+      "instagramCaption": "Driver spotlight: Kimi Antonelli. Italy · car 12 · Mercedes. A simple introduction to the driver behind the number. Which driver would you like us to explain next?\nIdentity source: official Formula1.com driver profile, research snapshot 23 October 2026.\nPhoto: Kuyper; source crop Mb2437; CC BY-SA 4.0. Archival October 2025 photograph, cropped and overlaid for this design. No endorsement implied.\nImage credit: Kuyper; source crop Mb2437; cropped archival photo.\nSource: https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg\nLicence: https://creativecommons.org/licenses/by-sa/4.0/",
+      "whatsappCaption": "Driver spotlight: Kimi Antonelli · Italy · #12 · Mercedes. Official profile: {{APPROVED_DRIVER_PROFILE_URL}}\nPhoto: Kuyper / crop Mb2437, CC BY-SA 4.0; archival 2025 image, cropped for this card. {{APPROVED_IMAGE_CREDIT_URL}}",
+      "altTextSeed": "Slipstream driver spotlight for Kimi Antonelli, Italy, car 12, Mercedes. An archival portrait shows him in a blue cap and dark Mercedes shirt, alongside a large red 12.",
+      "sourceIds": [
+        "f1-antonelli",
+        "antonelli-photo"
+      ],
+      "refreshStatus": "Check current team and number before each new season or transfer-related publication. No changing season points or ranking is claimed in this caption.",
+      "rightsStatus": "Kuyper photograph, source crop Mb2437, CC BY-SA 4.0. Credit creator/source crop, link source and licence, note crop/overlay, comply with applicable ShareAlike terms for the adapted photo. Do not use as an endorsement or merchandise asset.",
+      "publicationStatus": "REVIEW_ONLY_ASSET_ATTRIBUTION_REQUIRED"
+    },
+    {
+      "id": "purple-sector-cover",
+      "title": "Race basics carousel cover",
+      "instagramCaption": "What does a purple sector mean? It marks the quickest sector recorded by any driver in that session so far. It can still be beaten. Swipe through this short guide to see how purple differs from green, then save it for your next timing-screen check.\nTiming-colour source: TAG Heuer's official F1 glossary.",
+      "whatsappCaption": "Race basics: purple means the session's quickest sector so far; green means that driver's personal best for that sector in the session. Either benchmark can change. Full guide: {{APPROVED_EXPLAINER_URL}}",
+      "altTextSeed": "Race basics carousel cover asking what a purple sector means. Purple is introduced as fastest across the session so far. This is a cover; the explanation continues on the following slide.",
+      "sourceIds": [
+        "tagheuer-timing-colours"
+      ],
+      "refreshStatus": "Recheck timing-colour conventions before release. Pair with the explainer slide and closing card, not a standalone unexplained sequence.",
+      "rightsStatus": "Original type and native diagram. No TAG Heuer/F1 artwork copied; cite factual explanation. Do not reuse the source's outdated fastest-lap bonus paragraph.",
+      "publicationStatus": "REVIEW_ONLY_PAIR_WITH_CAROUSEL"
+    },
+    {
+      "id": "purple-green-explainer",
+      "title": "Carousel explanation — purple versus green",
+      "instagramCaption": "Purple: quickest across the session so far. Green: that driver's personal best in the session. These labels compare different benchmarks; they are not a final race result.\nSource: TAG Heuer official glossary, timing-colour section only.",
+      "whatsappCaption": "Timing colours:\nPURPLE = session best so far.\nGREEN = driver's personal best in this session.\nOur diagram is illustrative, not live timing. Explanation: {{APPROVED_EXPLAINER_URL}}",
+      "altTextSeed": "Two labelled timing examples: purple means session best so far, green means the driver's personal best in the session. Any numbers or sector bars in the diagram are illustrative. The meaning is written in text, so colour alone is not required.",
+      "sourceIds": [
+        "tagheuer-timing-colours"
+      ],
+      "refreshStatus": "Check terminology and keep illustrative label on any invented timing values. No fastest-lap points rule is included.",
+      "rightsStatus": "Original diagram and paraphrased facts. Do not trace or copy the source's artwork.",
+      "publicationStatus": "REVIEW_ONLY_CAROUSEL_BODY"
+    },
+    {
+      "id": "carousel-close",
+      "title": "Carousel closing — save / follow / question",
+      "instagramCaption": "Save this guide for the next race. Follow this Slipstream page for more clear racing explanations, and tell us: which term should we explain next?",
+      "whatsappCaption": "Which racing term should we explain next? React to this update or vote in the native channel poll if one is added. Full guide: {{APPROVED_EXPLAINER_URL}}",
+      "altTextSeed": "Slipstream carousel closing card inviting viewers to save the guide, follow the page and suggest the next racing term. Decorative controls are not interactive poll buttons.",
+      "sourceIds": [],
+      "refreshStatus": "Check that the page/channel exists and the linked guide is approved. Remove any unavailable CTA. Do not invent a handle or channel URL.",
+      "rightsStatus": "Original Slipstream layout/mark; brand approval remains required. If an image is added, attach its source/licence separately.",
+      "publicationStatus": "REVIEW_ONLY_DESTINATION_CHECK"
+    },
+    {
+      "id": "product-calendar-cover",
+      "title": "Product Reel cover — calendar design preview",
+      "instagramCaption": "Slipstream design preview: a clearer view of your race weekend. This concept brings the calendar and selected-day session agenda together. Which detail would make planning your weekend easier?",
+      "whatsappCaption": "Slipstream calendar — DESIGN PREVIEW. A proposed race-planning screen, not a released-feature announcement. What would make it more useful? Approved preview/details: {{APPROVED_PREVIEW_URL}}",
+      "altTextSeed": "Slipstream product cover labelled DESIGN PREVIEW, showing the proposed calendar interface inside a phone frame. Any October dates/session data are a static research snapshot, not a live service. Describe the actual visible selection on final export.",
+      "sourceIds": [
+        "local-calendar-design"
+      ],
+      "refreshStatus": "Replace screenshot only after product review. Check visible dates, data labels and availability wording. A still cover is not a finished Reel; do not add download/store CTA until a verified release URL exists.",
+      "rightsStatus": "Existing Slipstream Figma design exported for review. Review all screenshot-contained imagery/marks and the Slipstream brand approval before public distribution.",
+      "publicationStatus": "REVIEW_ONLY_NOT_A_RELEASE_ANNOUNCEMENT"
+    }
+  ],
+  "sources": [
+    {
+      "id": "f1-us-timetable",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+      "publisher": "Formula 1",
+      "basis": "23 Oct 2026 race-data-model snapshot; scheduled session UTC times converted using Europe/London",
+      "localRecord": "../35-race-details-calendar-batch-2/race-data-model.json"
+    },
+    {
+      "id": "uk-clocks",
+      "url": "https://www.gov.uk/when-do-the-clocks-change",
+      "publisher": "GOV.UK",
+      "basis": "23 Oct research snapshot; UK clocks back 25 Oct 2026, BST to GMT"
+    },
+    {
+      "id": "f1-singapore-classification",
+      "url": "https://www.formula1.com/en/results/2026/races/1296/singapore/race-result",
+      "publisher": "Formula 1",
+      "basis": "23 Oct 2026 snapshot of published classification; independent FIA-final status not established",
+      "localRecord": "../35-race-details-calendar-batch-2/race-data-model.json"
+    },
+    {
+      "id": "f1-antonelli",
+      "url": "https://www.formula1.com/en/drivers/kimi-antonelli",
+      "publisher": "Formula 1",
+      "basis": "23 Oct 2026 profile identity snapshot"
+    },
+    {
+      "id": "tagheuer-timing-colours",
+      "url": "https://magazine.tagheuer.com/en/2025/05/06/formula-1-the-glossary-youll-want-to-know-this/",
+      "publisher": "TAG Heuer Official Magazine",
+      "basis": "Colour-code section only",
+      "exclude": "Its fastest-lap bonus-point paragraph is outdated and must not be reused."
+    },
+    {
+      "id": "antonelli-photo",
+      "url": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+      "creator": "Kuyper; source crop Mb2437",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "basis": "Existing project source/rights register; archival Oct 2025 photograph",
+      "localRecord": "../25-screen-consistency-polish/asset-credits.md"
+    },
+    {
+      "id": "verstappen-photo",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(headshot).jpg",
+      "creator": "Steffen Prößdorf; source crop Mb2437",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "basis": "Existing project source/rights register; archival Aug 2024 photograph; editorial/personality-rights notice",
+      "localRecord": "../25-screen-consistency-polish/asset-credits.md"
+    },
+    {
+      "id": "local-calendar-design",
+      "localRecord": "../35-race-details-calendar-batch-2/figma-state.json",
+      "basis": "Static Slipstream calendar design; no public app release or live backend established."
+    }
+  ],
+  "copyNote": "Public caption copy is separate from the refresh/rights review notes. Draft status still applies. Replace approved-link placeholders and refresh time-sensitive examples before use."
+}
