@@ -1,0 +1,237 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "home": "12:107",
+  "homeTables": [
+    "12:222",
+    "12:258"
+  ],
+  "homeRowComponents": [
+    "12:80",
+    "12:89"
+  ],
+  "driverScreen": "17:165",
+  "constructorScreen": "25:452",
+  "standingsComponents": [
+    "17:163",
+    "25:369"
+  ],
+  "rails": [
+    "31:1185",
+    "30:1073",
+    "I17:293;31:1185",
+    "I17:307;31:1185",
+    "I17:321;31:1185",
+    "I17:335;31:1185",
+    "I26:549;30:1073",
+    "I26:561;30:1073",
+    "I26:573;30:1073",
+    "I26:585;30:1073"
+  ],
+  "audit": {
+    "date": "2026-10-21",
+    "screens": [
+      {
+        "id": "12:107",
+        "width": 390,
+        "height": 1328,
+        "visibleTextOutsideParent": []
+      },
+      {
+        "id": "17:165",
+        "width": 390,
+        "height": 768,
+        "visibleTextOutsideParent": []
+      },
+      {
+        "id": "25:452",
+        "width": 390,
+        "height": 768,
+        "visibleTextOutsideParent": []
+      }
+    ],
+    "tables": [
+      {
+        "id": "12:222",
+        "width": 350,
+        "height": 120,
+        "outerRadius": 12,
+        "rows": [
+          {
+            "id": "12:223",
+            "y": 0,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.06666667014360428,
+                  "g": 0.08627451211214066,
+                  "b": 0.11372549086809158
+                }
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.14901961386203766,
+                  "g": 0.18039216101169586,
+                  "b": 0.21960784494876862
+                }
+              }
+            ]
+          },
+          {
+            "id": "12:232",
+            "y": 40,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.09019608050584793,
+                  "g": 0.11764705926179886,
+                  "b": 0.15294118225574493
+                }
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.14901961386203766,
+                  "g": 0.18039216101169586,
+                  "b": 0.21960784494876862
+                }
+              }
+            ]
+          },
+          {
+            "id": "12:241",
+            "y": 80,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.06666667014360428,
+                  "g": 0.08627451211214066,
+                  "b": 0.11372549086809158
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "12:258",
+        "width": 350,
+        "height": 120,
+        "outerRadius": 12,
+        "rows": [
+          {
+            "id": "12:259",
+            "y": 0,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.06666667014360428,
+                  "g": 0.08627451211214066,
+                  "b": 0.11372549086809158
+                }
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.14901961386203766,
+                  "g": 0.18039216101169586,
+                  "b": 0.21960784494876862
+                }
+              }
+            ]
+          },
+          {
+            "id": "12:268",
+            "y": 40,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.09019608050584793,
+                  "g": 0.11764705926179886,
+                  "b": 0.15294118225574493
+                }
+              }
+            ],
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.14901961386203766,
+                  "g": 0.18039216101169586,
+                  "b": 0.21960784494876862
+                }
+              }
+            ]
+          },
+          {
+            "id": "12:277",
+            "y": 80,
+            "height": 40,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "color": {
+                  "r": 0.06666667014360428,
+                  "g": 0.08627451211214066,
+                  "b": 0.11372549086809158
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "railIds": [
+      "31:1185",
+      "30:1073",
+      "I17:293;31:1185",
+      "I17:307;31:1185",
+      "I17:321;31:1185",
+      "I17:335;31:1185",
+      "I26:549;30:1073",
+      "I26:561;30:1073",
+      "I26:573;30:1073",
+      "I26:585;30:1073"
+    ],
+    "railTreatment": "2.4 px native gradient stroke; alpha fades to zero at both ends; per-team colours retained",
+    "generatedImages": 0
+  }
+}
+

@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "upcoming": "25:453",
+  "completed": "25:454",
+  "hero": "25:479",
+  "heroHeight": 180,
+  "rowMaster": "25:370",
+  "rowHeight": 92,
+  "flagRoundStack": "35:6072",
+  "roundPrefix": "35:6079",
+  "roundPropertyText": "25:391",
+  "activeButtons": [
+    "26:641",
+    "26:723"
+  ],
+  "imageOverlay": "34:5968",
+  "heroFade": "31:3072",
+  "venueComponents": {
+    "mxVenuePhoto": "34:5929",
+    "brVenuePhoto": "34:5930",
+    "qaVenuePhoto": "34:5931",
+    "sgVenuePhoto": "34:5932",
+    "bhVenuePhoto": "34:5933",
+    "azVenuePhoto": "34:5934",
+    "mxVenueClip": "34:5935",
+    "brVenueClip": "34:5936",
+    "qaVenueClip": "34:5937",
+    "sgVenueClip": "34:5938",
+    "bhVenueClip": "34:5939",
+    "azVenueClip": "34:5940"
+  },
+  "previews": {
+    "saved": [
+      {
+        "nodeId": "25:453",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/27-races-compact-polish/previews/25-453.png"
+      },
+      {
+        "nodeId": "25:454",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/27-races-compact-polish/previews/25-454.png"
+      },
+      {
+        "nodeId": "25:479",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/27-races-compact-polish/previews/25-479.png"
+      },
+      {
+        "nodeId": "26:648",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/27-races-compact-polish/previews/26-648.png"
+      },
+      {
+        "nodeId": "26:641",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/27-races-compact-polish/previews/26-641.png"
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,175 @@
+{
+  "date": "2026-10-21",
+  "screens": [
+    {
+      "id": "12:107",
+      "name": "Slipstream / Home / Refined artwork & components",
+      "width": 390,
+      "height": 1392,
+      "visibleTextNodes": 85,
+      "textOutsideImmediateParent": [],
+      "header": []
+    },
+    {
+      "id": "17:164",
+      "name": "Slipstream / News / Editable trace v1",
+      "width": 390,
+      "height": 847.2177734375,
+      "visibleTextNodes": 39,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5911",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 132.21783447265625,
+          "clipsContent": true
+        }
+      ]
+    },
+    {
+      "id": "17:165",
+      "name": "Slipstream / Driver Standings / Editable trace v1",
+      "width": 390,
+      "height": 696,
+      "visibleTextNodes": 29,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5912",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 158,
+          "clipsContent": true
+        }
+      ]
+    },
+    {
+      "id": "25:452",
+      "name": "Slipstream / Constructors / Dark · balanced imagery",
+      "width": 390,
+      "height": 696,
+      "visibleTextNodes": 29,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5913",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 158,
+          "clipsContent": true
+        }
+      ]
+    },
+    {
+      "id": "25:453",
+      "name": "Slipstream / Upcoming Races / Dark · balanced imagery",
+      "width": 390,
+      "height": 898.2177734375,
+      "visibleTextNodes": 35,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5914",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 186.21783447265625,
+          "clipsContent": true
+        }
+      ]
+    },
+    {
+      "id": "25:454",
+      "name": "Slipstream / Completed Races / Dark",
+      "width": 390,
+      "height": 630.2177734375,
+      "visibleTextNodes": 30,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5915",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 186.21783447265625,
+          "clipsContent": true
+        }
+      ]
+    },
+    {
+      "id": "25:455",
+      "name": "Slipstream / More / Dark · balanced imagery",
+      "width": 390,
+      "height": 1151.017822265625,
+      "visibleTextNodes": 35,
+      "textOutsideImmediateParent": [],
+      "header": [
+        {
+          "id": "33:5916",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 104.21783447265625,
+          "clipsContent": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Geometry audit skips hidden branches and allows 0.8px rounding tolerance.",
+    "Photographs are archival venue illustrations. Race dates, countdowns and standings are illustrative reference copy."
+  ],
+  "racesToggleComparison": [
+    {
+      "id": "25:478",
+      "width": 350,
+      "height": 44,
+      "radiusMatches": true,
+      "rootFillMatches": true,
+      "buttons": [
+        {
+          "id": "26:641",
+          "width": 169,
+          "height": 36,
+          "fillMatches": true,
+          "radiusMatches": true
+        },
+        {
+          "id": "26:642",
+          "width": 169,
+          "height": 36,
+          "fillMatches": true,
+          "radiusMatches": true
+        }
+      ]
+    },
+    {
+      "id": "25:499",
+      "width": 350,
+      "height": 44,
+      "radiusMatches": true,
+      "rootFillMatches": true,
+      "buttons": [
+        {
+          "id": "26:722",
+          "width": 169,
+          "height": 36,
+          "fillMatches": true,
+          "radiusMatches": true
+        },
+        {
+          "id": "26:723",
+          "width": 169,
+          "height": 36,
+          "fillMatches": true,
+          "radiusMatches": true
+        }
+      ]
+    }
+  ]
+}
+

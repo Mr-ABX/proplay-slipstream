@@ -1,0 +1,186 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "screenMap": [
+    {
+      "key": "home",
+      "id": "12:107",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=12-107"
+    },
+    {
+      "key": "news",
+      "id": "17:164",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=17-164"
+    },
+    {
+      "key": "drivers",
+      "id": "17:165",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=17-165"
+    },
+    {
+      "key": "constructors",
+      "id": "25:452",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=25-452"
+    },
+    {
+      "key": "upcoming",
+      "id": "25:453",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=25-453"
+    },
+    {
+      "key": "previous",
+      "id": "25:454",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=25-454"
+    },
+    {
+      "key": "more",
+      "id": "25:455",
+      "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=25-455"
+    }
+  ],
+  "nav": {
+    "setId": "31:1938",
+    "variants": [
+      {
+        "name": "Home",
+        "id": "31:1793"
+      },
+      {
+        "name": "News",
+        "id": "31:1794"
+      },
+      {
+        "name": "Standings",
+        "id": "31:1830"
+      },
+      {
+        "name": "Races",
+        "id": "31:1866"
+      },
+      {
+        "name": "More",
+        "id": "31:1902"
+      }
+    ],
+    "instances": [
+      {
+        "key": "home",
+        "id": "31:1946",
+        "slot": "31:1939",
+        "old": "12:320",
+        "state": "Home",
+        "w": 350
+      },
+      {
+        "key": "news",
+        "id": "31:1982",
+        "slot": "31:1940",
+        "old": "17:202",
+        "state": "News",
+        "w": 358
+      },
+      {
+        "key": "drivers",
+        "id": "31:2018",
+        "slot": "31:1941",
+        "old": "17:208",
+        "state": "Standings",
+        "w": 350
+      },
+      {
+        "key": "constructors",
+        "id": "31:2054",
+        "slot": "31:1942",
+        "old": "25:461",
+        "state": "Standings",
+        "w": 350
+      },
+      {
+        "key": "upcoming",
+        "id": "31:2090",
+        "slot": "31:1943",
+        "old": "25:482",
+        "state": "Races",
+        "w": 350
+      },
+      {
+        "key": "previous",
+        "id": "31:2126",
+        "slot": "31:1944",
+        "old": "25:502",
+        "state": "Races",
+        "w": 350
+      },
+      {
+        "key": "more",
+        "id": "31:2162",
+        "slot": "31:1945",
+        "old": "25:527",
+        "state": "More",
+        "w": 350
+      }
+    ],
+    "corners": {
+      "topLeft": 16,
+      "topRight": 16,
+      "bottomLeft": 0,
+      "bottomRight": 0
+    }
+  },
+  "newNewsNodes": {
+    "leadPhoto": "31:2670",
+    "leadShade": "31:2671",
+    "storyPhotoKimi": "31:2672",
+    "storyPhotoGeorge": "31:2673",
+    "storyPhotoCar": "31:2674",
+    "collectionPhoto": "31:2675",
+    "collectionShade": "31:2676",
+    "videoPhoto": "31:2677",
+    "leadKimi": "31:2678",
+    "storyKimiImage": "31:2679",
+    "storyGeorgeImage": "31:2680",
+    "storyCarImage": "31:2681",
+    "storyPhotoLewis": "31:5760",
+    "storyPhotoMax": "31:5761",
+    "storyLewisImage": "31:5762",
+    "kimiClip": "31:5767",
+    "georgeClip": "31:5768",
+    "carClip": "31:5769",
+    "lewisClip": "31:5770",
+    "maxClip": "31:5771",
+    "raceHeroTitleGroup": "31:5772",
+    "storyTopShade": "31:5773",
+    "maxPhoto": "31:5763"
+  },
+  "countryFlags": {
+    "sg": "31:2213",
+    "us": "31:5844",
+    "bh": "31:2233",
+    "br": "31:2274",
+    "az": "31:2287",
+    "mx": "31:2660",
+    "qa": "31:2669"
+  },
+  "raceNodes": {
+    "raceRowFlag": "31:2690",
+    "heroFlag": "31:3062",
+    "racesHeroShade": "31:3072",
+    "racesRowPattern": "31:3073"
+  },
+  "photoProperty": "Photo#31:23",
+  "countryFlagProperty": "Country flag#31:24",
+  "creditsFrame": "31:5903",
+  "hiddenStatusFrames": [
+    "17:180",
+    "17:203",
+    "25:456",
+    "25:463",
+    "25:484",
+    "25:504"
+  ],
+  "homeRowHeight": 48,
+  "homeRaceImageHeight": 164,
+  "moreWallpaperHeight": 88,
+  "generatedImages": 0
+}
+

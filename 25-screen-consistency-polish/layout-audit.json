@@ -1,0 +1,128 @@
+{
+  "date": "2026-10-21",
+  "screens": [
+    {
+      "key": "home",
+      "id": "12:107",
+      "width": 390,
+      "height": 1392,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:1946",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=Home",
+          "component": "31:1793"
+        }
+      ]
+    },
+    {
+      "key": "news",
+      "id": "17:164",
+      "width": 390,
+      "height": 847.2178344726562,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:1982",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=News",
+          "component": "31:1794"
+        }
+      ]
+    },
+    {
+      "key": "drivers",
+      "id": "17:165",
+      "width": 390,
+      "height": 696,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:2018",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=Standings",
+          "component": "31:1830"
+        }
+      ]
+    },
+    {
+      "key": "constructors",
+      "id": "25:452",
+      "width": 390,
+      "height": 696,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:2054",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=Standings",
+          "component": "31:1830"
+        }
+      ]
+    },
+    {
+      "key": "upcoming",
+      "id": "25:453",
+      "width": 390,
+      "height": 898.2177734375,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:2090",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=Races",
+          "component": "31:1866"
+        }
+      ]
+    },
+    {
+      "key": "previous",
+      "id": "25:454",
+      "width": 390,
+      "height": 630.2177734375,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:2126",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=Races",
+          "component": "31:1866"
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "id": "25:455",
+      "width": 390,
+      "height": 1151.017822265625,
+      "visibleTextOutsideParent": [],
+      "visibleStatusBars": [],
+      "navigation": [
+        {
+          "id": "31:2162",
+          "w": 390,
+          "h": 64,
+          "name": "Navigation / Active=More",
+          "component": "31:1902"
+        }
+      ]
+    }
+  ],
+  "generatedImages": 0,
+  "visualChecks": "Home, News, both standings pages, Races hero and cards, More wallpaper; all checked at legible export scales",
+  "note": "Final video copy changed to a shorter archive headline after bounds checks; confirmed visually."
+}
+

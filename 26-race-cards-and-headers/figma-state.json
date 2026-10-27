@@ -1,0 +1,195 @@
+{
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "date": "2026-10-21",
+  "page": "0:1",
+  "screens": {
+    "home": "12:107",
+    "news": "17:164",
+    "drivers": "17:165",
+    "constructors": "25:452",
+    "upcoming": "25:453",
+    "previous": "25:454",
+    "more": "25:455"
+  },
+  "headers": {
+    "newsHeader": "33:5911",
+    "driversHeader": "33:5912",
+    "constructorsHeader": "33:5913",
+    "upcomingHeader": "33:5914",
+    "previousHeader": "33:5915",
+    "moreHeader": "33:5916",
+    "newsHeaderImage": "33:5917",
+    "newsHeaderFade": "33:5918",
+    "driversHeaderImage": "33:5919",
+    "driversHeaderFade": "33:5920",
+    "constructorsHeaderImage": "33:5921",
+    "constructorsHeaderFade": "33:5922",
+    "upcomingHeaderImage": "33:5923",
+    "upcomingHeaderFade": "33:5924",
+    "previousHeaderImage": "33:5925",
+    "previousHeaderFade": "33:5926",
+    "moreHeaderImage": "33:5927",
+    "moreHeaderFade": "33:5928"
+  },
+  "rowComponent": "25:370",
+  "venuePhotoProperty": "Venue image#34:25",
+  "statusIconProperty": "Status icon#34:26",
+  "venueComponents": {
+    "mxVenuePhoto": "34:5929",
+    "brVenuePhoto": "34:5930",
+    "qaVenuePhoto": "34:5931",
+    "sgVenuePhoto": "34:5932",
+    "bhVenuePhoto": "34:5933",
+    "azVenuePhoto": "34:5934",
+    "mxVenueClip": "34:5935",
+    "brVenueClip": "34:5936",
+    "qaVenueClip": "34:5937",
+    "sgVenueClip": "34:5938",
+    "bhVenueClip": "34:5939",
+    "azVenueClip": "34:5940"
+  },
+  "cardFinish": {
+    "racePhotoShade": "34:5968",
+    "raceCardRail": "34:5969",
+    "raceDateDivider": "34:5970"
+  },
+  "statusLayout": {
+    "raceStatusRow": "34:6001",
+    "raceStatusIcon": "34:6008"
+  },
+  "instances": [
+    [
+      "26:648",
+      "mx"
+    ],
+    [
+      "26:658",
+      "br"
+    ],
+    [
+      "26:668",
+      "qa"
+    ],
+    [
+      "26:727",
+      "sg"
+    ],
+    [
+      "26:737",
+      "bh"
+    ],
+    [
+      "26:747",
+      "az"
+    ]
+  ],
+  "finalBakuPhoto": "34:6042",
+  "creditsNode": "34:6071",
+  "previews": {
+    "saved": [
+      {
+        "nodeId": "17:164",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/17-164.png"
+      },
+      {
+        "nodeId": "17:165",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/17-165.png"
+      },
+      {
+        "nodeId": "25:452",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/25-452.png"
+      },
+      {
+        "nodeId": "25:453",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/25-453.png"
+      },
+      {
+        "nodeId": "25:454",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/25-454.png"
+      },
+      {
+        "nodeId": "25:455",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/25-455.png"
+      },
+      {
+        "nodeId": "26:648",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/26-648.png"
+      },
+      {
+        "nodeId": "26:727",
+        "format": "PNG",
+        "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/26-race-cards-and-headers/previews/26-727.png"
+      }
+    ]
+  },
+  "photos": [
+    {
+      "key": "mx",
+      "title": "Vista aérea del Autódromo Hermanos Rodríguez 01.jpg",
+      "creator": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "date": "2025-08-16",
+      "file": "4a17e9049da67fb42cde71f7df44ad510464cd83.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez_01.jpg"
+    },
+    {
+      "key": "br",
+      "title": "Interlagos - reta - panoramio.jpg",
+      "creator": "CoelhoVoador.net",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "date": "2008-02-17",
+      "file": "dc77fab46f123084952ca7962d8e6aaf01d626de.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Interlagos_-_reta_-_panoramio.jpg"
+    },
+    {
+      "key": "qa",
+      "title": "Grand Stand.JPG",
+      "creator": "Trinidade",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2013-04-07",
+      "file": "b357cbb3410c2504a3b685aefeb452fcda6ad6cf.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grand_Stand.JPG"
+    },
+    {
+      "key": "sg",
+      "title": "Preparations for the 2023 Singapore Grand Prix - BugWarp 20.jpg",
+      "creator": "BugWarp",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "date": "2023-08-19",
+      "file": "7a737784c1d7efc3640dd7142094dfd34977b50e.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Preparations_for_the_2023_Singapore_Grand_Prix_-_BugWarp_20.jpg"
+    },
+    {
+      "key": "bh",
+      "title": "Bahrain International Circuit before the F1 race - 2024.jpg",
+      "creator": "FactFindersEnigma",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "date": "2024-02-28",
+      "file": "38229ec4155e7334647fb44049f931a3bad87d72.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit_before_the_F1_race_-_2024.jpg"
+    },
+    {
+      "key": "az",
+      "title": "MAIDEN TOWER BAKU AT NIGHT A.מגדל העחמה באקו בלילה א.jpg",
+      "creator": "Avisadehh",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "date": "2017-10-20",
+      "file": "d0170023ca7bab7e69be952398000badf5be1620.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MAIDEN_TOWER_BAKU_AT_NIGHT_A.%D7%9E%D7%92%D7%93%D7%9C_%D7%94%D7%A2%D7%97%D7%9E%D7%94_%D7%91%D7%90%D7%A7%D7%95_%D7%91%D7%9C%D7%99%D7%9C%D7%94_%D7%90.jpg"
+    }
+  ]
+}
+
