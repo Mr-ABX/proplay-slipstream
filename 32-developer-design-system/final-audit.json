@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-22",
+  "status": "Design system v1.0 handoff finalised",
+  "scope": "File organisation, original node presence, component links, shared foundation values, text bounds and visual review. Production code/runtime and destination-file copy are outside this check.",
+  "originalNodes": 4520,
+  "originalMissing": [],
+  "brokenInstanceMasterLinks": [],
+  "visibleTextOverflowInScreensGuideAndBoards": [],
+  "childrenOutsideSectionBounds": [],
+  "brandRedValues": [
+    "#FB010B",
+    "#FB010B"
+  ],
+  "fonts": [
+    "Manrope primary",
+    "Inter secondary"
+  ],
+  "boardCount": 3,
+  "appScreenCount": 7,
+  "sectionCount": 8,
+  "loosePageNodes": [],
+  "remaining": [
+    "User review of the eight-page branding guide.",
+    "Loading, empty and error screen designs when those flows are scoped.",
+    "Production checks for text scaling, contrast, safe areas and touch targets.",
+    "Destination-file component/style/variable checks when copying.",
+    "Existing draft data and third-party image/logo permission notes remain applicable."
+  ],
+  "changesThisPass": [
+    "Shared Control text style linked to new tab labels.",
+    "Reference/archive labels updated to match current placement of the raster guide.",
+    "Archive bounds tightened and three preserved items labelled.",
+    "Developer boards marked v1.0 handoff; PDF refreshed."
+  ]
+}

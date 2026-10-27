@@ -1,0 +1,698 @@
+[
+  {
+    "id": "52:2915",
+    "name": "Slipstream / Tabs / Segmented",
+    "type": "COMPONENT_SET",
+    "width": 350,
+    "height": 104,
+    "dependencies": [],
+    "properties": [
+      "Selection: First | Second",
+      "First label: text",
+      "Second label: text"
+    ]
+  },
+  {
+    "id": "52:2909",
+    "name": "Selection=First",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 44,
+    "dependencies": []
+  },
+  {
+    "id": "52:2910",
+    "name": "Selection=Second",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 44,
+    "dependencies": []
+  },
+  {
+    "id": "12:29",
+    "name": "Slipstream Home/Icon / bell",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:32",
+    "name": "Slipstream Home/Icon / calendar",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:36",
+    "name": "Slipstream Home/Icon / arrow",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:39",
+    "name": "Slipstream Home/Icon / external",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:42",
+    "name": "Slipstream Home/Icon / pin",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:46",
+    "name": "Slipstream Home/Icon / home",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:49",
+    "name": "Slipstream Home/Icon / news",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:53",
+    "name": "Slipstream Home/Icon / trophy",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:56",
+    "name": "Slipstream Home/Icon / flag",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:59",
+    "name": "Slipstream Home/Icon / grid",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:65",
+    "name": "Slipstream Home/Icon / award",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "12:69",
+    "name": "Slipstream Home/Icon button",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 32,
+    "dependencies": []
+  },
+  {
+    "id": "12:73",
+    "name": "Slipstream Home/Section heading",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 24,
+    "dependencies": []
+  },
+  {
+    "id": "12:80",
+    "name": "Slipstream Home/Driver row",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 48,
+    "dependencies": []
+  },
+  {
+    "id": "12:89",
+    "name": "Slipstream Home/Team row",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 48,
+    "dependencies": []
+  },
+  {
+    "id": "12:102",
+    "name": "Slipstream Home/Navigation item",
+    "type": "COMPONENT",
+    "width": 78,
+    "height": 52,
+    "dependencies": []
+  },
+  {
+    "id": "17:161",
+    "name": "Slipstream News/Category chip",
+    "type": "COMPONENT",
+    "width": 72,
+    "height": 28,
+    "dependencies": []
+  },
+  {
+    "id": "17:162",
+    "name": "Slipstream News/Story card",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 164,
+    "dependencies": []
+  },
+  {
+    "id": "17:163",
+    "name": "Slipstream Standings/Driver helmet card",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 108,
+    "dependencies": []
+  },
+  {
+    "id": "17:442",
+    "name": "Slipstream / Icon / search",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "17:445",
+    "name": "Slipstream / Icon / refresh",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "17:448",
+    "name": "Slipstream / Icon / bookmark",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "17:454",
+    "name": "Slipstream / Icon / share",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "25:323",
+    "name": "Slipstream / Status icons",
+    "type": "COMPONENT",
+    "width": 62,
+    "height": 14,
+    "dependencies": []
+  },
+  {
+    "id": "25:369",
+    "name": "Slipstream Dark / Constructor card",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 108,
+    "dependencies": []
+  },
+  {
+    "id": "25:370",
+    "name": "Slipstream Dark / Race row",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "25:371",
+    "name": "Slipstream Dark / Settings row",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 66,
+    "dependencies": []
+  },
+  {
+    "id": "25:444",
+    "name": "Slipstream / Icon / sun",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "26:1011",
+    "name": "Slipstream / Icon / user",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "26:1012",
+    "name": "Slipstream / Icon / shield",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "25:447",
+    "name": "Slipstream / Icon / star",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "25:448",
+    "name": "Slipstream / Icon / help",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "25:449",
+    "name": "Slipstream / Icon / info",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "25:450",
+    "name": "Slipstream / Icon / image",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "31:1689",
+    "name": "Slipstream Home/Icon / Checkered flag",
+    "type": "COMPONENT",
+    "width": 20,
+    "height": 20,
+    "dependencies": []
+  },
+  {
+    "id": "31:1702",
+    "name": "Slipstream Home / Records / Featured leader",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:1703",
+    "name": "Slipstream Home / Records / Compact statistic",
+    "type": "COMPONENT",
+    "width": 171,
+    "height": 104,
+    "dependencies": []
+  },
+  {
+    "id": "31:1938",
+    "name": "Slipstream / Navigation / Bottom bar",
+    "type": "COMPONENT_SET",
+    "width": 390,
+    "height": 464,
+    "dependencies": [],
+    "properties": [
+      "Active: Home | News | Standings | Races | More"
+    ]
+  },
+  {
+    "id": "31:1793",
+    "name": "Active=Home",
+    "type": "COMPONENT",
+    "width": 390,
+    "height": 64,
+    "dependencies": []
+  },
+  {
+    "id": "31:1794",
+    "name": "Active=News",
+    "type": "COMPONENT",
+    "width": 390,
+    "height": 64,
+    "dependencies": []
+  },
+  {
+    "id": "31:1830",
+    "name": "Active=Standings",
+    "type": "COMPONENT",
+    "width": 390,
+    "height": 64,
+    "dependencies": []
+  },
+  {
+    "id": "31:1866",
+    "name": "Active=Races",
+    "type": "COMPONENT",
+    "width": 390,
+    "height": 64,
+    "dependencies": []
+  },
+  {
+    "id": "31:1902",
+    "name": "Active=More",
+    "type": "COMPONENT",
+    "width": 390,
+    "height": 64,
+    "dependencies": []
+  },
+  {
+    "id": "31:1261",
+    "name": "Slipstream Home / Portrait / Antonelli · Kuyper CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 32,
+    "dependencies": []
+  },
+  {
+    "id": "31:1262",
+    "name": "Slipstream Home / Portrait / Russell · Jen Ross CC BY 2.0",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 32,
+    "dependencies": []
+  },
+  {
+    "id": "31:1263",
+    "name": "Slipstream Home / Portrait / Hamilton · Liauzh CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 32,
+    "dependencies": []
+  },
+  {
+    "id": "31:1315",
+    "name": "Slipstream Home / Team code placeholder / MER",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "31:1316",
+    "name": "Slipstream Home / Team code placeholder / FER",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "31:1317",
+    "name": "Slipstream Home / Team code placeholder / MCL",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "31:2213",
+    "name": "Slipstream / Country flag / SG",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2224",
+    "name": "Slipstream / Country flag / US",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2233",
+    "name": "Slipstream / Country flag / BH",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2274",
+    "name": "Slipstream / Country flag / BR",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2287",
+    "name": "Slipstream / Country flag / AZ",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2660",
+    "name": "Slipstream / Country flag / MX",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2669",
+    "name": "Slipstream / Country flag / QA",
+    "type": "COMPONENT",
+    "width": 40,
+    "height": 40,
+    "dependencies": []
+  },
+  {
+    "id": "31:2672",
+    "name": "Slipstream / News photo / Antonelli · Kuyper CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:2673",
+    "name": "Slipstream / News photo / Russell · Jen Ross CC BY 2.0",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:2674",
+    "name": "Slipstream / News photo / Mercedes car · Peter Menzel CC BY-SA 2.0",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:5760",
+    "name": "Slipstream / News photo / Hamilton · Liauzh CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:5761",
+    "name": "Slipstream / News photo / Verstappen · Steffen Prößdorf CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "width": 120,
+    "height": 84,
+    "dependencies": []
+  },
+  {
+    "id": "31:5844",
+    "name": "Slipstream / Country flag / US · compatible vector stars",
+    "type": "COMPONENT",
+    "width": 34,
+    "height": 34,
+    "dependencies": []
+  },
+  {
+    "id": "34:5929",
+    "name": "Slipstream / Venue background / MX",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "34:5930",
+    "name": "Slipstream / Venue background / BR",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "34:5931",
+    "name": "Slipstream / Venue background / QA",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "34:5932",
+    "name": "Slipstream / Venue background / SG",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "34:5933",
+    "name": "Slipstream / Venue background / BH",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "34:5934",
+    "name": "Slipstream / Venue background / AZ",
+    "type": "COMPONENT",
+    "width": 350,
+    "height": 92,
+    "dependencies": []
+  },
+  {
+    "id": "38:6576",
+    "name": "Slipstream / Team emblem / mercedes / 76",
+    "type": "COMPONENT",
+    "width": 76,
+    "height": 76,
+    "dependencies": []
+  },
+  {
+    "id": "38:6577",
+    "name": "Slipstream / Team emblem / mercedes / 32",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "38:6578",
+    "name": "Slipstream / Team emblem / ferrari / 76",
+    "type": "COMPONENT",
+    "width": 76,
+    "height": 76,
+    "dependencies": []
+  },
+  {
+    "id": "38:6579",
+    "name": "Slipstream / Team emblem / ferrari / 32",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "38:6580",
+    "name": "Slipstream / Team emblem / mclaren / 76",
+    "type": "COMPONENT",
+    "width": 76,
+    "height": 76,
+    "dependencies": []
+  },
+  {
+    "id": "38:6581",
+    "name": "Slipstream / Team emblem / mclaren / 32",
+    "type": "COMPONENT",
+    "width": 32,
+    "height": 30,
+    "dependencies": []
+  },
+  {
+    "id": "38:6582",
+    "name": "Slipstream / Team emblem / redbull / 76",
+    "type": "COMPONENT",
+    "width": 76,
+    "height": 76,
+    "dependencies": []
+  },
+  {
+    "id": "38:6583",
+    "name": "Slipstream / Helmet / antonelli / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "width": 90,
+    "height": 90,
+    "dependencies": []
+  },
+  {
+    "id": "38:6584",
+    "name": "Slipstream / Helmet / russell / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "width": 90,
+    "height": 90,
+    "dependencies": []
+  },
+  {
+    "id": "38:6585",
+    "name": "Slipstream / Helmet / hamilton / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "width": 90,
+    "height": 90,
+    "dependencies": []
+  },
+  {
+    "id": "38:6586",
+    "name": "Slipstream / Helmet / verstappen / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "width": 90,
+    "height": 90,
+    "dependencies": []
+  },
+  {
+    "id": "47:2586",
+    "name": "Slipstream / Guide / Symbol / original",
+    "type": "COMPONENT",
+    "width": 276,
+    "height": 102,
+    "dependencies": []
+  },
+  {
+    "id": "47:2596",
+    "name": "Slipstream / Guide / Symbol / white",
+    "type": "COMPONENT",
+    "width": 276,
+    "height": 102,
+    "dependencies": []
+  },
+  {
+    "id": "47:2606",
+    "name": "Slipstream / Guide / Symbol / black",
+    "type": "COMPONENT",
+    "width": 276,
+    "height": 102,
+    "dependencies": []
+  },
+  {
+    "id": "12:98",
+    "name": "Slipstream Home/Record card",
+    "type": "COMPONENT",
+    "width": 110,
+    "height": 94,
+    "dependencies": []
+  }
+]

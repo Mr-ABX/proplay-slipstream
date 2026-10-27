@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "1:2",
+    "name": "Sample Refrence",
+    "type": "RECTANGLE",
+    "x": -699,
+    "y": -648,
+    "width": 878,
+    "height": 1600,
+    "parentId": "0:1"
+  },
+  {
+    "id": "1:3",
+    "name": "logo-master-group",
+    "type": "GROUP",
+    "x": -639,
+    "y": -935,
+    "width": 397.09375,
+    "height": 140,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:5",
+    "name": "Just for refrence no need to make this one its jsut for some sections here - Slipstream F1 Home Screen 1",
+    "type": "RECTANGLE",
+    "x": -699,
+    "y": 1099,
+    "width": 839,
+    "height": 1875,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:2",
+    "name": "SLIPSTREAM F1 Constructors Standings 1",
+    "type": "RECTANGLE",
+    "x": 5041,
+    "y": -623,
+    "width": 941,
+    "height": 1672,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:3",
+    "name": "Slipstream Formula 1 Standings 1",
+    "type": "RECTANGLE",
+    "x": 4000,
+    "y": -574,
+    "width": 941,
+    "height": 1672,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:4",
+    "name": "Slipstream F1 News Dashboard 1",
+    "type": "RECTANGLE",
+    "x": 3047,
+    "y": -574,
+    "width": 853,
+    "height": 1844,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:6",
+    "name": "Slipstream Formula 1 Home Dashboard 1",
+    "type": "RECTANGLE",
+    "x": 2223,
+    "y": -574,
+    "width": 724,
+    "height": 2172,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:7",
+    "name": "Slipstream Completed Races 1",
+    "type": "RECTANGLE",
+    "x": 7298,
+    "y": -648,
+    "width": 941,
+    "height": 1672,
+    "parentId": "0:1"
+  },
+  {
+    "id": "9:8",
+    "name": "Slipstream Formula 1 Race Schedule 1",
+    "type": "RECTANGLE",
+    "x": 6257,
+    "y": -599,
+    "width": 941,
+    "height": 1672,
+    "parentId": "0:1"
+  },
+  {
+    "id": "10:12",
+    "name": "Slipstream Formula 1 More Menu 1",
+    "type": "RECTANGLE",
+    "x": 8514,
+    "y": -623,
+    "width": 863,
+    "height": 1822,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:29",
+    "name": "Slipstream Home/Icon / bell",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -574,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:32",
+    "name": "Slipstream Home/Icon / calendar",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -506,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:36",
+    "name": "Slipstream Home/Icon / arrow",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -438,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:39",
+    "name": "Slipstream Home/Icon / external",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -370,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:42",
+    "name": "Slipstream Home/Icon / pin",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -302,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:46",
+    "name": "Slipstream Home/Icon / home",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -234,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:49",
+    "name": "Slipstream Home/Icon / news",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -166,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:53",
+    "name": "Slipstream Home/Icon / trophy",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -98,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:56",
+    "name": "Slipstream Home/Icon / flag",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": -30,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:59",
+    "name": "Slipstream Home/Icon / grid",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 38,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:65",
+    "name": "Slipstream Home/Icon / award",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 106,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:69",
+    "name": "Slipstream Home/Icon button",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 174,
+    "width": 32,
+    "height": 32,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:73",
+    "name": "Slipstream Home/Section heading",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 254,
+    "width": 350,
+    "height": 24,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:80",
+    "name": "Slipstream Home/Driver row",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 326,
+    "width": 350,
+    "height": 48,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:89",
+    "name": "Slipstream Home/Team row",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 414,
+    "width": 350,
+    "height": 48,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:98",
+    "name": "Slipstream Home/Record card",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 502,
+    "width": 110,
+    "height": 94,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:102",
+    "name": "Slipstream Home/Navigation item",
+    "type": "COMPONENT",
+    "x": 10500,
+    "y": 626,
+    "width": 78,
+    "height": 52,
+    "parentId": "0:1"
+  },
+  {
+    "id": "12:107",
+    "name": "Slipstream / Home / Refined artwork & components",
+    "type": "FRAME",
+    "x": 9700,
+    "y": -574,
+    "width": 390,
+    "height": 1392,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1364",
+    "name": "Draft - Slipstream / Home / Refined artwork & components",
+    "type": "FRAME",
+    "x": 10555,
+    "y": -2698,
+    "width": 390,
+    "height": 1308,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:161",
+    "name": "Slipstream News/Category chip",
+    "type": "COMPONENT",
+    "x": 12200,
+    "y": -574,
+    "width": 72,
+    "height": 28,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:162",
+    "name": "Slipstream News/Story card",
+    "type": "COMPONENT",
+    "x": 12200,
+    "y": -480,
+    "width": 120,
+    "height": 164,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:163",
+    "name": "Slipstream Standings/Driver helmet card",
+    "type": "COMPONENT",
+    "x": 12200,
+    "y": -240,
+    "width": 350,
+    "height": 108,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:164",
+    "name": "Slipstream / News / Editable trace v1",
+    "type": "FRAME",
+    "x": 11100,
+    "y": -574,
+    "width": 390,
+    "height": 847.2177734375,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:165",
+    "name": "Slipstream / Driver Standings / Editable trace v1",
+    "type": "FRAME",
+    "x": 11600,
+    "y": -574,
+    "width": 390,
+    "height": 696,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:442",
+    "name": "Slipstream / Icon / search",
+    "type": "COMPONENT",
+    "x": 12600,
+    "y": -574,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:445",
+    "name": "Slipstream / Icon / refresh",
+    "type": "COMPONENT",
+    "x": 12600,
+    "y": -514,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:448",
+    "name": "Slipstream / Icon / bookmark",
+    "type": "COMPONENT",
+    "x": 12600,
+    "y": -454,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "17:454",
+    "name": "Slipstream / Icon / share",
+    "type": "COMPONENT",
+    "x": 12600,
+    "y": -394,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:323",
+    "name": "Slipstream / Status icons",
+    "type": "COMPONENT",
+    "x": 12600,
+    "y": -200,
+    "width": 62,
+    "height": 14,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:369",
+    "name": "Slipstream Dark / Constructor card",
+    "type": "COMPONENT",
+    "x": 15400,
+    "y": -574,
+    "width": 350,
+    "height": 108,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:370",
+    "name": "Slipstream Dark / Race row",
+    "type": "COMPONENT",
+    "x": 15400,
+    "y": -414,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:371",
+    "name": "Slipstream Dark / Settings row",
+    "type": "COMPONENT",
+    "x": 15400,
+    "y": -254,
+    "width": 350,
+    "height": 66,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:403",
+    "name": "header background image for the standings pages ad hte race page - Cinematic Red Racing Arcs on Charcoal 1",
+    "type": "RECTANGLE",
+    "x": 1078,
+    "y": -5904.5,
+    "width": 1672,
+    "height": 941,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:404",
+    "name": "ChatGPT Image 20 Oct 2026, 21_44_29 1",
+    "type": "RECTANGLE",
+    "x": 2790,
+    "y": -5987.5,
+    "width": 1536,
+    "height": 1024,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:405",
+    "name": "ChatGPT Image 20 Oct 2026, 21_44_24 1",
+    "type": "RECTANGLE",
+    "x": 4366,
+    "y": -5987.5,
+    "width": 1536,
+    "height": 1024,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:406",
+    "name": "Neon Storm Formula One Racer 1",
+    "type": "RECTANGLE",
+    "x": 1078,
+    "y": -4923.5,
+    "width": 1672,
+    "height": 941,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:407",
+    "name": "Neon Storm Formula One 1",
+    "type": "RECTANGLE",
+    "x": 2790,
+    "y": -4923.5,
+    "width": 1672,
+    "height": 941,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:408",
+    "name": "Rain-Slick Formula One Night Race 1",
+    "type": "RECTANGLE",
+    "x": 4502,
+    "y": -4923.5,
+    "width": 1672,
+    "height": 941,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:409",
+    "name": "Crimson Velocity_ Night Circuit 1",
+    "type": "RECTANGLE",
+    "x": 1078,
+    "y": -3942.5,
+    "width": 1672,
+    "height": 941,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:410",
+    "name": "home page Crimson Velocity Light Trails 1",
+    "type": "RECTANGLE",
+    "x": 2790,
+    "y": -3942.5,
+    "width": 941,
+    "height": 1672,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:444",
+    "name": "Slipstream / Icon / sun",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -574,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "26:1011",
+    "name": "Slipstream / Icon / user",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -524,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "26:1012",
+    "name": "Slipstream / Icon / shield",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -474,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:447",
+    "name": "Slipstream / Icon / star",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -424,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:448",
+    "name": "Slipstream / Icon / help",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -374,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:449",
+    "name": "Slipstream / Icon / info",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -324,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:450",
+    "name": "Slipstream / Icon / image",
+    "type": "COMPONENT",
+    "x": 15800,
+    "y": -274,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:451",
+    "name": "Brand Guidelines",
+    "type": "FRAME",
+    "x": 8239,
+    "y": -6998,
+    "width": 1029,
+    "height": 728,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:452",
+    "name": "Slipstream / Constructors / Dark · balanced imagery",
+    "type": "FRAME",
+    "x": 13200,
+    "y": -574,
+    "width": 390,
+    "height": 696,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:453",
+    "name": "Slipstream / Upcoming Races / Dark · balanced imagery",
+    "type": "FRAME",
+    "x": 13700,
+    "y": -574,
+    "width": 390,
+    "height": 786.2177734375,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:454",
+    "name": "Slipstream / Completed Races / Dark",
+    "type": "FRAME",
+    "x": 14200,
+    "y": -574,
+    "width": 390,
+    "height": 594.2177734375,
+    "parentId": "0:1"
+  },
+  {
+    "id": "25:455",
+    "name": "Slipstream / More / Dark · balanced imagery",
+    "type": "FRAME",
+    "x": 14700,
+    "y": -574,
+    "width": 390,
+    "height": 1151.017822265625,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1256",
+    "name": "Home / Sourced photography · credits in ProPlay/21",
+    "type": "FRAME",
+    "x": 16500,
+    "y": -574,
+    "width": 420,
+    "height": 600,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1261",
+    "name": "Slipstream Home / Portrait / Antonelli · Kuyper CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "x": 17000,
+    "y": -574,
+    "width": 32,
+    "height": 32,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1262",
+    "name": "Slipstream Home / Portrait / Russell · Jen Ross CC BY 2.0",
+    "type": "COMPONENT",
+    "x": 17060,
+    "y": -574,
+    "width": 32,
+    "height": 32,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1263",
+    "name": "Slipstream Home / Portrait / Hamilton · Liauzh CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "x": 17120,
+    "y": -574,
+    "width": 32,
+    "height": 32,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1315",
+    "name": "Slipstream Home / Team code placeholder / MER",
+    "type": "COMPONENT",
+    "x": 17000,
+    "y": -480,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1316",
+    "name": "Slipstream Home / Team code placeholder / FER",
+    "type": "COMPONENT",
+    "x": 17060,
+    "y": -480,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1317",
+    "name": "Slipstream Home / Team code placeholder / MCL",
+    "type": "COMPONENT",
+    "x": 17120,
+    "y": -480,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1689",
+    "name": "Slipstream Home/Icon / Checkered flag",
+    "type": "COMPONENT",
+    "x": 17400,
+    "y": 0,
+    "width": 20,
+    "height": 20,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1702",
+    "name": "Slipstream Home / Records / Featured leader",
+    "type": "COMPONENT",
+    "x": 17800,
+    "y": 0,
+    "width": 350,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1703",
+    "name": "Slipstream Home / Records / Compact statistic",
+    "type": "COMPONENT",
+    "x": 18200,
+    "y": 0,
+    "width": 171,
+    "height": 104,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:1938",
+    "name": "Slipstream / Navigation / Bottom bar",
+    "type": "COMPONENT_SET",
+    "x": 20000,
+    "y": 0,
+    "width": 390,
+    "height": 464,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2198",
+    "name": "News source / Mercedes car · Peter Menzel · CC BY-SA 2.0",
+    "type": "RECTANGLE",
+    "x": 19570,
+    "y": -113,
+    "width": 400,
+    "height": 225,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2213",
+    "name": "Slipstream / Country flag / SG",
+    "type": "COMPONENT",
+    "x": 20451,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2224",
+    "name": "Slipstream / Country flag / US",
+    "type": "COMPONENT",
+    "x": 20526,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2233",
+    "name": "Slipstream / Country flag / BH",
+    "type": "COMPONENT",
+    "x": 20601,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2274",
+    "name": "Slipstream / Country flag / BR",
+    "type": "COMPONENT",
+    "x": 20676,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2287",
+    "name": "Slipstream / Country flag / AZ",
+    "type": "COMPONENT",
+    "x": 20751,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2660",
+    "name": "Slipstream / Country flag / MX",
+    "type": "COMPONENT",
+    "x": 20826,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2669",
+    "name": "Slipstream / Country flag / QA",
+    "type": "COMPONENT",
+    "x": 20901,
+    "y": 696,
+    "width": 40,
+    "height": 40,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2672",
+    "name": "Slipstream / News photo / Antonelli · Kuyper CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "x": 21000,
+    "y": 0,
+    "width": 120,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2673",
+    "name": "Slipstream / News photo / Russell · Jen Ross CC BY 2.0",
+    "type": "COMPONENT",
+    "x": 21150,
+    "y": 0,
+    "width": 120,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:2674",
+    "name": "Slipstream / News photo / Mercedes car · Peter Menzel CC BY-SA 2.0",
+    "type": "COMPONENT",
+    "x": 21300,
+    "y": 0,
+    "width": 120,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:5760",
+    "name": "Slipstream / News photo / Hamilton · Liauzh CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "x": 21500,
+    "y": 0,
+    "width": 120,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:5761",
+    "name": "Slipstream / News photo / Verstappen · Steffen Prößdorf CC BY-SA 4.0",
+    "type": "COMPONENT",
+    "x": 21650,
+    "y": 0,
+    "width": 120,
+    "height": 84,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:5844",
+    "name": "Slipstream / Country flag / US · compatible vector stars",
+    "type": "COMPONENT",
+    "x": 21000,
+    "y": 760,
+    "width": 34,
+    "height": 34,
+    "parentId": "0:1"
+  },
+  {
+    "id": "31:5903",
+    "name": "Slipstream / News image credits / Handoff reference",
+    "type": "FRAME",
+    "x": 22200,
+    "y": 1200,
+    "width": 880,
+    "height": 533,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5929",
+    "name": "Slipstream / Venue background / MX",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 0,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5930",
+    "name": "Slipstream / Venue background / BR",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 150,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5931",
+    "name": "Slipstream / Venue background / QA",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 300,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5932",
+    "name": "Slipstream / Venue background / SG",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 450,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5933",
+    "name": "Slipstream / Venue background / BH",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 600,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:5934",
+    "name": "Slipstream / Venue background / AZ",
+    "type": "COMPONENT",
+    "x": 23200,
+    "y": 750,
+    "width": 350,
+    "height": 92,
+    "parentId": "0:1"
+  },
+  {
+    "id": "34:6071",
+    "name": "Race photo credits / licences / 2026-10-21",
+    "type": "TEXT",
+    "x": 23800,
+    "y": 1300,
+    "width": 720,
+    "height": 741,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6576",
+    "name": "Slipstream / Team emblem / mercedes / 76",
+    "type": "COMPONENT",
+    "x": 24800,
+    "y": 0,
+    "width": 76,
+    "height": 76,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6577",
+    "name": "Slipstream / Team emblem / mercedes / 32",
+    "type": "COMPONENT",
+    "x": 25000,
+    "y": 0,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6578",
+    "name": "Slipstream / Team emblem / ferrari / 76",
+    "type": "COMPONENT",
+    "x": 24800,
+    "y": 120,
+    "width": 76,
+    "height": 76,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6579",
+    "name": "Slipstream / Team emblem / ferrari / 32",
+    "type": "COMPONENT",
+    "x": 25000,
+    "y": 120,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6580",
+    "name": "Slipstream / Team emblem / mclaren / 76",
+    "type": "COMPONENT",
+    "x": 24800,
+    "y": 240,
+    "width": 76,
+    "height": 76,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6581",
+    "name": "Slipstream / Team emblem / mclaren / 32",
+    "type": "COMPONENT",
+    "x": 25000,
+    "y": 240,
+    "width": 32,
+    "height": 30,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6582",
+    "name": "Slipstream / Team emblem / redbull / 76",
+    "type": "COMPONENT",
+    "x": 24800,
+    "y": 360,
+    "width": 76,
+    "height": 76,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6583",
+    "name": "Slipstream / Helmet / antonelli / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "x": 25300,
+    "y": 0,
+    "width": 90,
+    "height": 90,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6584",
+    "name": "Slipstream / Helmet / russell / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "x": 25300,
+    "y": 120,
+    "width": 90,
+    "height": 90,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6585",
+    "name": "Slipstream / Helmet / hamilton / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "x": 25300,
+    "y": 240,
+    "width": 90,
+    "height": 90,
+    "parentId": "0:1"
+  },
+  {
+    "id": "38:6586",
+    "name": "Slipstream / Helmet / verstappen / FIA 2025 draft reference",
+    "type": "COMPONENT",
+    "x": 25300,
+    "y": 360,
+    "width": 90,
+    "height": 90,
+    "parentId": "0:1"
+  },
+  {
+    "id": "40:6894",
+    "name": "Helmets and team logos / Sources and production rights status",
+    "type": "TEXT",
+    "x": 24800,
+    "y": 650,
+    "width": 850,
+    "height": 342,
+    "parentId": "0:1"
+  },
+  {
+    "id": "45:2585",
+    "name": "Slipstream / Brand Guidelines / Complete v1.0 / 01–08",
+    "type": "SECTION",
+    "x": 10000,
+    "y": -11000,
+    "width": 5120,
+    "height": 1900,
+    "parentId": "0:1"
+  },
+  {
+    "id": "47:2586",
+    "name": "Slipstream / Guide / Symbol / original",
+    "type": "COMPONENT",
+    "x": 13433,
+    "y": -11596,
+    "width": 276,
+    "height": 102,
+    "parentId": "0:1"
+  },
+  {
+    "id": "47:2596",
+    "name": "Slipstream / Guide / Symbol / white",
+    "type": "COMPONENT",
+    "x": 13433,
+    "y": -11446,
+    "width": 276,
+    "height": 102,
+    "parentId": "0:1"
+  },
+  {
+    "id": "47:2606",
+    "name": "Slipstream / Guide / Symbol / black",
+    "type": "COMPONENT",
+    "x": 13433,
+    "y": -11296,
+    "width": 276,
+    "height": 102,
+    "parentId": "0:1"
+  },
+  {
+    "id": "48:2763",
+    "name": "Rectangle 1",
+    "type": "RECTANGLE",
+    "x": 9360,
+    "y": -5912,
+    "width": 111,
+    "height": 106,
+    "parentId": "0:1"
+  }
+]

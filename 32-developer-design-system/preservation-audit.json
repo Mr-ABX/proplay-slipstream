@@ -1,0 +1,165 @@
+{
+  "originalNodeCount": 4520,
+  "missing": [],
+  "changed": [],
+  "childPositionChanges": [
+    "1:4",
+    "1:5",
+    "1:6",
+    "1:7",
+    "1:8",
+    "1:9",
+    "1:10",
+    "1:11",
+    "1:12"
+  ],
+  "groupTranslation": [
+    {
+      "id": "1:4",
+      "delta": [
+        679,
+        1035
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:5",
+      "delta": [
+        678.9999990463257,
+        1035
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:6",
+      "delta": [
+        679.0000057220459,
+        1034.9999923706055
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:7",
+      "delta": [
+        679.0000114440918,
+        1035.0000228881836
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:8",
+      "delta": [
+        679.0000305175781,
+        1035.000015258789
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:9",
+      "delta": [
+        679.0000286102295,
+        1034.9999694824219
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:10",
+      "delta": [
+        679.0000133514404,
+        1035.0000076293945
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:11",
+      "delta": [
+        679.000020980835,
+        1035
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    },
+    {
+      "id": "1:12",
+      "delta": [
+        679.0000057220459,
+        1034.9999694824219
+      ],
+      "expected": [
+        679,
+        1035
+      ],
+      "ok": true
+    }
+  ],
+  "note": "Original logo GROUP descendant coordinates translate with the group. Their offsets match the group move within 0.001 px. All other original child coordinates are unchanged.",
+  "boardTextOverflows": [],
+  "finalPageSections": [
+    {
+      "id": "52:2893",
+      "name": "00 / START HERE — Developer Design System"
+    },
+    {
+      "id": "52:2894",
+      "name": "01 / COMPONENTS — Reusable masters"
+    },
+    {
+      "id": "52:2895",
+      "name": "02 / SCREENS — Current app designs"
+    },
+    {
+      "id": "45:2585",
+      "name": "03 / BRAND — Editable guidelines v1.0 (review pending)"
+    },
+    {
+      "id": "52:2896",
+      "name": "04 / ASSETS — Swappable identities & photos"
+    },
+    {
+      "id": "52:2897",
+      "name": "90 / REFERENCES — Original screenshots & artwork"
+    },
+    {
+      "id": "52:2914",
+      "name": "91 / ARTWORK — Original supplied image sources"
+    },
+    {
+      "id": "52:2898",
+      "name": "99 / PRESERVED — Earlier drafts & original guide"
+    }
+  ],
+  "looseTopLevelNodes": [],
+  "namingChanges": "Page, variable collections and text-style names were made consistent. Their IDs and bound visual values remain intact.",
+  "scope": "Tree and geometry comparison plus visual review. No production Flutter implementation or third-party asset licence audit performed."
+}

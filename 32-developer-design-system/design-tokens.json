@@ -1,0 +1,273 @@
+{
+  "version": "1.0",
+  "date": "2026-10-22",
+  "source": "Measured from existing Slipstream app frames and shared components; unchanged current design.",
+  "referenceScreen": {
+    "width": 390,
+    "sideInsets": 20,
+    "contentWidth": 350
+  },
+  "colors": {
+    "color/canvas": "#080A0E",
+    "color/surface": "#111419",
+    "color/soft": "#20242C",
+    "color/ink": "#F4F5F7",
+    "color/muted": "#A7AFBC",
+    "color/border": "#2B3039",
+    "color/accent": "#FB010B",
+    "color/accentSoft": "#2B1011",
+    "color/teal": "#00CFC4",
+    "color/orange": "#FF9B40",
+    "color/blue": "#6FB3FF",
+    "color/white": "#FFFFFF"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32
+  ],
+  "radii": {
+    "selectedTab": 10,
+    "standingsCard": 12,
+    "raceAndRecordCard": 14,
+    "navigationTop": 16,
+    "navigationBottom": 0
+  },
+  "typography": [
+    {
+      "name": "Slipstream / Type / Page title",
+      "font": {
+        "family": "Manrope",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "size": 34,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 110.00000238418579
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Hero title",
+      "font": {
+        "family": "Manrope",
+        "style": "ExtraBold",
+        "variationSettings": {
+          "wght": 800
+        }
+      },
+      "size": 24,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 103.99999618530273
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Section",
+      "font": {
+        "family": "Manrope",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      "size": 18,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 125
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Card title",
+      "font": {
+        "family": "Manrope",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      "size": 15,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 120.00000476837158
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Body",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 12,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Metadata",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 10,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 135.0000023841858
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Compact label",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 8,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 125
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Statistic",
+      "font": {
+        "family": "Inter",
+        "style": "Bold",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 700
+        }
+      },
+      "size": 22,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 114.99999761581421
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Logo wordmark",
+      "font": {
+        "family": "Inter",
+        "style": "Bold Italic",
+        "variationSettings": {
+          "slnt": -10,
+          "wght": 700
+        }
+      },
+      "size": 14,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 110.00000238418579
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Driver identity",
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      },
+      "size": 10,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 110.00000238418579
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "name": "Slipstream / Type / Control",
+      "font": {
+        "family": "Manrope",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      "size": 14,
+      "lineHeight": {
+        "unit": "PIXELS",
+        "value": 18
+      },
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  ],
+  "borders": {
+    "standard": 1,
+    "sourceRaceRow": 0.7
+  },
+  "icons": {
+    "standard": 20,
+    "small": 16,
+    "visualIconButton": 32
+  },
+  "implementationGuidance": {
+    "touchTargets": "Use 44–48 logical-pixel touch areas; visual glyphs may be smaller.",
+    "states": "Loading, empty and error behaviours are guidance; only existing default/selected variants are built.",
+    "text": "Allow text scaling and wrapping. Compact 8px labels are historical dense UI, not a general minimum.",
+    "theme": "Use semantic brand tokens; preserve separate team identity colours.",
+    "copy": "Test a bundle in the destination and verify local component/style/variable dependencies."
+  }
+}

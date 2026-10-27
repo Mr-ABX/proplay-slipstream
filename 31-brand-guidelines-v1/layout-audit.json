@@ -1,0 +1,284 @@
+{
+  "date": "2026-10-22",
+  "primary": "#FB010B",
+  "primaryFont": "Manrope",
+  "secondaryFont": "Inter",
+  "frames": [
+    {
+      "id": "47:2616",
+      "name": "01 / Cover / Brand Guidelines v1.0",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 9,
+      "fonts": {
+        "Inter": 7,
+        "Manrope": 2
+      }
+    },
+    {
+      "id": "47:2617",
+      "name": "02 / Logo system / Brand Guidelines v1.0",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 12,
+      "fonts": {
+        "Inter": 11,
+        "Manrope": 1
+      }
+    },
+    {
+      "id": "47:2618",
+      "name": "03 / Brand foundations / Brand Guidelines v1.0",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 26,
+      "fonts": {
+        "Inter": 24,
+        "Manrope": 2
+      }
+    },
+    {
+      "id": "51:2764",
+      "name": "04 / Logo usage / Brand Guidelines",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 18,
+      "fonts": {
+        "Inter": 12,
+        "Manrope": 6
+      }
+    },
+    {
+      "id": "51:2765",
+      "name": "05 / Typography / Brand Guidelines",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 15,
+      "fonts": {
+        "Inter": 9,
+        "Manrope": 6
+      }
+    },
+    {
+      "id": "51:2766",
+      "name": "06 / Visual language / Brand Guidelines",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 16,
+      "fonts": {
+        "Inter": 10,
+        "Manrope": 6
+      }
+    },
+    {
+      "id": "51:2767",
+      "name": "07 / Digital applications / Brand Guidelines",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 21,
+      "fonts": {
+        "Inter": 11,
+        "Manrope": 10
+      }
+    },
+    {
+      "id": "51:2768",
+      "name": "08 / Handoff / Brand Guidelines",
+      "w": 1200,
+      "h": 849,
+      "visibleText": 12,
+      "fonts": {
+        "Inter": 8,
+        "Manrope": 4
+      }
+    },
+    {
+      "id": "12:107",
+      "name": "Slipstream / Home / Refined artwork & components",
+      "w": 390,
+      "h": 1392,
+      "visibleText": 82,
+      "fonts": {
+        "Inter": 52,
+        "Manrope": 30
+      }
+    },
+    {
+      "id": "17:164",
+      "name": "Slipstream / News / Editable trace v1",
+      "w": 390,
+      "h": 847.2177734375,
+      "visibleText": 39,
+      "fonts": {
+        "Inter": 18,
+        "Manrope": 21
+      }
+    },
+    {
+      "id": "17:165",
+      "name": "Slipstream / Driver Standings / Editable trace v1",
+      "w": 390,
+      "h": 696,
+      "visibleText": 29,
+      "fonts": {
+        "Manrope": 13,
+        "Inter": 16
+      }
+    },
+    {
+      "id": "25:452",
+      "name": "Slipstream / Constructors / Dark · balanced imagery",
+      "w": 390,
+      "h": 696,
+      "visibleText": 29,
+      "fonts": {
+        "Manrope": 13,
+        "Inter": 16
+      }
+    },
+    {
+      "id": "25:453",
+      "name": "Slipstream / Upcoming Races / Dark · balanced imagery",
+      "w": 390,
+      "h": 786.2177734375,
+      "visibleText": 38,
+      "fonts": {
+        "Inter": 23,
+        "Manrope": 15
+      }
+    },
+    {
+      "id": "25:454",
+      "name": "Slipstream / Completed Races / Dark",
+      "w": 390,
+      "h": 594.2177734375,
+      "visibleText": 33,
+      "fonts": {
+        "Inter": 20,
+        "Manrope": 13
+      }
+    },
+    {
+      "id": "25:455",
+      "name": "Slipstream / More / Dark · balanced imagery",
+      "w": 390,
+      "h": 1151.017822265625,
+      "visibleText": 35,
+      "fonts": {
+        "Inter": 13,
+        "Manrope": 22
+      }
+    },
+    {
+      "id": "31:1938",
+      "name": "Slipstream / Navigation / Bottom bar",
+      "w": 390,
+      "h": 464,
+      "visibleText": 25,
+      "fonts": {
+        "Manrope": 25
+      }
+    }
+  ],
+  "textOverflows": [],
+  "remainingReds": [
+    {
+      "root": "17:165",
+      "id": "I17:321;31:1177",
+      "name": "Broad-band",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;31:1179",
+      "name": "Outer-band",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;31:1180",
+      "name": "Fade-band",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;17:209",
+      "name": "rank",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Helmet field / Editable team texture/Position badge",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;17:210",
+      "name": "number",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Helmet field / Editable team texture",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;17:212",
+      "name": "team",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Driver identity",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "17:165",
+      "id": "I17:321;31:1162",
+      "name": "Team underline",
+      "path": "/Slipstream / Driver Standings / Editable trace v1/Driver standings/helmetI2/Driver identity",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;30:1065",
+      "name": "Broad-band",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;30:1067",
+      "name": "Outer-band",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;30:1068",
+      "name": "Fade-band",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/Team colour wash + diagonal bands + curved rail / Editable vectors",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;25:386",
+      "name": "teamRankText",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/Logo field / Editable diagonal texture/teamRank",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;29:1053",
+      "name": "P1",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/teamInfo/Position · points",
+      "hex": "#FA0737"
+    },
+    {
+      "root": "25:452",
+      "id": "I26:561;25:390",
+      "name": "teamProgress",
+      "path": "/Slipstream / Constructors / Dark · balanced imagery/cList/cTeam1/teamInfo",
+      "hex": "#FA0737"
+    }
+  ],
+  "scope": "Visible text bounds within immediate containers on eight guide pages and seven app frames; visual review at 0.8–1x. This is not a production app/accessibility audit.",
+  "remainingRedsNote": "Remaining #FA0737 fills listed here belong to Ferrari team identities and are deliberately preserved.",
+  "guideCounts": {
+    "text": 129,
+    "vectors": 64,
+    "imageNodes": 1
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "brand": {
+    "primary": "#FB010B",
+    "primaryRGB": [
+      251,
+      1,
+      11
+    ],
+    "primaryRole": "Accents, identity and selected states",
+    "redVariables": [
+      "VariableID:12:8",
+      "VariableID:25:360"
+    ]
+  },
+  "neutrals": {
+    "canvas": "#080A0E",
+    "surface": "#111419",
+    "elevated": "#20242C",
+    "text": "#F4F5F7",
+    "muted": "#A7AFBC",
+    "border": "#2B3039"
+  },
+  "editorial": {
+    "paper": "#F4F2ED",
+    "ink": "#161B22",
+    "muted": "#606874",
+    "line": "#D9DAD7"
+  },
+  "type": {
+    "primary": {
+      "family": "Manrope",
+      "roles": [
+        "Headings",
+        "Card titles",
+        "Tabs",
+        "Actions",
+        "Navigation"
+      ],
+      "weights": [
+        500,
+        700,
+        800
+      ]
+    },
+    "secondary": {
+      "family": "Inter",
+      "roles": [
+        "Body",
+        "Metadata",
+        "Race statistics",
+        "Timing"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    },
+    "logoWordmark": "Existing Inter Bold Italic lockup preserved"
+  },
+  "selectedTab": {
+    "gradient": [
+      {
+        "position": 0,
+        "color": "#74151A"
+      },
+      {
+        "position": 0.4,
+        "color": "#431114"
+      },
+      {
+        "position": 1,
+        "color": "#240D0E"
+      }
+    ],
+    "border": "#FB010B",
+    "borderWidth": 1,
+    "innerShadow": {
+      "color": "#FB010B",
+      "opacity": 0.4,
+      "radius": 7,
+      "x": 0,
+      "y": 1
+    },
+    "outerShadow": {
+      "color": "#FB010B",
+      "opacity": 0.12,
+      "radius": 5,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "logo": {
+    "clearSpace": "One quarter of symbol height on each side",
+    "minimumDigitalSymbolWidth": 40
+  },
+  "teamColours": "Separate identities; not aliases of brand red",
+  "scope": "Figma foundations; production implementation and accessibility validation remain separate."
+}

@@ -1,0 +1,792 @@
+{
+  "date": "2026-10-23",
+  "userReportedFile": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "page": "Final Designs/Systems",
+  "fileKeyVerified": false,
+  "section": "42:3052",
+  "frames": [
+    "42:3081",
+    "42:3082",
+    "42:3083",
+    "42:3084"
+  ],
+  "localCollection": {
+    "ok": true,
+    "collectionId": "VariableCollectionId:42:3051",
+    "defaultModeId": "42:0",
+    "name": "Slipstream / Local app foundations"
+  },
+  "variables": {
+    "collections": [
+      {
+        "id": "VariableCollectionId:42:3051",
+        "name": "Slipstream / Local app foundations",
+        "key": "81e6b27e9bc1adb329f6b7d1ca06319c34b718a5",
+        "defaultModeId": "42:0",
+        "modes": [
+          {
+            "modeId": "42:0",
+            "name": "Mode 1"
+          }
+        ],
+        "variableIds": [
+          "VariableID:42:3053",
+          "VariableID:42:3054",
+          "VariableID:42:3055",
+          "VariableID:42:3056",
+          "VariableID:42:3057",
+          "VariableID:42:3058",
+          "VariableID:42:3059",
+          "VariableID:42:3060",
+          "VariableID:42:3061",
+          "VariableID:42:3062",
+          "VariableID:42:3063",
+          "VariableID:42:3064",
+          "VariableID:42:3065",
+          "VariableID:42:3066",
+          "VariableID:42:3067",
+          "VariableID:42:3068",
+          "VariableID:42:3069",
+          "VariableID:42:3070",
+          "VariableID:42:3071"
+        ]
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:42:3053",
+        "name": "color/canvas",
+        "key": "4a3be041f8bb43fc318f1e85e83e0ac507794a6f",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.0313725508749485,
+            "g": 0.03921568766236305,
+            "b": 0.054901961237192154,
+            "a": 1,
+            "hex": "#080A0E"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3054",
+        "name": "color/surface",
+        "key": "2729aae0972fc562e98706fb60a9e5a926bdb07a",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.06666667014360428,
+            "g": 0.0784313753247261,
+            "b": 0.09803921729326248,
+            "a": 1,
+            "hex": "#111419"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3055",
+        "name": "color/elevated",
+        "key": "8be60ffe5d88fa4f167cb8d26b55b9dfe23a98ae",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.125490203499794,
+            "g": 0.1411764770746231,
+            "b": 0.1725490242242813,
+            "a": 1,
+            "hex": "#20242C"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3056",
+        "name": "color/text",
+        "key": "f5563953a9ed6fd02230af442bd0191c4fbc7941",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.95686274766922,
+            "g": 0.9607843160629272,
+            "b": 0.9686274528503418,
+            "a": 1,
+            "hex": "#F4F5F7"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3057",
+        "name": "color/muted",
+        "key": "82df88a2428b31b0e567a1fb74f561fe43bb2492",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.6549019813537598,
+            "g": 0.686274528503418,
+            "b": 0.7372549176216125,
+            "a": 1,
+            "hex": "#A7AFBC"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3058",
+        "name": "color/border",
+        "key": "cd98325b4dae8ab4f5a2cb9a84402cd4084819c7",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.16862745583057404,
+            "g": 0.1882352977991104,
+            "b": 0.2235294133424759,
+            "a": 1,
+            "hex": "#2B3039"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3059",
+        "name": "color/brand",
+        "key": "d050981aa70ddca41a8f402c102937baa41cdd91",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.9843137264251709,
+            "g": 0.003921568859368563,
+            "b": 0.04313725605607033,
+            "a": 1,
+            "hex": "#FB010B"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3060",
+        "name": "color/teamMercedes",
+        "key": "358108cb067a24bcd5a4c2c09afeb705e72fd9c0",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0,
+            "g": 0.8117647171020508,
+            "b": 0.7686274647712708,
+            "a": 1,
+            "hex": "#00CFC4"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3061",
+        "name": "color/teamFerrari",
+        "key": "c76e80fea64723029ee786cccf1770a4298fd9c8",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 0.9803921580314636,
+            "g": 0.027450980618596077,
+            "b": 0.21568627655506134,
+            "a": 1,
+            "hex": "#FA0737"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3062",
+        "name": "color/teamMcLaren",
+        "key": "642b5c69f059a4b47383ed2fe183a70078855636",
+        "resolvedType": "COLOR",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": {
+            "r": 1,
+            "g": 0.6078431606292725,
+            "b": 0.250980406999588,
+            "a": 1,
+            "hex": "#FF9B40"
+          }
+        }
+      },
+      {
+        "id": "VariableID:42:3063",
+        "name": "space/4",
+        "key": "d0c7e255ea42689449f16429c6431bfc0ad744e2",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 4
+        }
+      },
+      {
+        "id": "VariableID:42:3064",
+        "name": "space/8",
+        "key": "3aee4b8bdc0517345cb1a9ac5f5c9241288b85ba",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 8
+        }
+      },
+      {
+        "id": "VariableID:42:3065",
+        "name": "space/12",
+        "key": "5c9884275c902f47c9430bdd13bb5679f10b9df3",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 12
+        }
+      },
+      {
+        "id": "VariableID:42:3066",
+        "name": "space/16",
+        "key": "414d89fccdd4e7379a33798e791a9c479fa01796",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 16
+        }
+      },
+      {
+        "id": "VariableID:42:3067",
+        "name": "space/20",
+        "key": "eaf51655cb5e2e270b360e0e510e816ce6827ac9",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 20
+        }
+      },
+      {
+        "id": "VariableID:42:3068",
+        "name": "space/24",
+        "key": "a7f1a97856e63ebbc2271c302e243fa3231d26e7",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 24
+        }
+      },
+      {
+        "id": "VariableID:42:3069",
+        "name": "radius/control",
+        "key": "e328302005fc27f85c5050d930680f5334939f04",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 10
+        }
+      },
+      {
+        "id": "VariableID:42:3070",
+        "name": "radius/card",
+        "key": "5fea1840de0d10a7af420da49d72e6dea39159b8",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 14
+        }
+      },
+      {
+        "id": "VariableID:42:3071",
+        "name": "radius/standings",
+        "key": "cb5fc111a8e37d02c3b3879e175d84874dcdbda0",
+        "resolvedType": "FLOAT",
+        "collectionId": "VariableCollectionId:42:3051",
+        "valuesByMode": {
+          "42:0": 12
+        }
+      }
+    ]
+  },
+  "textStyles": {
+    "paints": [],
+    "texts": [
+      {
+        "id": "S:db49742ad404898302f8475726c9e4d708357637,",
+        "name": "Slipstream / Local / Page",
+        "key": "db49742ad404898302f8475726c9e4d708357637",
+        "description": "",
+        "fontName": {
+          "family": "Manrope",
+          "style": "ExtraBold",
+          "variationSettings": {
+            "wght": 800
+          }
+        },
+        "fontSize": 28,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 32
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:5a2b9cc70e58b9ea55b92099eb95ca772c734818,",
+        "name": "Slipstream / Local / Hero",
+        "key": "5a2b9cc70e58b9ea55b92099eb95ca772c734818",
+        "description": "",
+        "fontName": {
+          "family": "Manrope",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 28
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:efdf2a3df6dc619135c605ccf5e903ae7eaaa5ec,",
+        "name": "Slipstream / Local / Section",
+        "key": "efdf2a3df6dc619135c605ccf5e903ae7eaaa5ec",
+        "description": "",
+        "fontName": {
+          "family": "Manrope",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "fontSize": 18,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 23
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:1e04d100cdc3c88b5e8f4fdce1b6279748ca9341,",
+        "name": "Slipstream / Local / Title",
+        "key": "1e04d100cdc3c88b5e8f4fdce1b6279748ca9341",
+        "description": "",
+        "fontName": {
+          "family": "Manrope",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "fontSize": 15,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 20
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:304359c86f6149f51a88428db7e563f636a8185f,",
+        "name": "Slipstream / Local / Control",
+        "key": "304359c86f6149f51a88428db7e563f636a8185f",
+        "description": "",
+        "fontName": {
+          "family": "Manrope",
+          "style": "Bold",
+          "variationSettings": {
+            "wght": 700
+          }
+        },
+        "fontSize": 14,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 18
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:54b854e1c41a62ced58559e99d813d2a6e82dc1e,",
+        "name": "Slipstream / Local / Body",
+        "key": "54b854e1c41a62ced58559e99d813d2a6e82dc1e",
+        "description": "",
+        "fontName": {
+          "family": "Inter",
+          "style": "Regular",
+          "variationSettings": {
+            "slnt": 0,
+            "wght": 400
+          }
+        },
+        "fontSize": 13,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 19
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:00960b8dc2fda026644f7e6a651772dec11ab43d,",
+        "name": "Slipstream / Local / Metadata",
+        "key": "00960b8dc2fda026644f7e6a651772dec11ab43d",
+        "description": "",
+        "fontName": {
+          "family": "Inter",
+          "style": "Regular",
+          "variationSettings": {
+            "slnt": 0,
+            "wght": 400
+          }
+        },
+        "fontSize": 11,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 16
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:3332d7caa11a62b463aa6bb501e3cf90fbbc6056,",
+        "name": "Slipstream / Local / Label",
+        "key": "3332d7caa11a62b463aa6bb501e3cf90fbbc6056",
+        "description": "",
+        "fontName": {
+          "family": "Inter",
+          "style": "Medium",
+          "variationSettings": {
+            "slnt": 0,
+            "wght": 500
+          }
+        },
+        "fontSize": 10,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 14
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      },
+      {
+        "id": "S:d4553200e42a1a85e4da7aa9136313aa4d2ad9fa,",
+        "name": "Slipstream / Local / Statistic",
+        "key": "d4553200e42a1a85e4da7aa9136313aa4d2ad9fa",
+        "description": "",
+        "fontName": {
+          "family": "Inter",
+          "style": "Bold",
+          "variationSettings": {
+            "slnt": 0,
+            "wght": 700
+          }
+        },
+        "fontSize": 24,
+        "lineHeight": {
+          "unit": "PIXELS",
+          "value": 28
+        },
+        "letterSpacing": {
+          "unit": "PERCENT",
+          "value": 0
+        },
+        "textWrapStyle": "AUTO"
+      }
+    ],
+    "effects": [],
+    "grids": []
+  },
+  "componentMasters": {
+    "metric": "43:3552",
+    "driverResultRow": "43:3553"
+  },
+  "prototype": "Overview/Results paired links, BACK actions and Antonelli line-up link accepted by Figma. No runtime-app or simulator test.",
+  "status": "Step 0 and first Step 1 review batch complete. Stop for review before further tabs or stages.",
+  "audit": {
+    "before": 4989,
+    "missing": [],
+    "changes": [],
+    "overflow": []
+  },
+  "data": "Driver identity, date of birth and headline stats checked at https://www.formula1.com/en/drivers/kimi-antonelli on 2026-10-23. Chart, recent form, result rows and constructor KPIs are illustrative.",
+  "nativeAssets": "Existing credited assets reused; no generated or newly downloaded imagery.",
+  "nodes": {
+    "p0back": "42:3085",
+    "p0share": "42:3086",
+    "p0hero": "42:3087",
+    "p0favorite": "42:3088",
+    "p1back": "42:3089",
+    "p1share": "42:3090",
+    "p1hero": "42:3091",
+    "p1favorite": "42:3092",
+    "p2back": "42:3093",
+    "p2share": "42:3094",
+    "p2hero": "42:3095",
+    "p2favorite": "42:3096",
+    "p3back": "42:3097",
+    "p3share": "42:3098",
+    "p3hero": "42:3099",
+    "p3favorite": "42:3100",
+    "p0stat0": "42:3101",
+    "p0stat1": "42:3102",
+    "p0stat2": "42:3103",
+    "p0stat3": "42:3104",
+    "p2stat0": "42:3105",
+    "p2stat1": "42:3106",
+    "p2stat2": "42:3107",
+    "p2stat3": "42:3108",
+    "driverProgress": "42:3109",
+    "form": "42:3110",
+    "facts": "42:3111",
+    "lineup0": "42:3112",
+    "lineup1": "42:3113",
+    "contribution": "42:3114",
+    "teamFacts": "42:3115",
+    "res1GP": "42:3116",
+    "res1sprint": "42:3117",
+    "res1summary": "42:3118",
+    "res1table": "42:3119",
+    "res3GP": "42:3120",
+    "res3sprint": "42:3121",
+    "res3summary": "42:3122",
+    "res3table": "42:3123",
+    "res1row0": "42:3124",
+    "res1row1": "42:3125",
+    "res1row2": "42:3126",
+    "res1row3": "42:3127",
+    "res1row4": "42:3128",
+    "res1row5": "42:3129",
+    "res3row0": "42:3130",
+    "res3row1": "42:3131",
+    "res3row2": "42:3132",
+    "res3row3": "42:3133",
+    "res3row4": "42:3134",
+    "p0review": "42:3135",
+    "p0barTitle": "42:3136",
+    "p0heroMeta": "42:3137",
+    "p0heroName": "42:3138",
+    "p0heroNation": "42:3139",
+    "p0heroRank": "42:3140",
+    "p0heroPoints": "42:3141",
+    "p0heroPtsLabel": "42:3142",
+    "p0favText": "42:3143",
+    "p0seasonCaption": "42:3144",
+    "p0seasonValue": "42:3145",
+    "p1review": "42:3146",
+    "p1barTitle": "42:3147",
+    "p1heroMeta": "42:3148",
+    "p1heroName": "42:3149",
+    "p1heroNation": "42:3150",
+    "p1heroRank": "42:3151",
+    "p1heroPoints": "42:3152",
+    "p1heroPtsLabel": "42:3153",
+    "p1favText": "42:3154",
+    "p1seasonCaption": "42:3155",
+    "p1seasonValue": "42:3156",
+    "p2review": "42:3157",
+    "p2barTitle": "42:3158",
+    "p2heroMeta": "42:3159",
+    "p2heroName": "42:3160",
+    "p2heroNation": "42:3161",
+    "p2heroRank": "42:3162",
+    "p2heroPoints": "42:3163",
+    "p2heroPtsLabel": "42:3164",
+    "p2favText": "42:3165",
+    "p2seasonCaption": "42:3166",
+    "p2seasonValue": "42:3167",
+    "p3review": "42:3168",
+    "p3barTitle": "42:3169",
+    "p3heroMeta": "42:3170",
+    "p3heroName": "42:3171",
+    "p3heroNation": "42:3172",
+    "p3heroRank": "42:3173",
+    "p3heroPoints": "42:3174",
+    "p3heroPtsLabel": "42:3175",
+    "p3favText": "42:3176",
+    "p3seasonCaption": "42:3177",
+    "p3seasonValue": "42:3178",
+    "p0stat0v": "42:3179",
+    "p0stat0l": "42:3180",
+    "p0stat1v": "42:3181",
+    "p0stat1l": "42:3182",
+    "p0stat2v": "42:3183",
+    "p0stat2l": "42:3184",
+    "p0stat3v": "42:3185",
+    "p0stat3l": "42:3186",
+    "p2stat0v": "42:3187",
+    "p2stat0l": "42:3188",
+    "p2stat1v": "42:3189",
+    "p2stat1l": "42:3190",
+    "p2stat2v": "42:3191",
+    "p2stat2l": "42:3192",
+    "p2stat3v": "42:3193",
+    "p2stat3l": "42:3194",
+    "driverProgressTitle": "42:3195",
+    "progressLabel": "42:3196",
+    "progressValue": "42:3197",
+    "progressLeft": "42:3198",
+    "progressRight": "42:3199",
+    "formTitle": "42:3200",
+    "formRound0": "42:3201",
+    "formPos0": "42:3202",
+    "formRound1": "42:3203",
+    "formPos1": "42:3204",
+    "formRound2": "42:3205",
+    "formPos2": "42:3206",
+    "formRound3": "42:3207",
+    "formPos3": "42:3208",
+    "formRound4": "42:3209",
+    "formPos4": "42:3210",
+    "factsTitle": "42:3211",
+    "factLabel0": "42:3212",
+    "factValue0": "42:3213",
+    "factLabel1": "42:3214",
+    "factValue1": "42:3215",
+    "factLabel2": "42:3216",
+    "factValue2": "42:3217",
+    "factLabel3": "42:3218",
+    "factValue3": "42:3219",
+    "driverFooter": "42:3220",
+    "lineupTitle": "42:3221",
+    "lineup0n": "42:3222",
+    "lineup0c": "42:3223",
+    "lineup0pts": "42:3224",
+    "lineup0unit": "42:3225",
+    "lineup1n": "42:3226",
+    "lineup1c": "42:3227",
+    "lineup1pts": "42:3228",
+    "lineup1unit": "42:3229",
+    "contribTitle": "42:3230",
+    "contribLabels": "42:3231",
+    "teamFactsTitle": "42:3232",
+    "teamFactLabel0": "42:3233",
+    "teamFactValue0": "42:3234",
+    "teamFactLabel1": "42:3235",
+    "teamFactValue1": "42:3236",
+    "teamFactLabel2": "42:3237",
+    "teamFactValue2": "42:3238",
+    "teamFactLabel3": "42:3239",
+    "teamFactValue3": "42:3240",
+    "teamFooter": "42:3241",
+    "res1gpT": "42:3242",
+    "res1spT": "42:3243",
+    "res1sumTitle": "42:3244",
+    "res1sumValue": "42:3245",
+    "res1title": "42:3246",
+    "res1hint": "42:3247",
+    "res1thRace": "42:3248",
+    "res1thA": "42:3249",
+    "res1thB": "42:3250",
+    "res1thP": "42:3251",
+    "res1row0name": "42:3252",
+    "res1row0round": "42:3253",
+    "res1row0a": "42:3254",
+    "res1row0b": "42:3255",
+    "res1row0pts": "42:3256",
+    "res1row1name": "42:3257",
+    "res1row1round": "42:3258",
+    "res1row1a": "42:3259",
+    "res1row1b": "42:3260",
+    "res1row1pts": "42:3261",
+    "res1row2name": "42:3262",
+    "res1row2round": "42:3263",
+    "res1row2a": "42:3264",
+    "res1row2b": "42:3265",
+    "res1row2pts": "42:3266",
+    "res1row3name": "42:3267",
+    "res1row3round": "42:3268",
+    "res1row3a": "42:3269",
+    "res1row3b": "42:3270",
+    "res1row3pts": "42:3271",
+    "res1row4name": "42:3272",
+    "res1row4round": "42:3273",
+    "res1row4a": "42:3274",
+    "res1row4b": "42:3275",
+    "res1row4pts": "42:3276",
+    "res1row5name": "42:3277",
+    "res1row5round": "42:3278",
+    "res1row5a": "42:3279",
+    "res1row5b": "42:3280",
+    "res1row5pts": "42:3281",
+    "res1footer": "42:3282",
+    "res3gpT": "42:3283",
+    "res3spT": "42:3284",
+    "res3sumTitle": "42:3285",
+    "res3sumValue": "42:3286",
+    "res3title": "42:3287",
+    "res3hint": "42:3288",
+    "res3thRace": "42:3289",
+    "res3thA": "42:3290",
+    "res3thB": "42:3291",
+    "res3thP": "42:3292",
+    "res3row0name": "42:3293",
+    "res3row0round": "42:3294",
+    "res3row0a": "42:3295",
+    "res3row0b": "42:3296",
+    "res3row0pts": "42:3297",
+    "res3row1name": "42:3298",
+    "res3row1round": "42:3299",
+    "res3row1a": "42:3300",
+    "res3row1b": "42:3301",
+    "res3row1pts": "42:3302",
+    "res3row2name": "42:3303",
+    "res3row2round": "42:3304",
+    "res3row2a": "42:3305",
+    "res3row2b": "42:3306",
+    "res3row2pts": "42:3307",
+    "res3row3name": "42:3308",
+    "res3row3round": "42:3309",
+    "res3row3a": "42:3310",
+    "res3row3b": "42:3311",
+    "res3row3pts": "42:3312",
+    "res3row4name": "42:3313",
+    "res3row4round": "42:3314",
+    "res3row4a": "42:3315",
+    "res3row4b": "42:3316",
+    "res3row4pts": "42:3317",
+    "res3footer": "42:3318",
+    "p0shareIcon": "42:3319",
+    "p0starIcon": "42:3324",
+    "p0tabs": "42:3327",
+    "p1shareIcon": "42:3332",
+    "p1starIcon": "42:3337",
+    "p1tabs": "42:3340",
+    "p2shareIcon": "42:3345",
+    "p2starIcon": "42:3350",
+    "p2tabs": "42:3353",
+    "p2teamLogo": "42:3358",
+    "p3shareIcon": "42:3361",
+    "p3starIcon": "42:3366",
+    "p3tabs": "42:3369",
+    "p3teamLogo": "42:3374",
+    "lineup0Portrait": "42:3377",
+    "lineup1Portrait": "42:3380"
+  }
+}

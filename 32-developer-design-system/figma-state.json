@@ -1,0 +1,51 @@
+{
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "date": "2026-10-22",
+  "page": "0:1",
+  "section": "52:2893",
+  "boards": [
+    "52:2911",
+    "52:2912",
+    "52:2913"
+  ],
+  "tabs": "52:2915",
+  "sections": [
+    {
+      "id": "52:2893",
+      "name": "00 / START HERE \u2014 Developer Design System"
+    },
+    {
+      "id": "52:2894",
+      "name": "01 / COMPONENTS \u2014 Reusable masters"
+    },
+    {
+      "id": "52:2895",
+      "name": "02 / SCREENS \u2014 Current app designs"
+    },
+    {
+      "id": "45:2585",
+      "name": "03 / BRAND \u2014 Editable guidelines v1.0 (review pending)"
+    },
+    {
+      "id": "52:2896",
+      "name": "04 / ASSETS \u2014 Swappable identities & photos"
+    },
+    {
+      "id": "52:2897",
+      "name": "90 / REFERENCES \u2014 Screens & original brand guide"
+    },
+    {
+      "id": "52:2914",
+      "name": "91 / ARTWORK \u2014 Original supplied image sources"
+    },
+    {
+      "id": "52:2898",
+      "name": "99 / PRESERVED \u2014 Earlier drafts & original logo"
+    }
+  ],
+  "brandReview": "Pending user review",
+  "originalNodeCount": 4520,
+  "allOriginalNodesPreserved": true,
+  "status": "Design system v1.0 handoff finalised",
+  "finalAudit": "final-audit.json"
+}
