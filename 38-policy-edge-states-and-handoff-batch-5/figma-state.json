@@ -1,0 +1,1322 @@
+{
+  "date": "2026-10-23",
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "fileNameVerification": "Verified Figwright routed session",
+  "fileKey": null,
+  "pageId": "0:1",
+  "pageName": "Final Designs/Systems",
+  "sections": [
+    {
+      "id": "61:6479",
+      "name": "15 / POLICIES & ABOUT — Batch 5 review drafts",
+      "x": 15700,
+      "y": 5200,
+      "width": 2820,
+      "height": 1410
+    },
+    {
+      "id": "61:6480",
+      "name": "16 / EDGE STATES & HANDOFF — Batch 5 review",
+      "x": 15700,
+      "y": 7200,
+      "width": 3290,
+      "height": 1200
+    },
+    {
+      "id": "64:7956",
+      "name": "15B / POLICY & PLATFORM HANDOFF SHEETS — Review only",
+      "x": 18900,
+      "y": 5200,
+      "width": 2700,
+      "height": 1100
+    },
+    {
+      "id": "64:7957",
+      "name": "17 / CLICK-THROUGH HANDOFF — Build and release boundaries",
+      "x": 15700,
+      "y": 8650,
+      "width": 3000,
+      "height": 1700
+    }
+  ],
+  "ids": {
+    "policySection": "61:6479",
+    "edgeSection": "61:6480",
+    "policySectionTitle": "62:7110",
+    "policySectionSub": "62:7111",
+    "privacy": "62:7112",
+    "terms": "62:7113",
+    "credits": "62:7114",
+    "assetCredits": "62:7115",
+    "about": "62:7116",
+    "dataCredits": "62:7117",
+    "edgeSectionTitle": "62:7118",
+    "edgeSectionSub": "62:7119",
+    "offline": "62:7120",
+    "newsError": "62:7121",
+    "raceMissing": "62:7122",
+    "readerMissing": "62:7123",
+    "wallpaperMissing": "62:7124",
+    "notificationDenied": "62:7125",
+    "feedbackError": "62:7126",
+    "privacyBack": "62:7127",
+    "privacyBar": "62:7128",
+    "privacyTitle": "62:7129",
+    "privacySub": "62:7130",
+    "privacyContent": "62:7131",
+    "termsBack": "62:7132",
+    "termsBar": "62:7133",
+    "termsTitle": "62:7134",
+    "termsSub": "62:7135",
+    "termsContent": "62:7136",
+    "creditsBack": "62:7137",
+    "creditsBar": "62:7138",
+    "creditsTitle": "62:7139",
+    "creditsSub": "62:7140",
+    "creditsContent": "62:7141",
+    "assetCreditsBack": "62:7142",
+    "assetCreditsBar": "62:7143",
+    "assetCreditsTitle": "62:7144",
+    "assetCreditsSub": "62:7145",
+    "assetCreditsContent": "62:7146",
+    "aboutBack": "62:7147",
+    "aboutBar": "62:7148",
+    "aboutTitle": "62:7149",
+    "aboutSub": "62:7150",
+    "aboutContent": "62:7151",
+    "dataCreditsBack": "62:7152",
+    "dataCreditsBar": "62:7153",
+    "dataCreditsTitle": "62:7154",
+    "dataCreditsSub": "62:7155",
+    "dataCreditsContent": "62:7156",
+    "offlineBack": "62:7157",
+    "offlineBar": "62:7158",
+    "offlineTitle": "62:7159",
+    "offlineSub": "62:7160",
+    "offlineContent": "62:7161",
+    "newsErrorBack": "62:7162",
+    "newsErrorBar": "62:7163",
+    "newsErrorTitle": "62:7164",
+    "newsErrorSub": "62:7165",
+    "newsErrorContent": "62:7166",
+    "raceMissingBack": "62:7167",
+    "raceMissingBar": "62:7168",
+    "raceMissingTitle": "62:7169",
+    "raceMissingSub": "62:7170",
+    "raceMissingContent": "62:7171",
+    "readerMissingBack": "62:7172",
+    "readerMissingBar": "62:7173",
+    "readerMissingTitle": "62:7174",
+    "readerMissingSub": "62:7175",
+    "readerMissingContent": "62:7176",
+    "wallpaperMissingBack": "62:7177",
+    "wallpaperMissingBar": "62:7178",
+    "wallpaperMissingTitle": "62:7179",
+    "wallpaperMissingSub": "62:7180",
+    "wallpaperMissingContent": "62:7181",
+    "notificationDeniedBack": "62:7182",
+    "notificationDeniedBar": "62:7183",
+    "notificationDeniedTitle": "62:7184",
+    "notificationDeniedSub": "62:7185",
+    "notificationDeniedContent": "62:7186",
+    "feedbackErrorBack": "62:7187",
+    "feedbackErrorBar": "62:7188",
+    "feedbackErrorTitle": "62:7189",
+    "feedbackErrorSub": "62:7190",
+    "feedbackErrorContent": "62:7191",
+    "privacyDraft": "62:7192",
+    "privacyS0": "62:7193",
+    "privacyS1": "62:7194",
+    "privacyS2": "62:7195",
+    "privacyS3": "62:7196",
+    "privacyS4": "62:7197",
+    "privacyDate": "62:7198",
+    "privacyChoices": "62:7199",
+    "termsDraft": "62:7200",
+    "termsS0": "62:7201",
+    "termsS1": "62:7202",
+    "termsS2": "62:7203",
+    "termsS3": "62:7204",
+    "termsS4": "62:7205",
+    "termsDate": "62:7206",
+    "creditsDraft": "62:7207",
+    "independence": "62:7208",
+    "rightsNote": "62:7209",
+    "creditAssets": "62:7210",
+    "creditData": "62:7211",
+    "creditSoftware": "62:7212",
+    "rightsReport": "62:7213",
+    "assetDraft": "62:7214",
+    "photoCredit": "62:7215",
+    "assetExactNote": "62:7216",
+    "assetRegisterLink": "62:7217",
+    "teamCredit": "62:7218",
+    "artCredit": "62:7219",
+    "assetWallpaperLink": "62:7220",
+    "aboutDraft": "62:7221",
+    "aboutIdentity": "62:7222",
+    "aboutVersion": "62:7223",
+    "aboutPrivacy": "62:7224",
+    "aboutTerms": "62:7225",
+    "aboutCredits": "62:7226",
+    "aboutOSS": "62:7227",
+    "dataDraft": "62:7228",
+    "mapCredit": "62:7229",
+    "osmLicence": "62:7230",
+    "dataCredit": "62:7231",
+    "raceSources": "62:7232",
+    "newsCredit": "62:7233",
+    "newsSourceExample": "62:7234",
+    "offlineState": "62:7235",
+    "offlinePrimary": "62:7236",
+    "offlineSecondary": "62:7237",
+    "offlineCached": "62:7238",
+    "offlineNote": "62:7239",
+    "newsErrorState": "62:7240",
+    "newsErrorPrimary": "62:7241",
+    "newsErrorSecondary": "62:7242",
+    "newsErrorNote": "62:7243",
+    "raceMissingState": "62:7244",
+    "raceMissingPrimary": "62:7245",
+    "raceMissingSecondary": "62:7246",
+    "raceMissingNote": "62:7247",
+    "readerMissingState": "62:7248",
+    "readerMissingPrimary": "62:7249",
+    "readerMissingSecondary": "62:7250",
+    "readerMissingNote": "62:7251",
+    "wallpaperMissingState": "62:7252",
+    "wallpaperMissingPrimary": "62:7253",
+    "wallpaperMissingSecondary": "62:7254",
+    "wallpaperMissingNote": "62:7255",
+    "notificationDeniedState": "62:7256",
+    "notificationDeniedPrimary": "62:7257",
+    "notificationDeniedSecondary": "62:7258",
+    "notificationDeniedNote": "62:7259",
+    "feedbackErrorState": "62:7260",
+    "feedbackErrorPrimary": "62:7261",
+    "feedbackErrorSecondary": "62:7262",
+    "feedbackRetained": "62:7263",
+    "feedbackErrorNote": "62:7264",
+    "privacyDraftT": "63:7265",
+    "privacyDraftB": "63:7266",
+    "privacyS0Title": "63:7267",
+    "privacyS0Body": "63:7268",
+    "privacyS1Title": "63:7269",
+    "privacyS1Body": "63:7270",
+    "privacyS2Title": "63:7271",
+    "privacyS2Body": "63:7272",
+    "privacyS3Title": "63:7273",
+    "privacyS3Body": "63:7274",
+    "privacyS4Title": "63:7275",
+    "privacyS4Body": "63:7276",
+    "privacyChoicesT": "63:7277",
+    "privacyChoicesM": "63:7278",
+    "termsDraftT": "63:7279",
+    "termsDraftB": "63:7280",
+    "termsS0Title": "63:7281",
+    "termsS0Body": "63:7282",
+    "termsS1Title": "63:7283",
+    "termsS1Body": "63:7284",
+    "termsS2Title": "63:7285",
+    "termsS2Body": "63:7286",
+    "termsS3Title": "63:7287",
+    "termsS3Body": "63:7288",
+    "termsS4Title": "63:7289",
+    "termsS4Body": "63:7290",
+    "creditsDraftT": "63:7291",
+    "creditsDraftB": "63:7292",
+    "independenceTitle": "63:7293",
+    "independenceBody": "63:7294",
+    "creditAssetsT": "63:7295",
+    "creditAssetsM": "63:7296",
+    "creditDataT": "63:7297",
+    "creditDataM": "63:7298",
+    "creditSoftwareT": "63:7299",
+    "creditSoftwareM": "63:7300",
+    "rightsReportTitle": "63:7301",
+    "rightsReportBody": "63:7302",
+    "assetDraftT": "63:7303",
+    "assetDraftB": "63:7304",
+    "photoCreditTitle": "63:7305",
+    "photoCreditBody": "63:7306",
+    "assetRegisterLinkT": "63:7307",
+    "assetRegisterLinkM": "63:7308",
+    "teamCreditTitle": "63:7309",
+    "teamCreditBody": "63:7310",
+    "artCreditTitle": "63:7311",
+    "artCreditBody": "63:7312",
+    "assetWallpaperLinkT": "63:7313",
+    "assetWallpaperLinkM": "63:7314",
+    "aboutDraftT": "63:7315",
+    "aboutDraftB": "63:7316",
+    "aboutIdentityTitle": "63:7317",
+    "aboutIdentityBody": "63:7318",
+    "aboutPrivacyT": "63:7319",
+    "aboutPrivacyM": "63:7320",
+    "aboutTermsT": "63:7321",
+    "aboutTermsM": "63:7322",
+    "aboutCreditsT": "63:7323",
+    "aboutCreditsM": "63:7324",
+    "aboutOSST": "63:7325",
+    "aboutOSSM": "63:7326",
+    "dataDraftT": "63:7327",
+    "dataDraftB": "63:7328",
+    "mapCreditTitle": "63:7329",
+    "mapCreditBody": "63:7330",
+    "osmLicenceT": "63:7331",
+    "osmLicenceM": "63:7332",
+    "dataCreditTitle": "63:7333",
+    "dataCreditBody": "63:7334",
+    "raceSourcesT": "64:7335",
+    "raceSourcesM": "64:7336",
+    "newsCreditTitle": "64:7337",
+    "newsCreditBody": "64:7338",
+    "newsSourceExampleT": "64:7339",
+    "newsSourceExampleM": "64:7340",
+    "offlineSymbol": "64:7341",
+    "offlineError": "64:7342",
+    "offlineBody": "64:7343",
+    "offlinePrimaryLabel": "64:7344",
+    "offlineSecondaryLabel": "64:7345",
+    "offlineCachedT": "64:7346",
+    "offlineCachedM": "64:7347",
+    "newsErrorSymbol": "64:7348",
+    "newsErrorError": "64:7349",
+    "newsErrorBody": "64:7350",
+    "newsErrorPrimaryLabel": "64:7351",
+    "newsErrorSecondaryLabel": "64:7352",
+    "raceMissingSymbol": "64:7353",
+    "raceMissingError": "64:7354",
+    "raceMissingBody": "64:7355",
+    "raceMissingPrimaryLabel": "64:7356",
+    "raceMissingSecondaryLabel": "64:7357",
+    "readerMissingSymbol": "64:7358",
+    "readerMissingError": "64:7359",
+    "readerMissingBody": "64:7360",
+    "readerMissingPrimaryLabel": "64:7361",
+    "readerMissingSecondaryLabel": "64:7362",
+    "wallpaperMissingSymbol": "64:7363",
+    "wallpaperMissingError": "64:7364",
+    "wallpaperMissingBody": "64:7365",
+    "wallpaperMissingPrimaryLabel": "64:7366",
+    "wallpaperMissingSecondaryLabel": "64:7367",
+    "notificationDeniedSymbol": "64:7368",
+    "notificationDeniedError": "64:7369",
+    "notificationDeniedBody": "64:7370",
+    "notificationDeniedPrimaryLabel": "64:7371",
+    "notificationDeniedSecondaryLabel": "64:7372",
+    "feedbackErrorSymbol": "64:7373",
+    "feedbackErrorError": "64:7374",
+    "feedbackErrorBody": "64:7375",
+    "feedbackErrorPrimaryLabel": "64:7376",
+    "feedbackErrorSecondaryLabel": "64:7377",
+    "feedbackRetainedT": "64:7378",
+    "feedbackRetainedB": "64:7379",
+    "privacyHeader": "64:7380",
+    "privacyBackI": "64:7416",
+    "privacyChoicesI": "64:7419",
+    "termsHeader": "64:7422",
+    "termsBackI": "64:7458",
+    "creditsHeader": "64:7461",
+    "creditsBackI": "64:7497",
+    "creditAssetsI": "64:7500",
+    "creditDataI": "64:7503",
+    "creditSoftwareI": "64:7506",
+    "assetCreditsHeader": "64:7509",
+    "assetCreditsBackI": "64:7545",
+    "assetRegisterLinkI": "64:7548",
+    "assetWallpaperLinkI": "64:7551",
+    "aboutHeader": "64:7554",
+    "aboutBackI": "64:7590",
+    "aboutPrivacyI": "64:7593",
+    "aboutTermsI": "64:7596",
+    "aboutCreditsI": "64:7599",
+    "aboutOSSI": "64:7602",
+    "dataCreditsHeader": "64:7605",
+    "dataCreditsBackI": "64:7641",
+    "osmLicenceI": "64:7644",
+    "raceSourcesI": "64:7647",
+    "newsSourceExampleI": "64:7650",
+    "offlineHeader": "64:7653",
+    "offlineBackI": "64:7689",
+    "offlineStatusI": "64:7692",
+    "offlineCachedI": "64:7696",
+    "newsErrorHeader": "64:7699",
+    "newsErrorBackI": "64:7735",
+    "newsErrorStatusI": "64:7738",
+    "raceMissingHeader": "64:7742",
+    "raceMissingBackI": "64:7778",
+    "raceMissingStatusI": "64:7781",
+    "readerMissingHeader": "64:7785",
+    "readerMissingBackI": "64:7821",
+    "readerMissingStatusI": "64:7824",
+    "wallpaperMissingHeader": "64:7828",
+    "wallpaperMissingBackI": "64:7864",
+    "wallpaperMissingStatusI": "64:7867",
+    "notificationDeniedHeader": "64:7871",
+    "notificationDeniedBackI": "64:7907",
+    "notificationDeniedStatusI": "64:7910",
+    "feedbackErrorHeader": "64:7913",
+    "feedbackErrorBackI": "64:7949",
+    "feedbackErrorStatusI": "64:7952",
+    "sheetSection": "64:7956",
+    "handoffSection": "64:7957",
+    "sheetsHeading": "64:7958",
+    "privacySheet": "64:7959",
+    "deviceSheet": "64:7960",
+    "ossSheet": "64:7961",
+    "photoSourcesSheet": "64:7962",
+    "handoffSectionTitle": "64:7963",
+    "handoffSectionSub": "64:7964",
+    "handoffBoard": "64:7965",
+    "statesBoard": "64:7966",
+    "privacySheetStack": "64:7967",
+    "deviceSheetStack": "64:7968",
+    "ossSheetStack": "64:7969",
+    "photoSourcesSheetStack": "64:7970",
+    "handoffTitle": "64:7971",
+    "handoffH0": "64:7972",
+    "handoffB0": "64:7973",
+    "handoffH1": "64:7974",
+    "handoffB1": "64:7975",
+    "handoffH2": "64:7976",
+    "handoffB2": "64:7977",
+    "handoffH3": "64:7978",
+    "handoffB3": "64:7979",
+    "handoffH4": "64:7980",
+    "handoffB4": "64:7981",
+    "handoffH5": "64:7982",
+    "handoffB5": "64:7983",
+    "statesTitle": "64:7984",
+    "statesDescription": "64:7985",
+    "stateMasterHeading": "64:7986",
+    "mapFallback": "64:7987",
+    "mapFallbackNote": "64:7988",
+    "adEmptyH": "64:7989",
+    "adEmptyB": "64:7990",
+    "loadingH": "64:7991",
+    "loadingB": "64:7992",
+    "privacySheetEyebrow": "64:7993",
+    "privacySheetTitle": "64:7994",
+    "privacySheetSub": "64:7995",
+    "privacySheetBody": "64:7996",
+    "privacySheetClose": "64:7997",
+    "deviceSheetEyebrow": "64:7998",
+    "deviceSheetTitle": "64:7999",
+    "deviceSheetSub": "64:8000",
+    "deviceSheetBody": "64:8001",
+    "deviceSheetClose": "64:8002",
+    "ossSheetEyebrow": "64:8003",
+    "ossSheetTitle": "64:8004",
+    "ossSheetSub": "64:8005",
+    "ossSheetBody": "64:8006",
+    "ossSheetClose": "64:8007",
+    "photoSourcesSheetEyebrow": "64:8008",
+    "photoSourcesSheetTitle": "64:8009",
+    "photoSourcesSheetSub": "64:8010",
+    "photoSourcesSheetBody": "64:8011",
+    "photoANT": "64:8012",
+    "photoRUS": "64:8013",
+    "photoHAM": "64:8014",
+    "photoVER": "64:8015",
+    "photoSourcesSheetClose": "64:8016",
+    "mapFallbackT": "64:8017",
+    "mapFallbackB": "64:8018",
+    "mapFallbackOpen": "64:8019",
+    "privacySheetCloseLabel": "64:8020",
+    "deviceSheetCloseLabel": "64:8021",
+    "ossSheetCloseLabel": "64:8022",
+    "photoANTT": "64:8023",
+    "photoANTM": "64:8024",
+    "photoRUST": "64:8025",
+    "photoRUSM": "64:8026",
+    "photoHAMT": "64:8027",
+    "photoHAMM": "64:8028",
+    "photoVERT": "64:8029",
+    "photoVERM": "64:8030",
+    "photoSourcesSheetCloseLabel": "64:8031",
+    "mapFallbackOpenT": "64:8032"
+  },
+  "exportFrames": [
+    {
+      "key": "cota-map",
+      "id": "44:3572"
+    },
+    {
+      "key": "upcoming-race-map-update",
+      "id": "44:3557"
+    },
+    {
+      "key": "privacy",
+      "id": "62:7112"
+    },
+    {
+      "key": "terms",
+      "id": "62:7113"
+    },
+    {
+      "key": "credits",
+      "id": "62:7114"
+    },
+    {
+      "key": "assetCredits",
+      "id": "62:7115"
+    },
+    {
+      "key": "about",
+      "id": "62:7116"
+    },
+    {
+      "key": "dataCredits",
+      "id": "62:7117"
+    },
+    {
+      "key": "offline",
+      "id": "62:7120"
+    },
+    {
+      "key": "newsError",
+      "id": "62:7121"
+    },
+    {
+      "key": "raceMissing",
+      "id": "62:7122"
+    },
+    {
+      "key": "readerMissing",
+      "id": "62:7123"
+    },
+    {
+      "key": "wallpaperMissing",
+      "id": "62:7124"
+    },
+    {
+      "key": "notificationDenied",
+      "id": "62:7125"
+    },
+    {
+      "key": "feedbackError",
+      "id": "62:7126"
+    },
+    {
+      "key": "privacySheet",
+      "id": "64:7959"
+    },
+    {
+      "key": "deviceSheet",
+      "id": "64:7960"
+    },
+    {
+      "key": "ossSheet",
+      "id": "64:7961"
+    },
+    {
+      "key": "photoSourcesSheet",
+      "id": "64:7962"
+    },
+    {
+      "key": "handoffBoard",
+      "id": "64:7965"
+    },
+    {
+      "key": "statesBoard",
+      "id": "64:7966"
+    }
+  ],
+  "stateCardMaster": {
+    "ok": true,
+    "nodeId": "64:8041",
+    "name": "Slipstream / Local / State card",
+    "type": "COMPONENT"
+  },
+  "stateCardProperties": [
+    {
+      "ok": true,
+      "componentId": "64:8041",
+      "propertyId": "Title#65:8",
+      "name": "Title"
+    },
+    {
+      "ok": true,
+      "componentId": "64:8041",
+      "propertyId": "Message#65:9",
+      "name": "Message"
+    },
+    {
+      "ok": true,
+      "componentId": "64:8041",
+      "propertyId": "Show icon#65:10",
+      "name": "Show icon"
+    }
+  ],
+  "mapPreview": {
+    "circuitFrame": "44:3572",
+    "raceFrame": "44:3557",
+    "geometry": "61:6481",
+    "pin": "62:7105",
+    "label": "62:7108",
+    "attribution": "62:7109",
+    "kind": "Native geographic OpenStreetMap extract preview; not live directions or official entry gate",
+    "source": "assets/map-source.json"
+  },
+  "routes": [
+    {
+      "nodeId": "2:410",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:411",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:412",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:413",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:414",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:418",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:419",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:420",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:421",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:422",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:426",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:427",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:428",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:429",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:430",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:434",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:435",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:436",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:437",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:438",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:442",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:443",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:444",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:445",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:446",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:556",
+      "to": "44:3557",
+      "label": "Home / race detail",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:507",
+      "to": "44:3559",
+      "label": "Home / calendar",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:506",
+      "to": "53:3514",
+      "label": "Home / notifications",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:582",
+      "to": "42:3081",
+      "label": "Home / Antonelli",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:588",
+      "to": "42:3083",
+      "label": "Home / Mercedes",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:591",
+      "to": "53:3499",
+      "label": "Home / wallpapers",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:723",
+      "to": "42:3081",
+      "label": "Standings / Antonelli",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:754",
+      "to": "42:3083",
+      "label": "Standings / Mercedes",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:796",
+      "to": "44:3557",
+      "label": "Races / United States",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:859",
+      "to": "44:3558",
+      "label": "Races / Singapore",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:892",
+      "to": "53:3499",
+      "label": "More / wallpapers",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:900",
+      "to": "53:3512",
+      "label": "More / appearance",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:910",
+      "to": "53:3507",
+      "label": "More / saved",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:911",
+      "to": "53:3510",
+      "label": "More / favourite driver",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:912",
+      "to": "53:3511",
+      "label": "More / favourite team",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:913",
+      "to": "53:3504",
+      "label": "More / records",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:918",
+      "to": "53:3515",
+      "label": "More / help",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:921",
+      "to": "62:7112",
+      "label": "More / privacy",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:922",
+      "to": "62:7113",
+      "label": "More / terms",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:923",
+      "to": "62:7116",
+      "label": "More / About",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "53:3588",
+      "to": "62:7112",
+      "label": "Settings / privacy",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "53:3589",
+      "to": "62:7113",
+      "label": "Settings / terms",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "53:3590",
+      "to": "62:7114",
+      "label": "Settings / credits",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "53:3591",
+      "to": "62:7116",
+      "label": "Settings / About",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:563",
+      "to": "2:618",
+      "label": "Home / News heading",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:560",
+      "to": "44:3559",
+      "label": "Home race / Calendar",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:720",
+      "to": "2:737",
+      "label": "Standings / Constructors tab",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:749",
+      "to": "2:705",
+      "label": "Standings / Drivers tab",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:794",
+      "to": "2:826",
+      "label": "Races / Previous tab",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "2:850",
+      "to": "2:768",
+      "label": "Races / Upcoming tab",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "42:3088",
+      "to": "53:3510",
+      "label": "Driver profile / Favourite picker",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "42:3096",
+      "to": "53:3511",
+      "label": "Team profile / Favourite picker",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7127",
+      "type": "back",
+      "label": "privacy / Back"
+    },
+    {
+      "nodeId": "62:7132",
+      "type": "back",
+      "label": "terms / Back"
+    },
+    {
+      "nodeId": "62:7137",
+      "type": "back",
+      "label": "credits / Back"
+    },
+    {
+      "nodeId": "62:7142",
+      "type": "back",
+      "label": "assetCredits / Back"
+    },
+    {
+      "nodeId": "62:7147",
+      "type": "back",
+      "label": "about / Back"
+    },
+    {
+      "nodeId": "62:7152",
+      "type": "back",
+      "label": "dataCredits / Back"
+    },
+    {
+      "nodeId": "62:7157",
+      "type": "back",
+      "label": "offline / Back"
+    },
+    {
+      "nodeId": "62:7162",
+      "type": "back",
+      "label": "newsError / Back"
+    },
+    {
+      "nodeId": "62:7167",
+      "type": "back",
+      "label": "raceMissing / Back"
+    },
+    {
+      "nodeId": "62:7172",
+      "type": "back",
+      "label": "readerMissing / Back"
+    },
+    {
+      "nodeId": "62:7177",
+      "type": "back",
+      "label": "wallpaperMissing / Back"
+    },
+    {
+      "nodeId": "62:7182",
+      "type": "back",
+      "label": "notificationDenied / Back"
+    },
+    {
+      "nodeId": "62:7187",
+      "type": "back",
+      "label": "feedbackError / Back"
+    },
+    {
+      "nodeId": "62:7210",
+      "to": "62:7115",
+      "label": "creditAssets",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7211",
+      "to": "62:7117",
+      "label": "creditData",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7212",
+      "to": "64:7961",
+      "label": "creditSoftware",
+      "type": "overlay"
+    },
+    {
+      "nodeId": "62:7199",
+      "to": "64:7959",
+      "label": "privacyChoices",
+      "type": "overlay"
+    },
+    {
+      "nodeId": "62:7224",
+      "to": "62:7112",
+      "label": "aboutPrivacy",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7225",
+      "to": "62:7113",
+      "label": "aboutTerms",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7226",
+      "to": "62:7114",
+      "label": "aboutCredits",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7227",
+      "to": "64:7961",
+      "label": "aboutOSS",
+      "type": "overlay"
+    },
+    {
+      "nodeId": "62:7217",
+      "to": "64:7962",
+      "label": "assetRegisterLink",
+      "type": "overlay"
+    },
+    {
+      "nodeId": "62:7220",
+      "to": "53:3499",
+      "label": "assetWallpaperLink",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "64:7997",
+      "type": "close",
+      "label": "privacySheet / Close"
+    },
+    {
+      "nodeId": "64:8002",
+      "type": "close",
+      "label": "deviceSheet / Close"
+    },
+    {
+      "nodeId": "64:8007",
+      "type": "close",
+      "label": "ossSheet / Close"
+    },
+    {
+      "nodeId": "64:8016",
+      "type": "close",
+      "label": "photoSourcesSheet / Close"
+    },
+    {
+      "nodeId": "62:7230",
+      "url": "https://www.openstreetmap.org/copyright",
+      "label": "osmLicence",
+      "type": "url"
+    },
+    {
+      "nodeId": "62:7232",
+      "url": "https://www.formula1.com/en/racing/2026/united-states",
+      "label": "raceSources",
+      "type": "url"
+    },
+    {
+      "nodeId": "62:7234",
+      "to": "52:3179",
+      "label": "newsSourceExample",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7236",
+      "to": "52:3180",
+      "label": "offlinePrimary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7237",
+      "to": "53:3507",
+      "label": "offlineSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7238",
+      "to": "52:3178",
+      "label": "offlineCached",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7241",
+      "to": "52:3180",
+      "label": "newsErrorPrimary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7242",
+      "to": "53:3507",
+      "label": "newsErrorSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7245",
+      "to": "44:3557",
+      "label": "raceMissingPrimary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7246",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+      "label": "raceMissingSecondary",
+      "type": "url"
+    },
+    {
+      "nodeId": "62:7249",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+      "label": "readerMissingPrimary",
+      "type": "url"
+    },
+    {
+      "nodeId": "62:7250",
+      "to": "52:3180",
+      "label": "readerMissingSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7253",
+      "to": "53:3500",
+      "label": "wallpaperMissingPrimary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7254",
+      "to": "53:3499",
+      "label": "wallpaperMissingSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7257",
+      "to": "64:7960",
+      "label": "notificationDeniedPrimary",
+      "type": "overlay"
+    },
+    {
+      "nodeId": "62:7258",
+      "to": "44:3559",
+      "label": "notificationDeniedSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7261",
+      "to": "53:3518",
+      "label": "feedbackErrorPrimary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "62:7262",
+      "to": "53:3517",
+      "label": "feedbackErrorSecondary",
+      "type": "navigate"
+    },
+    {
+      "nodeId": "64:8012",
+      "url": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+      "label": "photoANT",
+      "type": "url"
+    },
+    {
+      "nodeId": "64:8013",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Russell,_British_GP_2022_(52381430692)_(cropped)_(cropped).jpg",
+      "label": "photoRUS",
+      "type": "url"
+    },
+    {
+      "nodeId": "64:8014",
+      "url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+      "label": "photoHAM",
+      "type": "url"
+    },
+    {
+      "nodeId": "64:8015",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(headshot).jpg",
+      "label": "photoVER",
+      "type": "url"
+    },
+    {
+      "nodeId": "64:8019",
+      "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+      "label": "mapFallbackOpen",
+      "type": "url"
+    },
+    {
+      "nodeId": "61:6481",
+      "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+      "label": "61:6481",
+      "type": "url"
+    },
+    {
+      "nodeId": "62:7109",
+      "url": "https://www.openstreetmap.org/copyright",
+      "label": "62:7109",
+      "type": "url"
+    },
+    {
+      "nodeId": "2:602",
+      "type": "navigate",
+      "to": "53:3504",
+      "label": "Home / Records View all"
+    },
+    {
+      "nodeId": "65:8432",
+      "type": "navigate",
+      "to": "62:7120",
+      "label": "Review index / Offline News"
+    },
+    {
+      "nodeId": "65:8433",
+      "type": "navigate",
+      "to": "62:7121",
+      "label": "Review index / Feed load failed"
+    },
+    {
+      "nodeId": "65:8434",
+      "type": "navigate",
+      "to": "62:7122",
+      "label": "Review index / Race data unavailable"
+    },
+    {
+      "nodeId": "65:8435",
+      "type": "navigate",
+      "to": "62:7123",
+      "label": "Review index / Story unavailable"
+    },
+    {
+      "nodeId": "65:8436",
+      "type": "navigate",
+      "to": "62:7124",
+      "label": "Review index / Wallpaper preview failed"
+    },
+    {
+      "nodeId": "65:8437",
+      "type": "navigate",
+      "to": "62:7125",
+      "label": "Review index / Notifications blocked"
+    },
+    {
+      "nodeId": "65:8438",
+      "type": "navigate",
+      "to": "62:7126",
+      "label": "Review index / Feedback failed"
+    },
+    {
+      "nodeId": "65:8439",
+      "type": "navigate",
+      "to": "62:7112",
+      "label": "Review index / Policy review"
+    },
+    {
+      "nodeId": "2:671",
+      "type": "navigate",
+      "to": "52:3180",
+      "label": "News / View all sample feed"
+    }
+  ],
+  "preservationAudit": {
+    "originalNodeCount": 9195,
+    "finalNodeCount": 10773,
+    "addedNodeCount": 1578,
+    "missingOriginalNodes": [],
+    "changedExistingNodes": [
+      {
+        "id": "44:3556",
+        "name": "10 / RACE DETAILS & CALENDAR — Batch 2 review",
+        "delta": [
+          "height"
+        ]
+      },
+      {
+        "id": "44:3557",
+        "name": "Slipstream / Race detail / Upcoming · United States",
+        "delta": [
+          "height"
+        ]
+      },
+      {
+        "id": "44:3572",
+        "name": "Circuit information",
+        "delta": [
+          "height"
+        ]
+      },
+      {
+        "id": "44:3595",
+        "name": "Open circuit in maps",
+        "delta": [
+          "y"
+        ]
+      },
+      {
+        "id": "44:3573",
+        "name": "Source and coverage",
+        "delta": [
+          "y"
+        ]
+      }
+    ],
+    "newTextOverflow": [],
+    "invalidRouteTargets": [],
+    "duplicateRouteControls": [],
+    "prototypeControlsInspected": 119,
+    "failedPrototypeReadbacks": [],
+    "verification": "Figma structural readback and exported visual review only; no device, live network, SDK or backend test."
+  },
+  "limitations": [
+    "Policies are review drafts; publisher/operator/contact/SDK/data/age/retention facts remain unconfirmed.",
+    "Figma current plan rejected Set Variable and multi-action reactions in batch 4; only basic navigation/overlays are used.",
+    "Retry opens prepared visual recovery states. No feedback is sent or notifications scheduled.",
+    "Favourite examples remain independent, not combined persistent preferences.",
+    "No full loading frame was found; the local refresh icon is available. Use platform indicators and verify implementation.",
+    "Only the Antonelli/Mercedes profile example and the US/Singapore race examples are linked, not a full roster/calendar database.",
+    "Older copied editorial headlines are not linked to an unrelated reader; the News View all route opens the new sample feed.",
+    "Platform share/store rating and genuine CMP/device settings require implementation; the review notes are not system UI.",
+    "Rights and API permissions remain release checks. Wallpaper downloads remain disabled.",
+    "Additional profile tabs and the social kit are deferred."
+  ]
+}

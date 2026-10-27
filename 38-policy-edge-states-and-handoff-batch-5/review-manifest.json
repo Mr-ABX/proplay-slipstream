@@ -1,0 +1,170 @@
+[
+  {
+    "key": "cota-map",
+    "nodeId": "44:3572",
+    "group": "map",
+    "title": "Circuit of the Americas \u00b7 map preview",
+    "image": "previews/44-3572.png",
+    "pdf": "exports/cota-map.pdf"
+  },
+  {
+    "key": "upcoming-race-map-update",
+    "nodeId": "44:3557",
+    "group": "map",
+    "title": "US race weekend \u00b7 updated map",
+    "image": "previews/44-3557.png",
+    "pdf": "exports/upcoming-race-map-update.pdf"
+  },
+  {
+    "key": "privacy",
+    "nodeId": "62:7112",
+    "group": "policies",
+    "title": "Privacy policy",
+    "image": "previews/62-7112.png",
+    "pdf": "exports/privacy.pdf"
+  },
+  {
+    "key": "terms",
+    "nodeId": "62:7113",
+    "group": "policies",
+    "title": "Terms of use",
+    "image": "previews/62-7113.png",
+    "pdf": "exports/terms.pdf"
+  },
+  {
+    "key": "credits",
+    "nodeId": "62:7114",
+    "group": "policies",
+    "title": "Credits & rights",
+    "image": "previews/62-7114.png",
+    "pdf": "exports/credits.pdf"
+  },
+  {
+    "key": "assetCredits",
+    "nodeId": "62:7115",
+    "group": "policies",
+    "title": "Images & identities",
+    "image": "previews/62-7115.png",
+    "pdf": "exports/assetCredits.pdf"
+  },
+  {
+    "key": "about",
+    "nodeId": "62:7116",
+    "group": "policies",
+    "title": "About Slipstream",
+    "image": "previews/62-7116.png",
+    "pdf": "exports/about.pdf"
+  },
+  {
+    "key": "dataCredits",
+    "nodeId": "62:7117",
+    "group": "policies",
+    "title": "Data & sources",
+    "image": "previews/62-7117.png",
+    "pdf": "exports/dataCredits.pdf"
+  },
+  {
+    "key": "offline",
+    "nodeId": "62:7120",
+    "group": "recovery",
+    "title": "Offline News",
+    "image": "previews/62-7120.png",
+    "pdf": "exports/offline.pdf"
+  },
+  {
+    "key": "newsError",
+    "nodeId": "62:7121",
+    "group": "recovery",
+    "title": "Feed load failed",
+    "image": "previews/62-7121.png",
+    "pdf": "exports/newsError.pdf"
+  },
+  {
+    "key": "raceMissing",
+    "nodeId": "62:7122",
+    "group": "recovery",
+    "title": "Race data unavailable",
+    "image": "previews/62-7122.png",
+    "pdf": "exports/raceMissing.pdf"
+  },
+  {
+    "key": "readerMissing",
+    "nodeId": "62:7123",
+    "group": "recovery",
+    "title": "Story unavailable",
+    "image": "previews/62-7123.png",
+    "pdf": "exports/readerMissing.pdf"
+  },
+  {
+    "key": "wallpaperMissing",
+    "nodeId": "62:7124",
+    "group": "recovery",
+    "title": "Wallpaper preview failed",
+    "image": "previews/62-7124.png",
+    "pdf": "exports/wallpaperMissing.pdf"
+  },
+  {
+    "key": "notificationDenied",
+    "nodeId": "62:7125",
+    "group": "recovery",
+    "title": "Notifications blocked",
+    "image": "previews/62-7125.png",
+    "pdf": "exports/notificationDenied.pdf"
+  },
+  {
+    "key": "feedbackError",
+    "nodeId": "62:7126",
+    "group": "recovery",
+    "title": "Feedback failed \u00b7 retained draft",
+    "image": "previews/62-7126.png",
+    "pdf": "exports/feedbackError.pdf"
+  },
+  {
+    "key": "privacySheet",
+    "nodeId": "64:7959",
+    "group": "sheets",
+    "title": "Privacy choices \u00b7 review handoff",
+    "image": "previews/64-7959.png",
+    "pdf": "exports/privacySheet.pdf"
+  },
+  {
+    "key": "deviceSheet",
+    "nodeId": "64:7960",
+    "group": "sheets",
+    "title": "Device settings \u00b7 review handoff",
+    "image": "previews/64-7960.png",
+    "pdf": "exports/deviceSheet.pdf"
+  },
+  {
+    "key": "ossSheet",
+    "nodeId": "64:7961",
+    "group": "sheets",
+    "title": "Software & fonts \u00b7 inventory pending",
+    "image": "previews/64-7961.png",
+    "pdf": "exports/ossSheet.pdf"
+  },
+  {
+    "key": "photoSourcesSheet",
+    "nodeId": "64:7962",
+    "group": "sheets",
+    "title": "Photo source index",
+    "image": "previews/64-7962.png",
+    "pdf": "exports/photoSourcesSheet.pdf"
+  },
+  {
+    "key": "handoffBoard",
+    "nodeId": "64:7965",
+    "group": "handoff",
+    "title": "Click-through handoff",
+    "image": "previews/64-7965.png",
+    "pdf": "exports/handoffBoard.pdf"
+  },
+  {
+    "key": "statesBoard",
+    "nodeId": "64:7966",
+    "group": "handoff",
+    "title": "Reusable state patterns",
+    "image": "previews/64-7966.png",
+    "pdf": "exports/statesBoard.pdf"
+  }
+]

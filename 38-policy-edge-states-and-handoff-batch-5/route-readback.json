@@ -1,0 +1,3198 @@
+[
+  {
+    "route": {
+      "nodeId": "2:410",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:410",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:488",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:411",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:411",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:412",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:412",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:413",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:413",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:414",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:414",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:872",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:418",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:418",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:488",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:419",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:419",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:420",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:420",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:421",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:421",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:422",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:422",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:872",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:426",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:426",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:488",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:427",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:427",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:428",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:428",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:429",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:429",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:430",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:430",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:872",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:434",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:434",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:488",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:435",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:435",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:436",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:436",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:437",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:437",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:438",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:438",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:872",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:442",
+      "to": "2:488",
+      "label": "Bottom navigation / Home",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:442",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:488",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:443",
+      "to": "2:618",
+      "label": "Bottom navigation / News",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:443",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:444",
+      "to": "2:705",
+      "label": "Bottom navigation / Standings",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:444",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:445",
+      "to": "2:768",
+      "label": "Bottom navigation / Races",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:445",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:446",
+      "to": "2:872",
+      "label": "Bottom navigation / More",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:446",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:872",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:556",
+      "to": "44:3557",
+      "label": "Home / race detail",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:556",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3557",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:507",
+      "to": "44:3559",
+      "label": "Home / calendar",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:507",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3559",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:506",
+      "to": "53:3514",
+      "label": "Home / notifications",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:506",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3514",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:582",
+      "to": "42:3081",
+      "label": "Home / Antonelli",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:582",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "42:3081",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:588",
+      "to": "42:3083",
+      "label": "Home / Mercedes",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:588",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "42:3083",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:591",
+      "to": "53:3499",
+      "label": "Home / wallpapers",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:591",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3499",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:723",
+      "to": "42:3081",
+      "label": "Standings / Antonelli",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:723",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "42:3081",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:754",
+      "to": "42:3083",
+      "label": "Standings / Mercedes",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:754",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "42:3083",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:796",
+      "to": "44:3557",
+      "label": "Races / United States",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:796",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3557",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:859",
+      "to": "44:3558",
+      "label": "Races / Singapore",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:859",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3558",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:892",
+      "to": "53:3499",
+      "label": "More / wallpapers",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:892",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3499",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:900",
+      "to": "53:3512",
+      "label": "More / appearance",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:900",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3512",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:910",
+      "to": "53:3507",
+      "label": "More / saved",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:910",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3507",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:911",
+      "to": "53:3510",
+      "label": "More / favourite driver",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:911",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3510",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:912",
+      "to": "53:3511",
+      "label": "More / favourite team",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:912",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3511",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:913",
+      "to": "53:3504",
+      "label": "More / records",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:913",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3504",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:918",
+      "to": "53:3515",
+      "label": "More / help",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:918",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3515",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:921",
+      "to": "62:7112",
+      "label": "More / privacy",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:921",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7112",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:922",
+      "to": "62:7113",
+      "label": "More / terms",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:922",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7113",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:923",
+      "to": "62:7116",
+      "label": "More / About",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:923",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7116",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "53:3588",
+      "to": "62:7112",
+      "label": "Settings / privacy",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "53:3588",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7112",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "53:3589",
+      "to": "62:7113",
+      "label": "Settings / terms",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "53:3589",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7113",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "53:3590",
+      "to": "62:7114",
+      "label": "Settings / credits",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "53:3590",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7114",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "53:3591",
+      "to": "62:7116",
+      "label": "Settings / About",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "53:3591",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7116",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:563",
+      "to": "2:618",
+      "label": "Home / News heading",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:563",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:618",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:560",
+      "to": "44:3559",
+      "label": "Home race / Calendar",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:560",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3559",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:720",
+      "to": "2:737",
+      "label": "Standings / Constructors tab",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:720",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:737",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:749",
+      "to": "2:705",
+      "label": "Standings / Drivers tab",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:749",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:705",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:794",
+      "to": "2:826",
+      "label": "Races / Previous tab",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:794",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:826",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:850",
+      "to": "2:768",
+      "label": "Races / Upcoming tab",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "2:850",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "2:768",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "42:3088",
+      "to": "53:3510",
+      "label": "Driver profile / Favourite picker",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "42:3088",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3510",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "42:3096",
+      "to": "53:3511",
+      "label": "Team profile / Favourite picker",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "42:3096",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3511",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7127",
+      "type": "back",
+      "label": "privacy / Back"
+    },
+    "result": {
+      "nodeId": "62:7127",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7132",
+      "type": "back",
+      "label": "terms / Back"
+    },
+    "result": {
+      "nodeId": "62:7132",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7137",
+      "type": "back",
+      "label": "credits / Back"
+    },
+    "result": {
+      "nodeId": "62:7137",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7142",
+      "type": "back",
+      "label": "assetCredits / Back"
+    },
+    "result": {
+      "nodeId": "62:7142",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7147",
+      "type": "back",
+      "label": "about / Back"
+    },
+    "result": {
+      "nodeId": "62:7147",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7152",
+      "type": "back",
+      "label": "dataCredits / Back"
+    },
+    "result": {
+      "nodeId": "62:7152",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7157",
+      "type": "back",
+      "label": "offline / Back"
+    },
+    "result": {
+      "nodeId": "62:7157",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7162",
+      "type": "back",
+      "label": "newsError / Back"
+    },
+    "result": {
+      "nodeId": "62:7162",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7167",
+      "type": "back",
+      "label": "raceMissing / Back"
+    },
+    "result": {
+      "nodeId": "62:7167",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7172",
+      "type": "back",
+      "label": "readerMissing / Back"
+    },
+    "result": {
+      "nodeId": "62:7172",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7177",
+      "type": "back",
+      "label": "wallpaperMissing / Back"
+    },
+    "result": {
+      "nodeId": "62:7177",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7182",
+      "type": "back",
+      "label": "notificationDenied / Back"
+    },
+    "result": {
+      "nodeId": "62:7182",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7187",
+      "type": "back",
+      "label": "feedbackError / Back"
+    },
+    "result": {
+      "nodeId": "62:7187",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "BACK"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7210",
+      "to": "62:7115",
+      "label": "creditAssets",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7210",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7115",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7211",
+      "to": "62:7117",
+      "label": "creditData",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7211",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7117",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7212",
+      "to": "64:7961",
+      "label": "creditSoftware",
+      "type": "overlay"
+    },
+    "result": {
+      "nodeId": "62:7212",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "64:7961",
+              "navigation": "OVERLAY",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7199",
+      "to": "64:7959",
+      "label": "privacyChoices",
+      "type": "overlay"
+    },
+    "result": {
+      "nodeId": "62:7199",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "64:7959",
+              "navigation": "OVERLAY",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7224",
+      "to": "62:7112",
+      "label": "aboutPrivacy",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7224",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7112",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7225",
+      "to": "62:7113",
+      "label": "aboutTerms",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7225",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7113",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7226",
+      "to": "62:7114",
+      "label": "aboutCredits",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7226",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7114",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7227",
+      "to": "64:7961",
+      "label": "aboutOSS",
+      "type": "overlay"
+    },
+    "result": {
+      "nodeId": "62:7227",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "64:7961",
+              "navigation": "OVERLAY",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7217",
+      "to": "64:7962",
+      "label": "assetRegisterLink",
+      "type": "overlay"
+    },
+    "result": {
+      "nodeId": "62:7217",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "64:7962",
+              "navigation": "OVERLAY",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7220",
+      "to": "53:3499",
+      "label": "assetWallpaperLink",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7220",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3499",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:7997",
+      "type": "close",
+      "label": "privacySheet / Close"
+    },
+    "result": {
+      "nodeId": "64:7997",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "CLOSE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8002",
+      "type": "close",
+      "label": "deviceSheet / Close"
+    },
+    "result": {
+      "nodeId": "64:8002",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "CLOSE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8007",
+      "type": "close",
+      "label": "ossSheet / Close"
+    },
+    "result": {
+      "nodeId": "64:8007",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "CLOSE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8016",
+      "type": "close",
+      "label": "photoSourcesSheet / Close"
+    },
+    "result": {
+      "nodeId": "64:8016",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "CLOSE"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7230",
+      "url": "https://www.openstreetmap.org/copyright",
+      "label": "osmLicence",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "62:7230",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.openstreetmap.org/copyright",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7232",
+      "url": "https://www.formula1.com/en/racing/2026/united-states",
+      "label": "raceSources",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "62:7232",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.formula1.com/en/racing/2026/united-states",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7234",
+      "to": "52:3179",
+      "label": "newsSourceExample",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7234",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3179",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7236",
+      "to": "52:3180",
+      "label": "offlinePrimary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7236",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7237",
+      "to": "53:3507",
+      "label": "offlineSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7237",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3507",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7238",
+      "to": "52:3178",
+      "label": "offlineCached",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7238",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3178",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7241",
+      "to": "52:3180",
+      "label": "newsErrorPrimary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7241",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7242",
+      "to": "53:3507",
+      "label": "newsErrorSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7242",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3507",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7245",
+      "to": "44:3557",
+      "label": "raceMissingPrimary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7245",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3557",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7246",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+      "label": "raceMissingSecondary",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "62:7246",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7249",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+      "label": "readerMissingPrimary",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "62:7249",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7250",
+      "to": "52:3180",
+      "label": "readerMissingSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7250",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7253",
+      "to": "53:3500",
+      "label": "wallpaperMissingPrimary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7253",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3500",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7254",
+      "to": "53:3499",
+      "label": "wallpaperMissingSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7254",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3499",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7257",
+      "to": "64:7960",
+      "label": "notificationDeniedPrimary",
+      "type": "overlay"
+    },
+    "result": {
+      "nodeId": "62:7257",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "64:7960",
+              "navigation": "OVERLAY",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7258",
+      "to": "44:3559",
+      "label": "notificationDeniedSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7258",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "44:3559",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7261",
+      "to": "53:3518",
+      "label": "feedbackErrorPrimary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7261",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3518",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7262",
+      "to": "53:3517",
+      "label": "feedbackErrorSecondary",
+      "type": "navigate"
+    },
+    "result": {
+      "nodeId": "62:7262",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3517",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8012",
+      "url": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+      "label": "photoANT",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "64:8012",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://commons.wikimedia.org/wiki/File:Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin,_TX_(cropped).jpg",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8013",
+      "url": "https://commons.wikimedia.org/wiki/File:George_Russell,_British_GP_2022_(52381430692)_(cropped)_(cropped).jpg",
+      "label": "photoRUS",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "64:8013",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://commons.wikimedia.org/wiki/File:George_Russell,_British_GP_2022_(52381430692)_(cropped)_(cropped).jpg",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8014",
+      "url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+      "label": "photoHAM",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "64:8014",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://commons.wikimedia.org/wiki/File:2025_Japan_GP_-_Ferrari_-_Lewis_Hamilton_-_Fanzone_Stage_(cropped).jpg",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8015",
+      "url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(headshot).jpg",
+      "label": "photoVER",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "64:8015",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Großer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(headshot).jpg",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "64:8019",
+      "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+      "label": "mapFallbackOpen",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "64:8019",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "61:6481",
+      "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+      "label": "61:6481",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "61:6481",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.google.com/maps/search/?api=1&query=Circuit%20of%20The%20Americas%2C%20Austin%2C%20Texas",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "62:7109",
+      "url": "https://www.openstreetmap.org/copyright",
+      "label": "62:7109",
+      "type": "url"
+    },
+    "result": {
+      "nodeId": "62:7109",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "URL",
+              "url": "https://www.openstreetmap.org/copyright",
+              "openInNewTab": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:602",
+      "type": "navigate",
+      "to": "53:3504",
+      "label": "Home / Records View all"
+    },
+    "result": {
+      "nodeId": "2:602",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "53:3504",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8432",
+      "type": "navigate",
+      "to": "62:7120",
+      "label": "Review index / Offline News"
+    },
+    "result": {
+      "nodeId": "65:8432",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7120",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8433",
+      "type": "navigate",
+      "to": "62:7121",
+      "label": "Review index / Feed load failed"
+    },
+    "result": {
+      "nodeId": "65:8433",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7121",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8434",
+      "type": "navigate",
+      "to": "62:7122",
+      "label": "Review index / Race data unavailable"
+    },
+    "result": {
+      "nodeId": "65:8434",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7122",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8435",
+      "type": "navigate",
+      "to": "62:7123",
+      "label": "Review index / Story unavailable"
+    },
+    "result": {
+      "nodeId": "65:8435",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7123",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8436",
+      "type": "navigate",
+      "to": "62:7124",
+      "label": "Review index / Wallpaper preview failed"
+    },
+    "result": {
+      "nodeId": "65:8436",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7124",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8437",
+      "type": "navigate",
+      "to": "62:7125",
+      "label": "Review index / Notifications blocked"
+    },
+    "result": {
+      "nodeId": "65:8437",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7125",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8438",
+      "type": "navigate",
+      "to": "62:7126",
+      "label": "Review index / Feedback failed"
+    },
+    "result": {
+      "nodeId": "65:8438",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7126",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "65:8439",
+      "type": "navigate",
+      "to": "62:7112",
+      "label": "Review index / Policy review"
+    },
+    "result": {
+      "nodeId": "65:8439",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "62:7112",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": {
+      "nodeId": "2:671",
+      "type": "navigate",
+      "to": "52:3180",
+      "label": "News / View all sample feed"
+    },
+    "result": {
+      "nodeId": "2:671",
+      "reactions": [
+        {
+          "trigger": {
+            "type": "ON_CLICK"
+          },
+          "actions": [
+            {
+              "type": "NODE",
+              "destinationId": "52:3180",
+              "navigation": "NAVIGATE",
+              "transition": null,
+              "resetVideoPosition": false,
+              "resetScrollPosition": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

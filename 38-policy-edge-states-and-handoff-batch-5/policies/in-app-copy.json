@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "prepared": "2026-10-23",
+    "status": "Review draft — not approved for publication",
+    "purpose": "Short Figma review copy. Bracketed fields are unresolved facts, not runtime strings.",
+    "publicationBadge": "Draft · details to confirm"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "subtitle": "Your data, explained",
+    "reviewNote": "Review draft. The developer must confirm the data, partners and controls used in the released app.",
+    "sections": [
+      {"title": "Who is responsible", "body": "Slipstream is provided by [legal controller]. Contact: [privacy contact]."},
+      {"title": "Information and purposes", "body": "[Confirm which preferences, support messages, diagnostics and identifiers are processed, why, and where.]"},
+      {"title": "Partners and retention", "body": "[Name the actual providers, processing locations and retention or deletion rules.]"},
+      {"title": "Your choices and rights", "body": "[Explain the controls and requests available for the confirmed processing.]"},
+      {"title": "Questions or complaints", "body": "[Add a monitored contact and applicable regulator route.]"}
+    ],
+    "date": "Effective date: awaiting approval"
+  },
+  "terms": {
+    "title": "Terms of use",
+    "subtitle": "Using Slipstream",
+    "reviewNote": "Review draft. Provider details and applicable terms need approval before release.",
+    "sections": [
+      {"title": "Independent companion", "body": "Slipstream brings race information and fan features into one place. [Confirm the released feature list.]"},
+      {"title": "Schedules can change", "body": "Check the organiser’s current information before making travel or attendance plans."},
+      {"title": "Content and other services", "body": "Names, images and data remain subject to their owners’ rights. External links open services with their own terms."},
+      {"title": "Use the app responsibly", "body": "Do not interfere with the service, attempt unauthorised access or misuse content."},
+      {"title": "Contact and legal details", "body": "[Add the verified provider, support contact and approved legal provisions.]"}
+    ],
+    "date": "Effective date: awaiting approval"
+  },
+  "credits": {
+    "title": "Credits & rights",
+    "subtitle": "Independent by design",
+    "independence": "Slipstream is an independent racing companion. It is not affiliated with or endorsed by Formula 1, the FIA, teams, drivers or circuits.",
+    "rightsNote": "Third-party names and marks belong to their respective owners. A disclaimer does not grant permission to use content.",
+    "groups": ["Images & artwork", "Driver & team identities", "Data & maps", "News sources", "Software & fonts"],
+    "itemHint": "Open an item to see its creator, source, licence and permitted use.",
+    "unapprovedItem": "Download unavailable. Usage permission has not been confirmed for this item.",
+    "reportTitle": "Report a rights concern",
+    "reportBody": "Contact [rights contact] with the item link and details of the rights you hold."
+  },
+  "about": {
+    "title": "About Slipstream",
+    "name": "Slipstream",
+    "tagline": "Independent racing companion",
+    "description": "Follow race weekends, explore driver and team information, and keep the stories you want to read again.",
+    "version": "Version [version] · Build [build]",
+    "publisher": "Published by [verified legal publisher]",
+    "links": ["Privacy policy", "Terms of use", "Credits & rights", "Open-source licences"]
+  },
+  "privacyChoices": {
+    "label": "Privacy choices",
+    "description": "Review available advertising privacy options.",
+    "implementation": "Use the configured consent provider form when required. This is not a custom toggle. Do not assert the form is active before SDK verification."
+  },
+  "previewSafety": {
+    "title": "Design preview",
+    "body": "These screens demonstrate the design. They do not send requests, change device permissions or confirm policy approval."
+  }
+}
