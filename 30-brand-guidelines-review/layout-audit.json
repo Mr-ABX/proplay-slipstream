@@ -1,0 +1,55 @@
+[
+  {
+    "id": "47:2616",
+    "name": "01 / Cover / Brand Guidelines · Review",
+    "width": 1200,
+    "height": 849,
+    "nodeTypes": {
+      "FRAME": 6,
+      "INSTANCE": 2,
+      "VECTOR": 16,
+      "TEXT": 9,
+      "RECTANGLE": 3
+    },
+    "imageNodes": [],
+    "fonts": [
+      "Inter"
+    ],
+    "textOutsideParent": []
+  },
+  {
+    "id": "47:2617",
+    "name": "02 / Logo system / Brand Guidelines · Review",
+    "width": 1200,
+    "height": 849,
+    "nodeTypes": {
+      "FRAME": 14,
+      "TEXT": 12,
+      "INSTANCE": 4,
+      "VECTOR": 32,
+      "RECTANGLE": 1
+    },
+    "imageNodes": [],
+    "fonts": [
+      "Inter"
+    ],
+    "textOutsideParent": []
+  },
+  {
+    "id": "47:2618",
+    "name": "03 / Colour & typography / Brand Guidelines · Review",
+    "width": 1200,
+    "height": 849,
+    "nodeTypes": {
+      "FRAME": 13,
+      "TEXT": 26,
+      "RECTANGLE": 9
+    },
+    "imageNodes": [],
+    "fonts": [
+      "Inter"
+    ],
+    "textOutsideParent": []
+  }
+]
+
