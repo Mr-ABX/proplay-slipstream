@@ -1,0 +1,1540 @@
+{
+  "onboarding": [
+    {
+      "nodeId": "127:7495",
+      "destinationId": "127:7496",
+      "label": "dark splash → welcome"
+    },
+    {
+      "nodeId": "127:7605",
+      "destinationId": "127:7497",
+      "label": "dark get started"
+    },
+    {
+      "nodeId": "127:7607",
+      "destinationId": "2:488",
+      "label": "dark explore without setup"
+    },
+    {
+      "nodeId": "127:7627",
+      "destinationId": "127:7498",
+      "label": "dark driver no favourite"
+    },
+    {
+      "nodeId": "127:7629",
+      "destinationId": "127:7498",
+      "label": "dark driver skip"
+    },
+    {
+      "nodeId": "127:7539",
+      "destinationId": "127:7496",
+      "label": "dark driver back"
+    },
+    {
+      "nodeId": "127:7623",
+      "destinationId": "127:8078",
+      "label": "dark select driver 0"
+    },
+    {
+      "nodeId": "127:7624",
+      "destinationId": "127:8123",
+      "label": "dark select driver 1"
+    },
+    {
+      "nodeId": "127:7625",
+      "destinationId": "127:8168",
+      "label": "dark select driver 2"
+    },
+    {
+      "nodeId": "127:7626",
+      "destinationId": "127:8213",
+      "label": "dark select driver 3"
+    },
+    {
+      "nodeId": "127:7637",
+      "destinationId": "127:7499",
+      "label": "dark team no favourite"
+    },
+    {
+      "nodeId": "127:7639",
+      "destinationId": "127:7499",
+      "label": "dark team skip"
+    },
+    {
+      "nodeId": "127:7554",
+      "destinationId": "127:7497",
+      "label": "dark team back"
+    },
+    {
+      "nodeId": "127:7633",
+      "destinationId": "127:8258",
+      "label": "dark select team 0"
+    },
+    {
+      "nodeId": "127:7634",
+      "destinationId": "127:8299",
+      "label": "dark select team 1"
+    },
+    {
+      "nodeId": "127:7635",
+      "destinationId": "127:8340",
+      "label": "dark select team 2"
+    },
+    {
+      "nodeId": "127:7636",
+      "destinationId": "127:8381",
+      "label": "dark select team 3"
+    },
+    {
+      "nodeId": "127:7569",
+      "destinationId": "127:7498",
+      "label": "dark reminders back"
+    },
+    {
+      "nodeId": "127:7647",
+      "destinationId": "127:7500",
+      "label": "dark reminder information continue"
+    },
+    {
+      "nodeId": "127:7649",
+      "destinationId": "127:7500",
+      "label": "dark reminder information skip"
+    },
+    {
+      "nodeId": "127:7785",
+      "destinationId": "2:488",
+      "label": "dark setup → home"
+    },
+    {
+      "nodeId": "127:8121",
+      "destinationId": "127:7498",
+      "label": "dark selected driver continue"
+    },
+    {
+      "nodeId": "127:8122",
+      "destinationId": "127:7498",
+      "label": "dark selected driver skip"
+    },
+    {
+      "nodeId": "127:8089",
+      "destinationId": "127:7496",
+      "label": "dark selected driver back"
+    },
+    {
+      "nodeId": "127:8103",
+      "destinationId": "127:8123",
+      "label": "dark change driver 1"
+    },
+    {
+      "nodeId": "127:8109",
+      "destinationId": "127:8168",
+      "label": "dark change driver 2"
+    },
+    {
+      "nodeId": "127:8115",
+      "destinationId": "127:8213",
+      "label": "dark change driver 3"
+    },
+    {
+      "nodeId": "127:8166",
+      "destinationId": "127:7498",
+      "label": "dark selected driver continue"
+    },
+    {
+      "nodeId": "127:8167",
+      "destinationId": "127:7498",
+      "label": "dark selected driver skip"
+    },
+    {
+      "nodeId": "127:8134",
+      "destinationId": "127:7496",
+      "label": "dark selected driver back"
+    },
+    {
+      "nodeId": "127:8142",
+      "destinationId": "127:8078",
+      "label": "dark change driver 0"
+    },
+    {
+      "nodeId": "127:8154",
+      "destinationId": "127:8168",
+      "label": "dark change driver 2"
+    },
+    {
+      "nodeId": "127:8160",
+      "destinationId": "127:8213",
+      "label": "dark change driver 3"
+    },
+    {
+      "nodeId": "127:8211",
+      "destinationId": "127:7498",
+      "label": "dark selected driver continue"
+    },
+    {
+      "nodeId": "127:8212",
+      "destinationId": "127:7498",
+      "label": "dark selected driver skip"
+    },
+    {
+      "nodeId": "127:8179",
+      "destinationId": "127:7496",
+      "label": "dark selected driver back"
+    },
+    {
+      "nodeId": "127:8187",
+      "destinationId": "127:8078",
+      "label": "dark change driver 0"
+    },
+    {
+      "nodeId": "127:8193",
+      "destinationId": "127:8123",
+      "label": "dark change driver 1"
+    },
+    {
+      "nodeId": "127:8205",
+      "destinationId": "127:8213",
+      "label": "dark change driver 3"
+    },
+    {
+      "nodeId": "127:8256",
+      "destinationId": "127:7498",
+      "label": "dark selected driver continue"
+    },
+    {
+      "nodeId": "127:8257",
+      "destinationId": "127:7498",
+      "label": "dark selected driver skip"
+    },
+    {
+      "nodeId": "127:8224",
+      "destinationId": "127:7496",
+      "label": "dark selected driver back"
+    },
+    {
+      "nodeId": "127:8232",
+      "destinationId": "127:8078",
+      "label": "dark change driver 0"
+    },
+    {
+      "nodeId": "127:8238",
+      "destinationId": "127:8123",
+      "label": "dark change driver 1"
+    },
+    {
+      "nodeId": "127:8244",
+      "destinationId": "127:8168",
+      "label": "dark change driver 2"
+    },
+    {
+      "nodeId": "127:8297",
+      "destinationId": "127:7499",
+      "label": "dark selected team continue"
+    },
+    {
+      "nodeId": "127:8298",
+      "destinationId": "127:7499",
+      "label": "dark selected team skip"
+    },
+    {
+      "nodeId": "127:8269",
+      "destinationId": "127:7497",
+      "label": "dark selected team back"
+    },
+    {
+      "nodeId": "127:8282",
+      "destinationId": "127:8299",
+      "label": "dark change team 1"
+    },
+    {
+      "nodeId": "127:8287",
+      "destinationId": "127:8340",
+      "label": "dark change team 2"
+    },
+    {
+      "nodeId": "127:8292",
+      "destinationId": "127:8381",
+      "label": "dark change team 3"
+    },
+    {
+      "nodeId": "127:8338",
+      "destinationId": "127:7499",
+      "label": "dark selected team continue"
+    },
+    {
+      "nodeId": "127:8339",
+      "destinationId": "127:7499",
+      "label": "dark selected team skip"
+    },
+    {
+      "nodeId": "127:8310",
+      "destinationId": "127:7497",
+      "label": "dark selected team back"
+    },
+    {
+      "nodeId": "127:8318",
+      "destinationId": "127:8258",
+      "label": "dark change team 0"
+    },
+    {
+      "nodeId": "127:8328",
+      "destinationId": "127:8340",
+      "label": "dark change team 2"
+    },
+    {
+      "nodeId": "127:8333",
+      "destinationId": "127:8381",
+      "label": "dark change team 3"
+    },
+    {
+      "nodeId": "127:8379",
+      "destinationId": "127:7499",
+      "label": "dark selected team continue"
+    },
+    {
+      "nodeId": "127:8380",
+      "destinationId": "127:7499",
+      "label": "dark selected team skip"
+    },
+    {
+      "nodeId": "127:8351",
+      "destinationId": "127:7497",
+      "label": "dark selected team back"
+    },
+    {
+      "nodeId": "127:8359",
+      "destinationId": "127:8258",
+      "label": "dark change team 0"
+    },
+    {
+      "nodeId": "127:8364",
+      "destinationId": "127:8299",
+      "label": "dark change team 1"
+    },
+    {
+      "nodeId": "127:8374",
+      "destinationId": "127:8381",
+      "label": "dark change team 3"
+    },
+    {
+      "nodeId": "127:8420",
+      "destinationId": "127:7499",
+      "label": "dark selected team continue"
+    },
+    {
+      "nodeId": "127:8421",
+      "destinationId": "127:7499",
+      "label": "dark selected team skip"
+    },
+    {
+      "nodeId": "127:8392",
+      "destinationId": "127:7497",
+      "label": "dark selected team back"
+    },
+    {
+      "nodeId": "127:8400",
+      "destinationId": "127:8258",
+      "label": "dark change team 0"
+    },
+    {
+      "nodeId": "127:8405",
+      "destinationId": "127:8299",
+      "label": "dark change team 1"
+    },
+    {
+      "nodeId": "127:8410",
+      "destinationId": "127:8340",
+      "label": "dark change team 2"
+    },
+    {
+      "nodeId": "127:7501",
+      "destinationId": "127:7502",
+      "label": "light splash → welcome"
+    },
+    {
+      "nodeId": "127:7881",
+      "destinationId": "127:7503",
+      "label": "light get started"
+    },
+    {
+      "nodeId": "127:7883",
+      "destinationId": "115:5182",
+      "label": "light explore without setup"
+    },
+    {
+      "nodeId": "127:7891",
+      "destinationId": "127:7504",
+      "label": "light driver no favourite"
+    },
+    {
+      "nodeId": "127:7893",
+      "destinationId": "127:7504",
+      "label": "light driver skip"
+    },
+    {
+      "nodeId": "127:7808",
+      "destinationId": "127:7502",
+      "label": "light driver back"
+    },
+    {
+      "nodeId": "127:7887",
+      "destinationId": "127:8422",
+      "label": "light select driver 0"
+    },
+    {
+      "nodeId": "127:7888",
+      "destinationId": "127:8467",
+      "label": "light select driver 1"
+    },
+    {
+      "nodeId": "127:7889",
+      "destinationId": "127:8512",
+      "label": "light select driver 2"
+    },
+    {
+      "nodeId": "127:7890",
+      "destinationId": "127:8557",
+      "label": "light select driver 3"
+    },
+    {
+      "nodeId": "127:8034",
+      "destinationId": "127:7505",
+      "label": "light team no favourite"
+    },
+    {
+      "nodeId": "127:8036",
+      "destinationId": "127:7505",
+      "label": "light team skip"
+    },
+    {
+      "nodeId": "127:7823",
+      "destinationId": "127:7503",
+      "label": "light team back"
+    },
+    {
+      "nodeId": "127:7897",
+      "destinationId": "127:8602",
+      "label": "light select team 0"
+    },
+    {
+      "nodeId": "127:7898",
+      "destinationId": "127:8643",
+      "label": "light select team 1"
+    },
+    {
+      "nodeId": "127:7996",
+      "destinationId": "127:8684",
+      "label": "light select team 2"
+    },
+    {
+      "nodeId": "127:7997",
+      "destinationId": "127:8725",
+      "label": "light select team 3"
+    },
+    {
+      "nodeId": "127:7845",
+      "destinationId": "127:7504",
+      "label": "light reminders back"
+    },
+    {
+      "nodeId": "127:8044",
+      "destinationId": "127:7506",
+      "label": "light reminder information continue"
+    },
+    {
+      "nodeId": "127:8046",
+      "destinationId": "127:7506",
+      "label": "light reminder information skip"
+    },
+    {
+      "nodeId": "127:8052",
+      "destinationId": "115:5182",
+      "label": "light setup → home"
+    },
+    {
+      "nodeId": "127:8465",
+      "destinationId": "127:7504",
+      "label": "light selected driver continue"
+    },
+    {
+      "nodeId": "127:8466",
+      "destinationId": "127:7504",
+      "label": "light selected driver skip"
+    },
+    {
+      "nodeId": "127:8433",
+      "destinationId": "127:7502",
+      "label": "light selected driver back"
+    },
+    {
+      "nodeId": "127:8447",
+      "destinationId": "127:8467",
+      "label": "light change driver 1"
+    },
+    {
+      "nodeId": "127:8453",
+      "destinationId": "127:8512",
+      "label": "light change driver 2"
+    },
+    {
+      "nodeId": "127:8459",
+      "destinationId": "127:8557",
+      "label": "light change driver 3"
+    },
+    {
+      "nodeId": "127:8510",
+      "destinationId": "127:7504",
+      "label": "light selected driver continue"
+    },
+    {
+      "nodeId": "127:8511",
+      "destinationId": "127:7504",
+      "label": "light selected driver skip"
+    },
+    {
+      "nodeId": "127:8478",
+      "destinationId": "127:7502",
+      "label": "light selected driver back"
+    },
+    {
+      "nodeId": "127:8486",
+      "destinationId": "127:8422",
+      "label": "light change driver 0"
+    },
+    {
+      "nodeId": "127:8498",
+      "destinationId": "127:8512",
+      "label": "light change driver 2"
+    },
+    {
+      "nodeId": "127:8504",
+      "destinationId": "127:8557",
+      "label": "light change driver 3"
+    },
+    {
+      "nodeId": "127:8555",
+      "destinationId": "127:7504",
+      "label": "light selected driver continue"
+    },
+    {
+      "nodeId": "127:8556",
+      "destinationId": "127:7504",
+      "label": "light selected driver skip"
+    },
+    {
+      "nodeId": "127:8523",
+      "destinationId": "127:7502",
+      "label": "light selected driver back"
+    },
+    {
+      "nodeId": "127:8531",
+      "destinationId": "127:8422",
+      "label": "light change driver 0"
+    },
+    {
+      "nodeId": "127:8537",
+      "destinationId": "127:8467",
+      "label": "light change driver 1"
+    },
+    {
+      "nodeId": "127:8549",
+      "destinationId": "127:8557",
+      "label": "light change driver 3"
+    },
+    {
+      "nodeId": "127:8600",
+      "destinationId": "127:7504",
+      "label": "light selected driver continue"
+    },
+    {
+      "nodeId": "127:8601",
+      "destinationId": "127:7504",
+      "label": "light selected driver skip"
+    },
+    {
+      "nodeId": "127:8568",
+      "destinationId": "127:7502",
+      "label": "light selected driver back"
+    },
+    {
+      "nodeId": "127:8576",
+      "destinationId": "127:8422",
+      "label": "light change driver 0"
+    },
+    {
+      "nodeId": "127:8582",
+      "destinationId": "127:8467",
+      "label": "light change driver 1"
+    },
+    {
+      "nodeId": "127:8588",
+      "destinationId": "127:8512",
+      "label": "light change driver 2"
+    },
+    {
+      "nodeId": "127:8641",
+      "destinationId": "127:7505",
+      "label": "light selected team continue"
+    },
+    {
+      "nodeId": "127:8642",
+      "destinationId": "127:7505",
+      "label": "light selected team skip"
+    },
+    {
+      "nodeId": "127:8613",
+      "destinationId": "127:7503",
+      "label": "light selected team back"
+    },
+    {
+      "nodeId": "127:8626",
+      "destinationId": "127:8643",
+      "label": "light change team 1"
+    },
+    {
+      "nodeId": "127:8631",
+      "destinationId": "127:8684",
+      "label": "light change team 2"
+    },
+    {
+      "nodeId": "127:8636",
+      "destinationId": "127:8725",
+      "label": "light change team 3"
+    },
+    {
+      "nodeId": "127:8682",
+      "destinationId": "127:7505",
+      "label": "light selected team continue"
+    },
+    {
+      "nodeId": "127:8683",
+      "destinationId": "127:7505",
+      "label": "light selected team skip"
+    },
+    {
+      "nodeId": "127:8654",
+      "destinationId": "127:7503",
+      "label": "light selected team back"
+    },
+    {
+      "nodeId": "127:8662",
+      "destinationId": "127:8602",
+      "label": "light change team 0"
+    },
+    {
+      "nodeId": "127:8672",
+      "destinationId": "127:8684",
+      "label": "light change team 2"
+    },
+    {
+      "nodeId": "127:8677",
+      "destinationId": "127:8725",
+      "label": "light change team 3"
+    },
+    {
+      "nodeId": "127:8723",
+      "destinationId": "127:7505",
+      "label": "light selected team continue"
+    },
+    {
+      "nodeId": "127:8724",
+      "destinationId": "127:7505",
+      "label": "light selected team skip"
+    },
+    {
+      "nodeId": "127:8695",
+      "destinationId": "127:7503",
+      "label": "light selected team back"
+    },
+    {
+      "nodeId": "127:8703",
+      "destinationId": "127:8602",
+      "label": "light change team 0"
+    },
+    {
+      "nodeId": "127:8708",
+      "destinationId": "127:8643",
+      "label": "light change team 1"
+    },
+    {
+      "nodeId": "127:8718",
+      "destinationId": "127:8725",
+      "label": "light change team 3"
+    },
+    {
+      "nodeId": "127:8764",
+      "destinationId": "127:7505",
+      "label": "light selected team continue"
+    },
+    {
+      "nodeId": "127:8765",
+      "destinationId": "127:7505",
+      "label": "light selected team skip"
+    },
+    {
+      "nodeId": "127:8736",
+      "destinationId": "127:7503",
+      "label": "light selected team back"
+    },
+    {
+      "nodeId": "127:8744",
+      "destinationId": "127:8602",
+      "label": "light change team 0"
+    },
+    {
+      "nodeId": "127:8749",
+      "destinationId": "127:8643",
+      "label": "light change team 1"
+    },
+    {
+      "nodeId": "127:8754",
+      "destinationId": "127:8684",
+      "label": "light change team 2"
+    }
+  ],
+  "majorScreenRemaps": [
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "115:5257",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5311;2:410",
+        "reactions": []
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5311;2:411",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5311;2:412",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5311;2:413",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5311;2:414",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5397;2:418",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5397;2:419",
+        "reactions": []
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5397;2:420",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5397;2:421",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5397;2:422",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "115:5413",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5430",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5429;2:426",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5429;2:427",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5429;2:428",
+        "reactions": []
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5429;2:429",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5429;2:430",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "115:5441",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5459;2:426",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5459;2:427",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5459;2:428",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5459;2:429",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5459;2:430",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "115:5485",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5518",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5516;2:434",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5516;2:435",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5516;2:436",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5516;2:437",
+        "reactions": []
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5516;2:438",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "115:5541",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5562;2:434",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5562;2:435",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5562;2:436",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5562;2:437",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5562;2:438",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5563",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5624;2:442",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5182",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5624;2:443",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5312",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5624;2:444",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5399",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5624;2:445",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "destinationId": "115:5460",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "I115:5624;2:446",
+        "reactions": []
+      }
+    }
+  ],
+  "validation": {
+    "checked": 173,
+    "bad": []
+  }
+}

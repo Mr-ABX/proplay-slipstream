@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-10-26",
+  "scope": "Primary guidance for design review, not an implementation audit",
+  "sources": [
+    {"id":"android-splash","url":"https://developer.android.com/develop/ui/views/launch/splash-screen","publisher":"Android Developers","access":"Full page accessible; last-updated line 2026-10-23 UTC","supports":"Android12 splash API, theme resources, solid background, masked icon bounds, ready-state dismissal; animation recommendations are not mandatory minimum holds"},
+    {"id":"apple-launch","url":"https://developer.apple.com/design/human-interface-guidelines/launching?changes=latest_min_6","publisher":"Apple Developer","access":"Official indexed text recovered; direct HTML was a JavaScript shell and Markdown fetch failed","supports":"Platform launch screen separate from branded splash/onboarding, fast launch, continuity, restore previous state"},
+    {"id":"apple-branding","url":"https://developer.apple.com/design/human-interface-guidelines/branding","publisher":"Apple Developer","access":"Official indexed text recovered; change date9September2026 surfaced","supports":"Restrained brand colour, branding defers to content, branded welcome/onboarding rather than advertising in native launch"},
+    {"id":"apple-onboarding","url":"https://developer.apple.com/design/human-interface-guidelines/onboarding?changes=_7","publisher":"Apple Developer","access":"Official indexed text recovered; direct HTML JS shell","supports":"Brief optional onboarding, defer nonessential customisation, context-specific learning"},
+    {"id":"apple-notifications","url":"https://developer.apple.com/documentation/UserNotifications/asking-permission-to-use-notifications?changes=__7_8","publisher":"Apple Developer","access":"Official indexed text recovered; direct HTML JS shell","supports":"Request notification authorization in context, system records response, check current settings before scheduling"},
+    {"id":"apple-permission-design","url":"https://developer.apple.com/design/human-interface-guidelines/privacy/","publisher":"Apple Developer","access":"Official indexed content accessible","supports":"Do not imitate OS alert; dedicated pre-alert has single Continue/Next action and must not imply permission has already been granted"},
+    {"id":"android-notifications","url":"https://developer.android.com/develop/ui/compose/notifications/notification-permission?authuser=90","publisher":"Android Developers","access":"Full official page accessible; older Views URL timed out","supports":"Android13+ new-install notifications off by default, contextual user action before runtime prompt, permission outcomes"},
+    {"id":"w3c-contrast","url":"https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html","publisher":"W3C WAI","access":"Full official page accessible","supports":"4.5normal/3large contrast targets, colour-based brand text not generally exempt unless a true logo"},
+    {"id":"android-targets","url":"https://support.google.com/accessibility/android/answer/7101858?hl=en-GB","publisher":"Google Android Accessibility Help","access":"Full official content accessible","supports":"48×48dp interactive area recommendation; hit area may exceed visible icon"},
+    {"id":"w3c-targets","url":"https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html","publisher":"W3C WAI","access":"Full official page accessible","supports":"24CSSpx web minimum and exceptions; not interchangeable with Android48dp recommendation"}
+  ],
+  "contrastCalculations": [
+    {"foreground":"#FB010B","background":"#FFFFFF","ratio":4.109,"normalText45Pass":false},
+    {"foreground":"#FB010B","background":"#F4F5F7","ratio":3.767,"normalText45Pass":false},
+    {"foreground":"#FFFFFF","background":"#D40009","ratio":5.521,"normalText45Pass":true},
+    {"foreground":"#C50A14","background":"#FFFFFF","ratio":6.127,"normalText45Pass":true}
+  ],
+  "limits": ["No new user screenshot was attached for this research task","No Figma, app, OS-permission or Flutter implementation was changed/tested","Official indexed Apple content is evidence, but not a fresh full rendered-page audit"]
+}

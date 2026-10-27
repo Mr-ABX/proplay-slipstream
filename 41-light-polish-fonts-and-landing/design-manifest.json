@@ -1,0 +1,352 @@
+{
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "pageId": "0:1",
+  "fileKey": null,
+  "sections": {
+    "light": "137:9689",
+    "onboardingDark": "137:10133",
+    "onboardingLight": "137:10329",
+    "selectionStates": "137:10525",
+    "fonts": "137:13855",
+    "landing": "137:13856",
+    "assets": "142:14742"
+  },
+  "items": [
+    {
+      "id": "137:9690",
+      "label": "Home",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:9820",
+      "label": "News",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:9907",
+      "label": "Drivers",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:9938",
+      "label": "Constructors",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:9968",
+      "label": "Upcoming races",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:10026",
+      "label": "Completed races",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:10071",
+      "label": "More",
+      "group": "Light refinement"
+    },
+    {
+      "id": "137:10134",
+      "label": "splash · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10156",
+      "label": "welcome · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10188",
+      "label": "driver · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10233",
+      "label": "team · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10274",
+      "label": "notifications · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10304",
+      "label": "complete · dark",
+      "group": "First run · dark"
+    },
+    {
+      "id": "137:10330",
+      "label": "splash · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "137:10352",
+      "label": "welcome · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "137:10384",
+      "label": "driver · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "137:10429",
+      "label": "team · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "137:10470",
+      "label": "notifications · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "137:10500",
+      "label": "complete · light",
+      "group": "First run · light"
+    },
+    {
+      "id": "142:13904",
+      "label": "Manrope baseline",
+      "group": "Home font comparison"
+    },
+    {
+      "id": "142:14034",
+      "label": "Chakra Petch headings",
+      "group": "Home font comparison"
+    },
+    {
+      "id": "137:13857",
+      "label": "Six editable type specimens",
+      "group": "Font shortlist"
+    },
+    {
+      "id": "142:15002",
+      "label": "desktop",
+      "group": "Landing wireframe"
+    },
+    {
+      "id": "142:15003",
+      "label": "mobile",
+      "group": "Landing wireframe"
+    },
+    {
+      "id": "142:15004",
+      "label": "notes",
+      "group": "Landing wireframe"
+    }
+  ],
+  "pngs": [
+    {
+      "nodeId": "137:9690",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-9690.png"
+    },
+    {
+      "nodeId": "137:9820",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-9820.png"
+    },
+    {
+      "nodeId": "137:9907",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-9907.png"
+    },
+    {
+      "nodeId": "137:9938",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-9938.png"
+    },
+    {
+      "nodeId": "137:9968",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-9968.png"
+    },
+    {
+      "nodeId": "137:10026",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10026.png"
+    },
+    {
+      "nodeId": "137:10071",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10071.png"
+    },
+    {
+      "nodeId": "137:10134",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10134.png"
+    },
+    {
+      "nodeId": "137:10156",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10156.png"
+    },
+    {
+      "nodeId": "137:10188",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10188.png"
+    },
+    {
+      "nodeId": "137:10233",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10233.png"
+    },
+    {
+      "nodeId": "137:10274",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10274.png"
+    },
+    {
+      "nodeId": "137:10304",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10304.png"
+    },
+    {
+      "nodeId": "137:10330",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10330.png"
+    },
+    {
+      "nodeId": "137:10352",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10352.png"
+    },
+    {
+      "nodeId": "137:10384",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10384.png"
+    },
+    {
+      "nodeId": "137:10429",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10429.png"
+    },
+    {
+      "nodeId": "137:10470",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10470.png"
+    },
+    {
+      "nodeId": "137:10500",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-10500.png"
+    },
+    {
+      "nodeId": "142:13904",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/142-13904.png"
+    },
+    {
+      "nodeId": "142:14034",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/142-14034.png"
+    },
+    {
+      "nodeId": "137:13857",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/137-13857.png"
+    },
+    {
+      "nodeId": "142:15002",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/142-15002.png"
+    },
+    {
+      "nodeId": "142:15003",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/142-15003.png"
+    },
+    {
+      "nodeId": "142:15004",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/previews/142-15004.png"
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "137:13857",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/exports/Font-Shortlist.pdf"
+    },
+    {
+      "id": "142:15002",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/exports/Landing-Desktop-Wireframe.pdf"
+    },
+    {
+      "id": "142:15003",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/41-light-polish-fonts-and-landing/exports/Landing-Mobile-Wireframe.pdf"
+    }
+  ],
+  "onboarding": {
+    "dark": {
+      "splash": "137:10134",
+      "welcome": "137:10156",
+      "driver": "137:10188",
+      "team": "137:10233",
+      "notifications": "137:10274",
+      "complete": "137:10304"
+    },
+    "light": {
+      "splash": "137:10330",
+      "welcome": "137:10352",
+      "driver": "137:10384",
+      "team": "137:10429",
+      "notifications": "137:10470",
+      "complete": "137:10500"
+    }
+  },
+  "homeComparison": {
+    "manrope": "142:13904",
+    "chakra": "142:14034"
+  },
+  "fontChoice": "Chakra Petch — heading comparison only; no approved typography changed",
+  "headerComponents": {
+    "dark": "142:14743",
+    "light": "142:14744"
+  },
+  "preservation": {
+    "beforeNodes": 15766,
+    "afterNodes": 21173,
+    "missing": [],
+    "changed": [],
+    "additionsToPreexistingContainers": [
+      {
+        "parentId": "2:1971",
+        "nodeId": "139:13893",
+        "name": "Glossy Crimson Light Trails 1"
+      }
+    ]
+  },
+  "links": {
+    "checked": 173,
+    "bad": []
+  },
+  "overlaps": [],
+  "responsiveStatus": "Fixed review artboards; not a completed responsive app implementation or device audit.",
+  "landingStatus": "Editable 1440/390 wireframe compositions; interactions proposed, not a live website.",
+  "assets": [
+    {
+      "source": "/Users/anonymax/Downloads/Minimalist Silver Checkered Waves with Red Glow.png",
+      "copy": "assets/silver-checkered-waves.png",
+      "use": "Light Home header and light welcome panel"
+    },
+    {
+      "source": "/Users/anonymax/Downloads/Glossy Red Racing Arcs and Chequers.png",
+      "copy": "assets/red-arcs-chequers.png",
+      "use": "Other light major headers and setup header components"
+    },
+    {
+      "source": "/Users/anonymax/Downloads/Glossy Crimson Light Trails.png",
+      "copy": "assets/crimson-light-trails.png",
+      "use": "Light splash; preserved as supplied reference"
+    },
+    {
+      "source": "Existing approved Figma Home artwork / 2:490",
+      "copy": "assets/dark-header-source/0fdcc95a515cf86e16ecb70ac6b249fd09bd7ed4.png",
+      "use": "Dark splash"
+    }
+  ],
+  "assetNote": "User-provided design inputs and existing project assets are reused. No new generated imagery. Portrait, emblem and old-photo attribution registers remain applicable from batch40. Native overlays, patterns and type stay editable; photos and screen preview images remain raster."
+}
