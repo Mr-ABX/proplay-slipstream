@@ -1,0 +1,125 @@
+{
+  "date": "2026-10-23",
+  "records": {
+    "scope": "Completed seasons through 2025; selected leading title totals, not a live feed.",
+    "drivers": [
+      [
+        "1=",
+        "Lewis Hamilton",
+        "7"
+      ],
+      [
+        "1=",
+        "Michael Schumacher",
+        "7"
+      ],
+      [
+        "3",
+        "Juan Manuel Fangio",
+        "5"
+      ],
+      [
+        "4=",
+        "Alain Prost",
+        "4"
+      ],
+      [
+        "4=",
+        "Sebastian Vettel",
+        "4"
+      ],
+      [
+        "4=",
+        "Max Verstappen",
+        "4"
+      ]
+    ],
+    "constructors": [
+      [
+        "1",
+        "Ferrari",
+        "16"
+      ],
+      [
+        "2",
+        "McLaren",
+        "10"
+      ],
+      [
+        "3",
+        "Williams",
+        "9"
+      ],
+      [
+        "4",
+        "Mercedes",
+        "8"
+      ]
+    ],
+    "driverGuide": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-drivers-championship.53MjXJzTDxQnfxfoCLnxNZ",
+    "constructorGuide": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV",
+    "fangio": "https://www.formula1.com/en/information/drivers-hall-of-fame-juan-manuel-fangio.6SSng3B5E6j6pxPNbyqQIv",
+    "prost": "https://www.formula1.com/en/information/drivers-hall-of-fame-alain-prost.6xkomcqkRL5K0HgmPX4zAH",
+    "vettel": "https://www.formula1.com/en/information/drivers-hall-of-fame-sebastian-vettel.GBy6vPkxKOKUV89QOhZe5",
+    "verstappen": "https://www.formula1.com/en/information/drivers-hall-of-fame-max-verstappen.2DttvntAuFvHYrBY2tV8fN"
+  },
+  "wallpapers": [
+    {
+      "id": 0,
+      "title": "Circuit daylight",
+      "category": "Tracks",
+      "figmaSource": "2:1973",
+      "sourceDimensions": "1536 × 1024",
+      "origin": "Existing project AI concept. Authorship/third-party clearance not independently certified.",
+      "preview": "Native phone crop in Figma; original landscape bytes preserved.",
+      "downloadPermission": "Pending publisher approval; Download disabled."
+    },
+    {
+      "id": 1,
+      "title": "White-red racer",
+      "category": "Cars",
+      "figmaSource": "2:1974",
+      "sourceDimensions": "1536 × 1024",
+      "origin": "Existing project AI concept. Authorship/third-party clearance not independently certified.",
+      "preview": "Native phone crop in Figma; original landscape bytes preserved.",
+      "downloadPermission": "Pending publisher approval; Download disabled."
+    },
+    {
+      "id": 2,
+      "title": "Golden hour",
+      "category": "Tracks",
+      "figmaSource": "2:1980",
+      "sourceDimensions": "1672 × 941",
+      "origin": "Existing project AI concept. Authorship/third-party clearance not independently certified.",
+      "preview": "Native phone crop in Figma; original landscape bytes preserved.",
+      "downloadPermission": "Pending publisher approval; Download disabled."
+    },
+    {
+      "id": 3,
+      "title": "Crimson motion",
+      "category": "Cars",
+      "figmaSource": "2:1978",
+      "sourceDimensions": "1672 × 941",
+      "origin": "Existing project AI concept. Authorship/third-party clearance not independently certified.",
+      "preview": "Native phone crop in Figma; original landscape bytes preserved.",
+      "downloadPermission": "Pending publisher approval; Download disabled."
+    }
+  ],
+  "headers": {
+    "image": {
+      "source": "User supplied /Users/anonymax/Downloads/Cinematic Red-Black Racing Waves.png",
+      "localCopy": "assets/cinematic-red-black-racing-waves.png",
+      "permission": "User authorised design use; independent publication permission not established."
+    },
+    "gradient": {
+      "source": "Native Figma paints and vector grain authored in this batch",
+      "editable": true
+    }
+  },
+  "portraitsAndEmblems": {
+    "credits": "../25-screen-consistency-polish/asset-credits.md",
+    "additionalPortraitCredits": "../21-home-refinement/asset-credits.md",
+    "emblemStatus": "../28-standings-identities/asset-credits.md"
+  },
+  "rightsGuidance": "https://www.formula1.com/en/information/guidelines.4EOKE9RRqevL4niTK9kWyt"
+}

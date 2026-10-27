@@ -1,0 +1,24 @@
+{
+  "type": "static geographic design preview; not navigation or an official entrance location",
+  "source": "https://api.openstreetmap.org/api/0.6/map?bbox=-97.661,30.122,-97.620,30.145",
+  "licence": "ODbL 1.0; OpenStreetMap contributors",
+  "copyright": "https://www.openstreetmap.org/copyright",
+  "accessed": "2026-10-23",
+  "bounds": [
+    -97.661,
+    30.122,
+    -97.62,
+    30.145
+  ],
+  "pin": {
+    "lon": -97.6411,
+    "lat": 30.1328,
+    "x": 154.34634146348023,
+    "y": 80.6304977303253
+  },
+  "dimensions": [
+    318,
+    152
+  ],
+  "render": "Native paths from the actual extract; simplified roads/track/sports area. No tiles or generated map image."
+}
