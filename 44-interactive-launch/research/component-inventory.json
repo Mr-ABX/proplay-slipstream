@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-27",
+  "scope": "ProPlay, standard user skill folders, named toolkit dependency folders; filenames/manifests/resolution only",
+  "node": "/Users/anonymax/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "nodeModules": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/Sync Projects & Chats/Cuey-Codex/landing/node_modules",
+  "resolved": {
+    "react": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/Sync Projects & Chats/Cuey-Codex/landing/node_modules/react/index.js",
+    "reactDomClient": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/Sync Projects & Chats/Cuey-Codex/landing/node_modules/react-dom/client.js",
+    "esbuild": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/Sync Projects & Chats/Cuey-Codex/landing/node_modules/esbuild/lib/main.js",
+    "motion": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/Sync Projects & Chats/Cuey-Codex/landing/node_modules/framer-motion/dist/cjs/index.js"
+  },
+  "versions": {
+    "react": "19.3.0",
+    "reactDom": "19.3.0",
+    "esbuild": "0.25.12",
+    "framerMotion": "12.43.0",
+    "vite": "6.4.4"
+  },
+  "componentInstallFound": false,
+  "sources": [
+    "https://reactbits.dev/components/tilted-card",
+    "https://reactbits.dev/backgrounds/aurora",
+    "https://reactbits.dev/get-started/installation",
+    "https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md",
+    "https://docs.21st.dev/terms",
+    "https://esbuild.github.io/api/#node-paths",
+    "https://esbuild.github.io/api/#legal-comments"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "date": "2026-10-26T23:35:32.220Z",
+  "checks": [
+    "App tabs, keyboard navigation and theme switch",
+    "Wallpaper preview, Escape and focus return",
+    "All footer dialogs",
+    "FAQ disclosure",
+    "Integrated srcDoc game, false start",
+    "Standalone game opens with working return URL",
+    "Offline HTML game download",
+    "No overflow at 320/375/390/768/1024/1440; mobile navigation",
+    "Single HTML works independently with network blocked",
+    "Zero page errors and external HTTP requests; reduced motion"
+  ],
+  "errors": [],
+  "remoteRequests": []
+}

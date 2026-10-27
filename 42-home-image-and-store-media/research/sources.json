@@ -1,0 +1,59 @@
+{
+  "checked": "2026-10-27",
+  "sources": [
+    {
+      "id": "apple-screenshots",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/",
+      "access": "Live page read; required summary differs from search cache.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "apple-review",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "access": "Live sections2.3.3,2.3.9–10 read.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "google-preview-assets",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9866151?hl=en",
+      "access": "Live requirements and recommendations read.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "google-icon",
+      "url": "https://developer.android.com/distribute/google-play/resources/icon-design-specifications",
+      "access": "Live specification read; page reports2026-10-20 update.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "apple-icons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-icons",
+      "access": "Official indexed specifications; platform assets remain developer handoff.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "formula-dream",
+      "url": "https://play.google.com/store/apps/details?id=com.formuladream.formuladream",
+      "access": "Listing text and gallery links read; raster files not reviewed.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "purple-sector-digisaint",
+      "url": "https://play.google.com/store/apps/details?id=com.purplesectorclub",
+      "access": "Listing text and gallery links read; screenshot CDN fetch cache misses.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "official-f1",
+      "url": "https://play.google.com/store/apps/details?id=com.softpauer.f1timingapp2014.basic",
+      "access": "Public listing read.",
+      "checked": "2026-10-27"
+    },
+    {
+      "id": "flighty",
+      "url": "https://apps.apple.com/us/app/flighty-live-flight-tracker/id1358823008",
+      "access": "Listing text read; image links were placeholder GIF.",
+      "checked": "2026-10-27"
+    }
+  ]
+}

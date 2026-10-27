@@ -1,0 +1,75 @@
+{
+  "checked": "2026-10-27",
+  "sources": [
+    {
+      "url": "https://www.formuladream.app/f1-interactive",
+      "kind": "competitor publisher",
+      "supports": "Visible tool categories; not traffic proof"
+    },
+    {
+      "url": "https://www.formuladream.app/f1-interactive/games",
+      "kind": "competitor publisher",
+      "supports": "Current daily-game catalogue"
+    },
+    {
+      "url": "https://www.formuladream.app/f1-interactive/games/grid-rush",
+      "kind": "competitor publisher",
+      "supports": "3x3 board,25 signals and changing-rule description"
+    },
+    {
+      "url": "https://www.formuladream.app/f1-interactive/tools/showroom",
+      "kind": "competitor publisher",
+      "supports": "Model/livery description, not licence"
+    },
+    {
+      "url": "https://www.formula1.com/en/information/guidelines.4EOKE9RRqevL4niTK9kWyt",
+      "kind": "rights-holder position",
+      "supports": "Marks/game branding,audio,timing,team and circuit rights"
+    },
+    {
+      "url": "https://www.business.gov.uk/support/intellectual-property/using-copyright-protect-creative-work/",
+      "kind": "UK government",
+      "supports": "Ideas versus fixed expression"
+    },
+    {
+      "url": "https://www.gov.uk/guidance/designs-examination-practice/part-b-absolute-grounds-for-refusal",
+      "kind": "UK IPO",
+      "supports": "GUI appearance may attract design protection"
+    },
+    {
+      "url": "https://www.gov.uk/using-somebody-elses-intellectual-property/copyright",
+      "kind": "UK government",
+      "supports": "Permission or applicable exception"
+    },
+    {
+      "url": "https://openf1.org/",
+      "kind": "API operator",
+      "supports": "Personal/noncommercial usage statements and licensing discussion"
+    },
+    {
+      "url": "https://www.legislation.gov.uk/uksi/1997/3032/part/III/made",
+      "kind": "UK legislation",
+      "supports": "Database rights and extraction"
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/personal-information-what-is-it/what-is-personal-data/what-are-identifiers-and-related-factors",
+      "kind": "UK regulator",
+      "supports": "Online identifiers may be personal data"
+    },
+    {
+      "url": "https://support.google.com/webmasters/answer/10268906?hl=en",
+      "kind": "platform documentation",
+      "supports": "Search metrics by page/country, not installs"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Performance/now",
+      "kind": "web API documentation",
+      "supports": "High-resolution monotonic timing; not benchmark certification"
+    }
+  ],
+  "limits": [
+    "Publisher descriptions inspected; gameplay execution and competitor analytics not audited.",
+    "No competitor traffic/revenue or attribution percentages verified.",
+    "Legal statements are source-based issue triage; actual commercial permissions remain contract-specific."
+  ]
+}

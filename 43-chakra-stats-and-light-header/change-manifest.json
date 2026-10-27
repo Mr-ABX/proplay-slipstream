@@ -1,0 +1,138 @@
+{
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "chakraFrame": "142:14034",
+  "lightFrame": "137:9690",
+  "numericChanges": [
+    {
+      "id": "I142:14150;2:396",
+      "text": "340",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    },
+    {
+      "id": "I142:14152;2:405",
+      "text": "578",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    },
+    {
+      "id": "I142:14153;2:405",
+      "text": "23",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    },
+    {
+      "id": "142:14091",
+      "text": "10",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    },
+    {
+      "id": "142:14094",
+      "text": "03",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    },
+    {
+      "id": "142:14097",
+      "text": "40",
+      "font": "Chakra Petch",
+      "sizeUnchanged": true,
+      "lineHeightUnchanged": true
+    }
+  ],
+  "headerSource": {
+    "id": "139:13893",
+    "name": "Glossy Crimson Light Trails 1",
+    "asset": {
+      "index": 0,
+      "imageHash": "fb78f9a265f053fd51f56f883c6ca1108af58288",
+      "width": 941,
+      "height": 1672,
+      "scaleMode": "FILL",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/43-chakra-stats-and-light-header/assets/fb78f9a265f053fd51f56f883c6ca1108af58288.png"
+    }
+  },
+  "newHeaderId": "147:21883",
+  "originalHeaderRetainedHidden": "139:13894",
+  "screenBoundsUnchanged": true,
+  "topLevelComparisonBounds": [
+    {
+      "id": "142:14035",
+      "name": "Header only / Clipped artwork · ends before race card",
+      "unchanged": true
+    },
+    {
+      "id": "142:14038",
+      "name": "01 / Brand & page heading",
+      "unchanged": true
+    },
+    {
+      "id": "142:14056",
+      "name": "02 / Next race card",
+      "unchanged": true
+    },
+    {
+      "id": "142:14108",
+      "name": "03 / Latest News",
+      "unchanged": true
+    },
+    {
+      "id": "142:14125",
+      "name": "04 / Top Drivers",
+      "unchanged": true
+    },
+    {
+      "id": "142:14131",
+      "name": "05 / Top Teams",
+      "unchanged": true
+    },
+    {
+      "id": "142:14137",
+      "name": "06 / Wallpapers",
+      "unchanged": true
+    },
+    {
+      "id": "142:14147",
+      "name": "07 / Records / Featured and compact statistics",
+      "unchanged": true
+    },
+    {
+      "id": "142:14154",
+      "name": "08 / Bottom navigation",
+      "unchanged": true
+    },
+    {
+      "id": "142:14162",
+      "name": "Navigation / Shared component slot",
+      "unchanged": true
+    }
+  ],
+  "lightExistingChanges": [
+    {
+      "id": "139:13894",
+      "keys": [
+        "visible"
+      ]
+    }
+  ],
+  "previews": [
+    {
+      "nodeId": "142:14034",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/43-chakra-stats-and-light-header/previews/142-14034.png"
+    },
+    {
+      "nodeId": "137:9690",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/43-chakra-stats-and-light-header/previews/137-9690.png"
+    }
+  ],
+  "scope": "Chakra comparison numbers and newest light Home header only. Store-media exports and other Home variants were not refreshed."
+}
