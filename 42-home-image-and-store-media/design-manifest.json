@@ -1,0 +1,1178 @@
+{
+  "date": "2026-10-27",
+  "fileName": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "pageId": "0:1",
+  "fileKey": null,
+  "sections": {
+    "apple": "144:15318",
+    "google": "144:15319",
+    "brand": "144:15320",
+    "sources": "144:15321"
+  },
+  "homeSwaps": [
+    {
+      "homeId": "2:488",
+      "homeName": "Slipstream / Home / Refined artwork & components",
+      "nodeId": "2:511",
+      "parentId": "2:510",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 164,
+      "opacity": 1,
+      "index": 0,
+      "name": "Race artwork / User-provided daylight circuit",
+      "newNodeId": "144:15313"
+    },
+    {
+      "homeId": "115:5182",
+      "homeName": "Slipstream / Home / Light",
+      "nodeId": "115:5205",
+      "parentId": "115:5204",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 164,
+      "opacity": 1,
+      "index": 0,
+      "name": "Race artwork / User-provided daylight circuit",
+      "newNodeId": "144:15314"
+    },
+    {
+      "homeId": "137:9690",
+      "homeName": "Slipstream / Home / Light",
+      "nodeId": "137:9713",
+      "parentId": "137:9712",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 164,
+      "opacity": 1,
+      "index": 0,
+      "name": "Race artwork / User-provided daylight circuit",
+      "newNodeId": "144:15315"
+    },
+    {
+      "homeId": "142:13904",
+      "homeName": "Home / A \u2014 Manrope baseline (copy)",
+      "nodeId": "142:13927",
+      "parentId": "142:13926",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 164,
+      "opacity": 1,
+      "index": 0,
+      "name": "Race artwork / User-provided daylight circuit",
+      "newNodeId": "144:15316"
+    },
+    {
+      "homeId": "142:14034",
+      "homeName": "Home / B \u2014 Chakra Petch headings \u00b7 Inter body",
+      "nodeId": "142:14057",
+      "parentId": "142:14056",
+      "x": 0,
+      "y": 0,
+      "w": 350,
+      "h": 164,
+      "opacity": 1,
+      "index": 0,
+      "name": "Race artwork / User-provided daylight circuit",
+      "newNodeId": "144:15317"
+    }
+  ],
+  "homeBounds": [
+    {
+      "id": "2:488",
+      "before": {
+        "w": 390,
+        "h": 1392
+      },
+      "after": {
+        "w": 390,
+        "h": 1392
+      }
+    },
+    {
+      "id": "115:5182",
+      "before": {
+        "w": 390,
+        "h": 1392
+      },
+      "after": {
+        "w": 390,
+        "h": 1392
+      }
+    },
+    {
+      "id": "137:9690",
+      "before": {
+        "w": 390,
+        "h": 1392
+      },
+      "after": {
+        "w": 390,
+        "h": 1392
+      }
+    },
+    {
+      "id": "142:13904",
+      "before": {
+        "w": 390,
+        "h": 1392
+      },
+      "after": {
+        "w": 390,
+        "h": 1392
+      }
+    },
+    {
+      "id": "142:14034",
+      "before": {
+        "w": 390,
+        "h": 1392
+      },
+      "after": {
+        "w": 390,
+        "h": 1392
+      }
+    }
+  ],
+  "homeAudit": {
+    "scope": "Full existing Home subtrees; new media-only copies are outside this comparison.",
+    "checkedExistingHomeNodes": 2097,
+    "expectedImageVisibilityChanges": [
+      {
+        "id": "2:511",
+        "name": "Race artwork / User-provided daylight circuit",
+        "fields": [
+          "visible"
+        ]
+      },
+      {
+        "id": "115:5205",
+        "name": "Race artwork / User-provided daylight circuit",
+        "fields": [
+          "visible"
+        ]
+      },
+      {
+        "id": "137:9713",
+        "name": "Race artwork / User-provided daylight circuit",
+        "fields": [
+          "visible"
+        ]
+      },
+      {
+        "id": "142:13927",
+        "name": "Race artwork / User-provided daylight circuit",
+        "fields": [
+          "visible"
+        ]
+      },
+      {
+        "id": "142:14057",
+        "name": "Race artwork / User-provided daylight circuit",
+        "fields": [
+          "visible"
+        ]
+      }
+    ],
+    "unexpected": [],
+    "wholePageAudit": "Whole-page serialization timed out; not claimed as a full-file comparison.",
+    "otherExistingScreenWrites": "No edits issued to pre-existing non-Home screen nodes."
+  },
+  "dimensions": [
+    {
+      "key": "apple-medium/1",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-medium/2",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-medium/3",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-medium/4",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-medium/5",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-medium/6",
+      "w": 1206,
+      "h": 2622,
+      "exact": true
+    },
+    {
+      "key": "apple-large/1",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "apple-large/2",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "apple-large/3",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "apple-large/4",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "apple-large/5",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "apple-large/6",
+      "w": 1320,
+      "h": 2868,
+      "exact": true
+    },
+    {
+      "key": "google/1",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "google/2",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "google/3",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "google/4",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "google/5",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "google/6",
+      "w": 1080,
+      "h": 1920,
+      "exact": true
+    },
+    {
+      "key": "play-feature",
+      "w": 1024,
+      "h": 500,
+      "exact": true
+    },
+    {
+      "key": "apple-icon",
+      "w": 1024,
+      "h": 1024,
+      "exact": true
+    },
+    {
+      "key": "google-icon",
+      "w": 512,
+      "h": 512,
+      "exact": true
+    }
+  ],
+  "textChecks": [
+    {
+      "key": "apple-medium/1",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-medium/2",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-medium/3",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-medium/4",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-medium/5",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-medium/6",
+      "titleBottom": 414,
+      "screenTop": 638,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/1",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/2",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/3",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/4",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/5",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "apple-large/6",
+      "titleBottom": 452.716796875,
+      "screenTop": 698.3084577114428,
+      "noOverlap": true
+    },
+    {
+      "key": "google/1",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    },
+    {
+      "key": "google/2",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    },
+    {
+      "key": "google/3",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    },
+    {
+      "key": "google/4",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    },
+    {
+      "key": "google/5",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    },
+    {
+      "key": "google/6",
+      "titleBottom": 278,
+      "screenTop": 338,
+      "noOverlap": true
+    }
+  ],
+  "items": [
+    {
+      "key": "apple-medium/1",
+      "variant": "apple-medium",
+      "index": 1,
+      "uiKey": "home",
+      "w": 1206,
+      "h": 2622,
+      "light": false,
+      "title": "Your race weekend. One clear view.",
+      "subtitle": "Schedules, standings and stories.",
+      "nodeId": "144:17585",
+      "group": "apple-medium",
+      "label": "01 \u2014 Your race weekend. One clear view."
+    },
+    {
+      "key": "apple-medium/2",
+      "variant": "apple-medium",
+      "index": 2,
+      "uiKey": "races",
+      "w": 1206,
+      "h": 2622,
+      "light": false,
+      "title": "Know what\u2019s coming next.",
+      "subtitle": "Race-weekend schedules in one view.",
+      "nodeId": "144:17586",
+      "group": "apple-medium",
+      "label": "02 \u2014 Know what\u2019s coming next."
+    },
+    {
+      "key": "apple-medium/3",
+      "variant": "apple-medium",
+      "index": 3,
+      "uiKey": "drivers",
+      "w": 1206,
+      "h": 2622,
+      "light": false,
+      "title": "See the grid. Follow the points.",
+      "subtitle": "Driver standings, clearly presented.",
+      "nodeId": "144:17587",
+      "group": "apple-medium",
+      "label": "03 \u2014 See the grid. Follow the points."
+    },
+    {
+      "key": "apple-medium/4",
+      "variant": "apple-medium",
+      "index": 4,
+      "uiKey": "teams",
+      "w": 1206,
+      "h": 2622,
+      "light": false,
+      "title": "Team by team. Point by point.",
+      "subtitle": "Keep the constructor standings close.",
+      "nodeId": "144:17588",
+      "group": "apple-medium",
+      "label": "04 \u2014 Team by team. Point by point."
+    },
+    {
+      "key": "apple-medium/5",
+      "variant": "apple-medium",
+      "index": 5,
+      "uiKey": "news",
+      "w": 1206,
+      "h": 2622,
+      "light": false,
+      "title": "Catch up on the latest stories.",
+      "subtitle": "Explore stories and their sources.",
+      "nodeId": "144:17589",
+      "group": "apple-medium",
+      "label": "05 \u2014 Catch up on the latest stories."
+    },
+    {
+      "key": "apple-medium/6",
+      "variant": "apple-medium",
+      "index": 6,
+      "uiKey": "light",
+      "w": 1206,
+      "h": 2622,
+      "light": true,
+      "title": "Light or dark. Make it yours.",
+      "subtitle": "Choose the look that suits you.",
+      "nodeId": "144:17590",
+      "group": "apple-medium",
+      "label": "06 \u2014 Light or dark. Make it yours."
+    },
+    {
+      "key": "apple-large/1",
+      "variant": "apple-large",
+      "index": 1,
+      "uiKey": "home",
+      "w": 1320,
+      "h": 2868,
+      "light": false,
+      "title": "Your race weekend. One clear view.",
+      "subtitle": "Schedules, standings and stories.",
+      "nodeId": "144:17591",
+      "group": "apple-large",
+      "label": "01 \u2014 Your race weekend. One clear view."
+    },
+    {
+      "key": "apple-large/2",
+      "variant": "apple-large",
+      "index": 2,
+      "uiKey": "races",
+      "w": 1320,
+      "h": 2868,
+      "light": false,
+      "title": "Know what\u2019s coming next.",
+      "subtitle": "Race-weekend schedules in one view.",
+      "nodeId": "144:17592",
+      "group": "apple-large",
+      "label": "02 \u2014 Know what\u2019s coming next."
+    },
+    {
+      "key": "apple-large/3",
+      "variant": "apple-large",
+      "index": 3,
+      "uiKey": "drivers",
+      "w": 1320,
+      "h": 2868,
+      "light": false,
+      "title": "See the grid. Follow the points.",
+      "subtitle": "Driver standings, clearly presented.",
+      "nodeId": "144:17593",
+      "group": "apple-large",
+      "label": "03 \u2014 See the grid. Follow the points."
+    },
+    {
+      "key": "apple-large/4",
+      "variant": "apple-large",
+      "index": 4,
+      "uiKey": "teams",
+      "w": 1320,
+      "h": 2868,
+      "light": false,
+      "title": "Team by team. Point by point.",
+      "subtitle": "Keep the constructor standings close.",
+      "nodeId": "144:17594",
+      "group": "apple-large",
+      "label": "04 \u2014 Team by team. Point by point."
+    },
+    {
+      "key": "apple-large/5",
+      "variant": "apple-large",
+      "index": 5,
+      "uiKey": "news",
+      "w": 1320,
+      "h": 2868,
+      "light": false,
+      "title": "Catch up on the latest stories.",
+      "subtitle": "Explore stories and their sources.",
+      "nodeId": "144:17595",
+      "group": "apple-large",
+      "label": "05 \u2014 Catch up on the latest stories."
+    },
+    {
+      "key": "apple-large/6",
+      "variant": "apple-large",
+      "index": 6,
+      "uiKey": "light",
+      "w": 1320,
+      "h": 2868,
+      "light": true,
+      "title": "Light or dark. Make it yours.",
+      "subtitle": "Choose the look that suits you.",
+      "nodeId": "144:17596",
+      "group": "apple-large",
+      "label": "06 \u2014 Light or dark. Make it yours."
+    },
+    {
+      "key": "google/1",
+      "variant": "google",
+      "index": 1,
+      "uiKey": "home",
+      "w": 1080,
+      "h": 1920,
+      "light": false,
+      "title": "Your race weekend. One clear view.",
+      "subtitle": "Schedules, standings and stories.",
+      "nodeId": "144:17597",
+      "group": "google",
+      "label": "01 \u2014 Your race weekend. One clear view."
+    },
+    {
+      "key": "google/2",
+      "variant": "google",
+      "index": 2,
+      "uiKey": "races",
+      "w": 1080,
+      "h": 1920,
+      "light": false,
+      "title": "Know what\u2019s coming next.",
+      "subtitle": "Race-weekend schedules in one view.",
+      "nodeId": "144:17598",
+      "group": "google",
+      "label": "02 \u2014 Know what\u2019s coming next."
+    },
+    {
+      "key": "google/3",
+      "variant": "google",
+      "index": 3,
+      "uiKey": "drivers",
+      "w": 1080,
+      "h": 1920,
+      "light": false,
+      "title": "See the grid. Follow the points.",
+      "subtitle": "Driver standings, clearly presented.",
+      "nodeId": "144:17599",
+      "group": "google",
+      "label": "03 \u2014 See the grid. Follow the points."
+    },
+    {
+      "key": "google/4",
+      "variant": "google",
+      "index": 4,
+      "uiKey": "teams",
+      "w": 1080,
+      "h": 1920,
+      "light": false,
+      "title": "Team by team. Point by point.",
+      "subtitle": "Keep the constructor standings close.",
+      "nodeId": "144:17600",
+      "group": "google",
+      "label": "04 \u2014 Team by team. Point by point."
+    },
+    {
+      "key": "google/5",
+      "variant": "google",
+      "index": 5,
+      "uiKey": "news",
+      "w": 1080,
+      "h": 1920,
+      "light": false,
+      "title": "Catch up on the latest stories.",
+      "subtitle": "Explore stories and their sources.",
+      "nodeId": "144:17601",
+      "group": "google",
+      "label": "05 \u2014 Catch up on the latest stories."
+    },
+    {
+      "key": "google/6",
+      "variant": "google",
+      "index": 6,
+      "uiKey": "light",
+      "w": 1080,
+      "h": 1920,
+      "light": true,
+      "title": "Light or dark. Make it yours.",
+      "subtitle": "Choose the look that suits you.",
+      "nodeId": "144:17602",
+      "group": "google",
+      "label": "06 \u2014 Light or dark. Make it yours."
+    },
+    {
+      "key": "play-feature",
+      "nodeId": "144:17959",
+      "group": "brand",
+      "label": "Google Play feature graphic",
+      "w": 1024,
+      "h": 500
+    },
+    {
+      "key": "apple-icon",
+      "nodeId": "144:17957",
+      "group": "brand",
+      "label": "Apple icon source",
+      "w": 1024,
+      "h": 1024
+    },
+    {
+      "key": "google-icon",
+      "nodeId": "144:17958",
+      "group": "brand",
+      "label": "Google Play icon",
+      "w": 512,
+      "h": 512
+    },
+    {
+      "key": "handoff",
+      "nodeId": "144:17960",
+      "group": "handoff",
+      "label": "Store media handoff",
+      "w": 2350,
+      "h": 1720
+    }
+  ],
+  "nativePNGs": [
+    {
+      "nodeId": "144:17585",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17585.png"
+    },
+    {
+      "nodeId": "144:17586",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17586.png"
+    },
+    {
+      "nodeId": "144:17587",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17587.png"
+    },
+    {
+      "nodeId": "144:17588",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17588.png"
+    },
+    {
+      "nodeId": "144:17589",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17589.png"
+    },
+    {
+      "nodeId": "144:17590",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17590.png"
+    },
+    {
+      "nodeId": "144:17591",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17591.png"
+    },
+    {
+      "nodeId": "144:17592",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17592.png"
+    },
+    {
+      "nodeId": "144:17593",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17593.png"
+    },
+    {
+      "nodeId": "144:17594",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17594.png"
+    },
+    {
+      "nodeId": "144:17595",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17595.png"
+    },
+    {
+      "nodeId": "144:17596",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17596.png"
+    },
+    {
+      "nodeId": "144:17597",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17597.png"
+    },
+    {
+      "nodeId": "144:17598",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17598.png"
+    },
+    {
+      "nodeId": "144:17599",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17599.png"
+    },
+    {
+      "nodeId": "144:17600",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17600.png"
+    },
+    {
+      "nodeId": "144:17601",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17601.png"
+    },
+    {
+      "nodeId": "144:17602",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17602.png"
+    },
+    {
+      "nodeId": "144:17959",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17959.png"
+    },
+    {
+      "nodeId": "144:17957",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17957.png"
+    },
+    {
+      "nodeId": "144:17958",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17958.png"
+    },
+    {
+      "nodeId": "144:17960",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/exports/native-png/144-17960.png"
+    }
+  ],
+  "updatedHomePNGs": [
+    {
+      "nodeId": "2:488",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/previews/home-updated/2-488.png"
+    },
+    {
+      "nodeId": "115:5182",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/previews/home-updated/115-5182.png"
+    },
+    {
+      "nodeId": "137:9690",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/previews/home-updated/137-9690.png"
+    },
+    {
+      "nodeId": "142:13904",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/previews/home-updated/142-13904.png"
+    },
+    {
+      "nodeId": "142:14034",
+      "format": "PNG",
+      "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/42-home-image-and-store-media/previews/home-updated/142-14034.png"
+    }
+  ],
+  "uiSources": [
+    {
+      "id": "2:488",
+      "label": "Home",
+      "key": "home",
+      "copyId": "144:15322",
+      "viewportId": "144:17561",
+      "navId": "144:15451"
+    },
+    {
+      "id": "2:768",
+      "label": "Race schedule",
+      "key": "races",
+      "copyId": "144:15453",
+      "viewportId": "144:17562",
+      "navId": "144:15508"
+    },
+    {
+      "id": "2:705",
+      "label": "Driver standings",
+      "key": "drivers",
+      "copyId": "144:15510",
+      "viewportId": "144:17563",
+      "navId": "144:15539"
+    },
+    {
+      "id": "2:737",
+      "label": "Constructor standings",
+      "key": "teams",
+      "copyId": "144:15541",
+      "viewportId": "144:17564",
+      "navId": "144:15569"
+    },
+    {
+      "id": "2:618",
+      "label": "News",
+      "key": "news",
+      "copyId": "144:15571",
+      "viewportId": "144:17565",
+      "navId": "144:15655"
+    },
+    {
+      "id": "137:9690",
+      "label": "Light Home",
+      "key": "light",
+      "copyId": "144:15657",
+      "viewportId": "144:17566",
+      "navId": "144:15788"
+    }
+  ],
+  "uiComponents": {
+    "home": "144:17567",
+    "races": "144:17568",
+    "drivers": "144:17569",
+    "teams": "144:17570",
+    "news": "144:17571",
+    "light": "144:17572"
+  },
+  "backgroundComponents": {
+    "dark": "144:17579",
+    "light": "144:17580"
+  },
+  "aiImageGenerationCount": 0,
+  "status": "Review designs, not real device screenshots or published listings. Replace/verify UI inserts against shipping iOS and Android builds; confirm current content, features and rights before submission.",
+  "sourceArtwork": {
+    "old": {
+      "nodeId": "2:1973",
+      "name": "ChatGPT Image 20 Oct 2026, 21_44_29 1",
+      "hash": "265f8c1636195834ef6dc50b87738c8c5ae6c84f"
+    },
+    "replacement": {
+      "nodeId": "2:1980",
+      "name": "Golden-Hour Grand Prix Circuit 1",
+      "hash": "cb078d653163140244fb6327be5d6612f79f38ac"
+    }
+  },
+  "auditLimits": "Whole-page serialization and all-section metadata timed out. The completed comparison covers the full existing Home subtrees (2,097 nodes); no edits were issued to other existing app screens.",
+  "finalExports": [
+    {
+      "key": "apple-medium/1",
+      "nodeId": "144:17585",
+      "group": "apple-medium",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "exports/apple/iphone-primary/01-home.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1773152
+    },
+    {
+      "key": "apple-medium/2",
+      "nodeId": "144:17586",
+      "group": "apple-medium",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "exports/apple/iphone-primary/02-races.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1979975
+    },
+    {
+      "key": "apple-medium/3",
+      "nodeId": "144:17587",
+      "group": "apple-medium",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "exports/apple/iphone-primary/03-drivers.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1700214
+    },
+    {
+      "key": "apple-medium/4",
+      "nodeId": "144:17588",
+      "group": "apple-medium",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "exports/apple/iphone-primary/04-teams.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1577612
+    },
+    {
+      "key": "apple-medium/5",
+      "nodeId": "144:17589",
+      "group": "apple-medium",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "exports/apple/iphone-primary/05-news.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1929279
+    },
+    {
+      "key": "apple-medium/6",
+      "nodeId": "144:17590",
+      "group": "apple-medium",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "exports/apple/iphone-primary/06-light.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1287133
+    },
+    {
+      "key": "apple-large/1",
+      "nodeId": "144:17591",
+      "group": "apple-large",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "exports/apple/iphone-large/01-home.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2063431
+    },
+    {
+      "key": "apple-large/2",
+      "nodeId": "144:17592",
+      "group": "apple-large",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "exports/apple/iphone-large/02-races.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2312544
+    },
+    {
+      "key": "apple-large/3",
+      "nodeId": "144:17593",
+      "group": "apple-large",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "exports/apple/iphone-large/03-drivers.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1981623
+    },
+    {
+      "key": "apple-large/4",
+      "nodeId": "144:17594",
+      "group": "apple-large",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "exports/apple/iphone-large/04-teams.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1852200
+    },
+    {
+      "key": "apple-large/5",
+      "nodeId": "144:17595",
+      "group": "apple-large",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "exports/apple/iphone-large/05-news.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2246542
+    },
+    {
+      "key": "apple-large/6",
+      "nodeId": "144:17596",
+      "group": "apple-large",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "exports/apple/iphone-large/06-light.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1465132
+    },
+    {
+      "key": "google/1",
+      "nodeId": "144:17597",
+      "group": "google",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "exports/google-play/screenshots/01-home.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1202819
+    },
+    {
+      "key": "google/2",
+      "nodeId": "144:17598",
+      "group": "google",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "exports/google-play/screenshots/02-races.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1327713
+    },
+    {
+      "key": "google/3",
+      "nodeId": "144:17599",
+      "group": "google",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "exports/google-play/screenshots/03-drivers.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1147263
+    },
+    {
+      "key": "google/4",
+      "nodeId": "144:17600",
+      "group": "google",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "exports/google-play/screenshots/04-teams.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1052243
+    },
+    {
+      "key": "google/5",
+      "nodeId": "144:17601",
+      "group": "google",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "exports/google-play/screenshots/05-news.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1313259
+    },
+    {
+      "key": "google/6",
+      "nodeId": "144:17602",
+      "group": "google",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "exports/google-play/screenshots/06-light.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 905530
+    },
+    {
+      "key": "play-feature",
+      "nodeId": "144:17959",
+      "group": "brand",
+      "label": "Google Play feature graphic",
+      "relativePath": "exports/google-play/feature-graphic-1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB",
+      "bytes": 312771
+    },
+    {
+      "key": "apple-icon",
+      "nodeId": "144:17957",
+      "group": "brand",
+      "label": "Apple icon source",
+      "relativePath": "exports/apple/icon-source-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 16062
+    },
+    {
+      "key": "google-icon",
+      "nodeId": "144:17958",
+      "group": "brand",
+      "label": "Google Play icon",
+      "relativePath": "exports/google-play/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "bytes": 8059
+    },
+    {
+      "key": "handoff",
+      "nodeId": "144:17960",
+      "group": "handoff",
+      "label": "Store media handoff",
+      "relativePath": "previews/store-media-handoff.png",
+      "width": 2350,
+      "height": 1720,
+      "mode": "RGB",
+      "bytes": 199518
+    }
+  ],
+  "exportValidation": {
+    "files": 22,
+    "listingMediaFiles": 21,
+    "passed": true,
+    "screenshotAndFeatureMode": "RGB/no-alpha",
+    "googleIconMode": "RGBA/opaque/32-bit",
+    "googleIconLimitBytes": 1048576,
+    "aiGenerationCalls": 0
+  }
+}

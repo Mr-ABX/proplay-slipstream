@@ -1,0 +1,242 @@
+{
+  "status": "DESIGN REVIEW \u2014 not verified device captures or published listings",
+  "assets": [
+    {
+      "key": "apple-medium/1",
+      "nodeId": "144:17585",
+      "group": "apple-medium",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "apple/iphone-primary/01-home.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1773152
+    },
+    {
+      "key": "apple-medium/2",
+      "nodeId": "144:17586",
+      "group": "apple-medium",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "apple/iphone-primary/02-races.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1979975
+    },
+    {
+      "key": "apple-medium/3",
+      "nodeId": "144:17587",
+      "group": "apple-medium",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "apple/iphone-primary/03-drivers.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1700214
+    },
+    {
+      "key": "apple-medium/4",
+      "nodeId": "144:17588",
+      "group": "apple-medium",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "apple/iphone-primary/04-teams.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1577612
+    },
+    {
+      "key": "apple-medium/5",
+      "nodeId": "144:17589",
+      "group": "apple-medium",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "apple/iphone-primary/05-news.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1929279
+    },
+    {
+      "key": "apple-medium/6",
+      "nodeId": "144:17590",
+      "group": "apple-medium",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "apple/iphone-primary/06-light.png",
+      "width": 1206,
+      "height": 2622,
+      "mode": "RGB",
+      "bytes": 1287133
+    },
+    {
+      "key": "apple-large/1",
+      "nodeId": "144:17591",
+      "group": "apple-large",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "apple/iphone-large/01-home.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2063431
+    },
+    {
+      "key": "apple-large/2",
+      "nodeId": "144:17592",
+      "group": "apple-large",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "apple/iphone-large/02-races.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2312544
+    },
+    {
+      "key": "apple-large/3",
+      "nodeId": "144:17593",
+      "group": "apple-large",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "apple/iphone-large/03-drivers.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1981623
+    },
+    {
+      "key": "apple-large/4",
+      "nodeId": "144:17594",
+      "group": "apple-large",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "apple/iphone-large/04-teams.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1852200
+    },
+    {
+      "key": "apple-large/5",
+      "nodeId": "144:17595",
+      "group": "apple-large",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "apple/iphone-large/05-news.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 2246542
+    },
+    {
+      "key": "apple-large/6",
+      "nodeId": "144:17596",
+      "group": "apple-large",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "apple/iphone-large/06-light.png",
+      "width": 1320,
+      "height": 2868,
+      "mode": "RGB",
+      "bytes": 1465132
+    },
+    {
+      "key": "google/1",
+      "nodeId": "144:17597",
+      "group": "google",
+      "label": "01 \u2014 Your race weekend. One clear view.",
+      "relativePath": "google-play/screenshots/01-home.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1202819
+    },
+    {
+      "key": "google/2",
+      "nodeId": "144:17598",
+      "group": "google",
+      "label": "02 \u2014 Know what\u2019s coming next.",
+      "relativePath": "google-play/screenshots/02-races.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1327713
+    },
+    {
+      "key": "google/3",
+      "nodeId": "144:17599",
+      "group": "google",
+      "label": "03 \u2014 See the grid. Follow the points.",
+      "relativePath": "google-play/screenshots/03-drivers.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1147263
+    },
+    {
+      "key": "google/4",
+      "nodeId": "144:17600",
+      "group": "google",
+      "label": "04 \u2014 Team by team. Point by point.",
+      "relativePath": "google-play/screenshots/04-teams.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1052243
+    },
+    {
+      "key": "google/5",
+      "nodeId": "144:17601",
+      "group": "google",
+      "label": "05 \u2014 Catch up on the latest stories.",
+      "relativePath": "google-play/screenshots/05-news.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 1313259
+    },
+    {
+      "key": "google/6",
+      "nodeId": "144:17602",
+      "group": "google",
+      "label": "06 \u2014 Light or dark. Make it yours.",
+      "relativePath": "google-play/screenshots/06-light.png",
+      "width": 1080,
+      "height": 1920,
+      "mode": "RGB",
+      "bytes": 905530
+    },
+    {
+      "key": "play-feature",
+      "nodeId": "144:17959",
+      "group": "brand",
+      "label": "Google Play feature graphic",
+      "relativePath": "google-play/feature-graphic-1024x500.png",
+      "width": 1024,
+      "height": 500,
+      "mode": "RGB",
+      "bytes": 312771
+    },
+    {
+      "key": "apple-icon",
+      "nodeId": "144:17957",
+      "group": "brand",
+      "label": "Apple icon source",
+      "relativePath": "apple/icon-source-1024.png",
+      "width": 1024,
+      "height": 1024,
+      "mode": "RGB",
+      "bytes": 16062
+    },
+    {
+      "key": "google-icon",
+      "nodeId": "144:17958",
+      "group": "brand",
+      "label": "Google Play icon",
+      "relativePath": "google-play/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "bytes": 8059
+    }
+  ],
+  "notes": [
+    "Check against shipped iOS/Android UI before uploading.",
+    "Confirm current feature/data/content rights and App Store Connect slots.",
+    "Flat Apple icon is source artwork; developers prepare platform appearances.",
+    "0 AI-generated images were used."
+  ]
+}
