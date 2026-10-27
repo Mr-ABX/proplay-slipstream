@@ -1,0 +1,137 @@
+{
+  "viewerTimeZone": "Europe/London",
+  "derivedSessions": [
+    {
+      "raceId": "2026-us",
+      "sessionId": "2026-us-fp1",
+      "date": "2026-10-23",
+      "time": "18:30",
+      "zone": "BST",
+      "name": "Practice 1"
+    },
+    {
+      "raceId": "2026-us",
+      "sessionId": "2026-us-fp2",
+      "date": "2026-10-23",
+      "time": "22:00",
+      "zone": "BST",
+      "name": "Practice 2"
+    },
+    {
+      "raceId": "2026-us",
+      "sessionId": "2026-us-fp3",
+      "date": "2026-10-24",
+      "time": "18:30",
+      "zone": "BST",
+      "name": "Practice 3"
+    },
+    {
+      "raceId": "2026-us",
+      "sessionId": "2026-us-quali",
+      "date": "2026-10-24",
+      "time": "22:00",
+      "zone": "BST",
+      "name": "Qualifying"
+    },
+    {
+      "raceId": "2026-us",
+      "sessionId": "2026-us-race",
+      "date": "2026-10-25",
+      "time": "20:00",
+      "zone": "GMT",
+      "name": "Grand Prix"
+    },
+    {
+      "raceId": "2026-sg",
+      "sessionId": "2026-sg-fp1",
+      "date": "2026-10-09",
+      "time": "09:30",
+      "zone": "BST",
+      "name": "Practice 1"
+    },
+    {
+      "raceId": "2026-sg",
+      "sessionId": "2026-sg-sq",
+      "date": "2026-10-09",
+      "time": "13:30",
+      "zone": "BST",
+      "name": "Sprint qualifying"
+    },
+    {
+      "raceId": "2026-sg",
+      "sessionId": "2026-sg-sprint",
+      "date": "2026-10-10",
+      "time": "10:00",
+      "zone": "BST",
+      "name": "Sprint"
+    },
+    {
+      "raceId": "2026-sg",
+      "sessionId": "2026-sg-quali",
+      "date": "2026-10-10",
+      "time": "14:30",
+      "zone": "BST",
+      "name": "Qualifying"
+    },
+    {
+      "raceId": "2026-sg",
+      "sessionId": "2026-sg-race",
+      "date": "2026-10-11",
+      "time": "13:00",
+      "zone": "BST",
+      "name": "Grand Prix"
+    }
+  ],
+  "octoberMondayFirstGrid": [
+    [
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      0
+    ]
+  ],
+  "checks": {
+    "dateAwareTimezone": "passed",
+    "BSTtoGMT": "passed",
+    "OctoberGrid": "passed"
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "date": "2026-10-23",
+  "fileTitle": "Slipstream Initials - (Refreshed 01 | Team File)",
+  "titleVerifiedBy": "Figwright routed session",
+  "fileKey": null,
+  "pageId": "0:1",
+  "pageName": "Final Designs/Systems",
+  "section": {
+    "id": "52:3176",
+    "x": 15700,
+    "y": -2050,
+    "width": 2820,
+    "height": 1680
+  },
+  "screens": {
+    "reader": "52:3178",
+    "sourceLink": "52:3179",
+    "feed": "52:3180"
+  },
+  "components": [
+    {
+      "id": "52:3400",
+      "name": "Slipstream / Local / Native ad / Full media · DEMO",
+      "type": "COMPONENT",
+      "properties": {
+        "Headline#52:0": {
+          "type": "TEXT",
+          "defaultValue": "Your weekend, organised."
+        },
+        "Body#52:1": {
+          "type": "TEXT",
+          "defaultValue": "Keep plans and notes together wherever you watch."
+        },
+        "Advertiser#52:2": {
+          "type": "TEXT",
+          "defaultValue": "Weekend Journal · Demo"
+        },
+        "CTA label#52:3": {
+          "type": "TEXT",
+          "defaultValue": "Learn more"
+        }
+      }
+    },
+    {
+      "id": "52:3401",
+      "name": "Slipstream / Local / Native ad / Compact · DEMO",
+      "type": "COMPONENT",
+      "properties": {
+        "Headline#53:4": {
+          "type": "TEXT",
+          "defaultValue": "Your weekend, organised."
+        },
+        "Body#53:5": {
+          "type": "TEXT",
+          "defaultValue": "Keep plans and notes together wherever you watch."
+        },
+        "Advertiser#53:6": {
+          "type": "TEXT",
+          "defaultValue": "Weekend Journal · Demo"
+        },
+        "CTA label#53:7": {
+          "type": "TEXT",
+          "defaultValue": "Learn more"
+        }
+      }
+    }
+  ],
+  "nodeIds": {
+    "section": "52:3176",
+    "reader": "52:3178",
+    "source": "52:3179",
+    "feed": "52:3180",
+    "large": "52:3400",
+    "compact": "52:3401",
+    "readerback": "52:3183",
+    "readersave": "52:3184",
+    "readershare": "52:3185",
+    "sourceback": "52:3186",
+    "sourcesave": "52:3187",
+    "sourceshare": "52:3188",
+    "rhero": "52:3189",
+    "rrace": "52:3190",
+    "rsources": "52:3191",
+    "spublisher": "52:3192",
+    "sgraphic": "52:3193",
+    "soriginal": "52:3194",
+    "srelatedcard": "52:3195",
+    "largebadge": "52:3196",
+    "largechoices": "52:3197",
+    "largemedia": "52:3198",
+    "largecta": "52:3199",
+    "compactbadge": "52:3200",
+    "compactchoices": "52:3201",
+    "compactlogo": "52:3202",
+    "compactcta": "52:3203",
+    "feedtabs": "52:3204",
+    "story0": "52:3205",
+    "story1": "52:3206",
+    "story2": "52:3207",
+    "story3": "52:3208",
+    "feedadslot": "52:3209",
+    "feedNav": "52:3210",
+    "rsourcelink": "52:3211",
+    "slinkicon": "52:3212",
+    "ssep0": "52:3213",
+    "ssep1": "52:3214",
+    "largenote1": "52:3215",
+    "largenote2": "52:3216",
+    "largenote3": "52:3217",
+    "feedactive": "52:3218",
+    "feedother": "52:3219",
+    "story0thumb": "52:3220",
+    "story1thumb": "52:3221",
+    "story2thumb": "52:3222",
+    "story3thumb": "52:3223",
+    "sectiontitle": "52:3224",
+    "sectionsub": "52:3225",
+    "readerbar": "52:3226",
+    "sourcebar": "52:3227",
+    "rcat": "52:3228",
+    "rtitle": "52:3229",
+    "rmeta": "52:3230",
+    "rcap": "52:3231",
+    "rlead": "52:3232",
+    "rh1": "52:3233",
+    "rb1": "52:3234",
+    "rh2": "52:3235",
+    "rb2": "52:3236",
+    "rracet": "52:3237",
+    "rracem": "52:3238",
+    "rsourcest": "52:3239",
+    "rsourcesb": "52:3240",
+    "rsourcelinkt": "52:3241",
+    "rend": "52:3242",
+    "spub": "52:3243",
+    "stype": "52:3244",
+    "stitle": "52:3245",
+    "sgrlabel": "52:3246",
+    "sdate0": "52:3247",
+    "sday0": "52:3248",
+    "ssess0": "52:3249",
+    "sdate1": "52:3250",
+    "sday1": "52:3251",
+    "ssess1": "52:3252",
+    "sdate2": "52:3253",
+    "sday2": "52:3254",
+    "ssess2": "52:3255",
+    "scaption": "52:3256",
+    "slabel": "52:3257",
+    "sbody": "52:3258",
+    "soriginalt": "52:3259",
+    "scredit": "52:3260",
+    "srelated": "52:3261",
+    "srelatedtitle": "52:3262",
+    "srelatedmeta": "52:3263",
+    "largebadget": "52:3264",
+    "largeadvertiser": "52:3265",
+    "largemediat": "52:3266",
+    "largenote1t": "52:3267",
+    "largenote2t": "52:3268",
+    "largenote3t": "52:3269",
+    "largeheadline": "52:3270",
+    "largebody": "52:3271",
+    "largectat": "52:3272",
+    "compactbadget": "52:3273",
+    "compactadvertiser": "52:3274",
+    "compactlogot": "52:3275",
+    "compactheadline": "52:3276",
+    "compactbody": "52:3277",
+    "compactctat": "52:3278",
+    "largetitle": "52:3279",
+    "compacttitle": "52:3280",
+    "adnotes": "52:3281",
+    "feednotes": "52:3282",
+    "readerNotes": "52:3283",
+    "feedSeason": "52:3284",
+    "feedTitle": "52:3285",
+    "feedactivet": "52:3286",
+    "feedothert": "52:3287",
+    "feedRecent": "52:3288",
+    "story0cat": "52:3289",
+    "story0title": "52:3290",
+    "story0meta": "52:3291",
+    "story1mini": "52:3292",
+    "story1cat": "52:3293",
+    "story1title": "52:3294",
+    "story1meta": "52:3295",
+    "story2mini": "52:3296",
+    "story2cat": "52:3297",
+    "story2title": "52:3298",
+    "story2meta": "52:3299",
+    "story3cat": "52:3300",
+    "story3title": "52:3301",
+    "story3meta": "52:3302",
+    "feedMore": "52:3303",
+    "readerbackicon": "52:3304",
+    "readersaveicon": "52:3306",
+    "readershareicon": "52:3308",
+    "sourcebackicon": "52:3313",
+    "sourcesaveicon": "52:3315",
+    "sourceshareicon": "52:3317",
+    "slinkico": "52:3322",
+    "largechoicesicon": "52:3324",
+    "compactchoicesicon": "52:3327",
+    "story1clock": "52:3330",
+    "story3external": "52:3333",
+    "rimage": "52:3356",
+    "story0image": "52:3357",
+    "feedNavInstance": "52:3358",
+    "largeheader": "52:3394",
+    "compactheader": "52:3395",
+    "largecontent": "52:3396",
+    "compactmain": "52:3397",
+    "compactcontent": "52:3398",
+    "compactctaAlign": "52:3399",
+    "feedAdInstance": "52:3402",
+    "feedBody": "52:3424"
+  },
+  "textStyles": {
+    "Page": "S:db49742ad404898302f8475726c9e4d708357637,",
+    "Hero": "S:5a2b9cc70e58b9ea55b92099eb95ca772c734818,",
+    "Section": "S:efdf2a3df6dc619135c605ccf5e903ae7eaaa5ec,",
+    "Title": "S:1e04d100cdc3c88b5e8f4fdce1b6279748ca9341,",
+    "Control": "S:304359c86f6149f51a88428db7e563f636a8185f,",
+    "Body": "S:54b854e1c41a62ced58559e99d813d2a6e82dc1e,",
+    "Metadata": "S:00960b8dc2fda026644f7e6a651772dec11ab43d,",
+    "Label": "S:3332d7caa11a62b463aa6bb501e3cf90fbbc6056,",
+    "Statistic": "S:d4553200e42a1a85e4da7aa9136313aa4d2ad9fa,",
+    "Reader": "S:bf07a78acc74c37af060b734a11147a10ea5646d,"
+  },
+  "colorVariables": {
+    "color/canvas": "VariableID:42:3053",
+    "color/surface": "VariableID:42:3054",
+    "color/elevated": "VariableID:42:3055",
+    "color/text": "VariableID:42:3056",
+    "color/muted": "VariableID:42:3057",
+    "color/border": "VariableID:42:3058",
+    "color/brand": "VariableID:42:3059",
+    "color/teamMercedes": "VariableID:42:3060",
+    "color/teamFerrari": "VariableID:42:3061",
+    "color/teamMcLaren": "VariableID:42:3062",
+    "space/4": "VariableID:42:3063",
+    "space/8": "VariableID:42:3064",
+    "space/12": "VariableID:42:3065",
+    "space/16": "VariableID:42:3066",
+    "space/20": "VariableID:42:3067",
+    "space/24": "VariableID:42:3068",
+    "radius/control": "VariableID:42:3069",
+    "radius/card": "VariableID:42:3070",
+    "radius/standings": "VariableID:42:3071"
+  },
+  "preservationAndLayoutAudit": {
+    "beforeNodeCount": 6164,
+    "missing": [],
+    "changes": [],
+    "visibleTextOverflow": [],
+    "adBadgeMinimumPass": true,
+    "mediaWidth": 322,
+    "mediaHeight": 181.125,
+    "adChoicesReserve": [
+      {
+        "w": 32,
+        "h": 32
+      },
+      {
+        "w": 32,
+        "h": 32
+      }
+    ],
+    "readerBodyFont": {
+      "size": 16,
+      "lineHeight": {
+        "value": 24,
+        "unit": "PIXELS"
+      },
+      "font": {
+        "family": "Inter",
+        "style": "Regular",
+        "variationSettings": {
+          "slnt": 0,
+          "wght": 400
+        }
+      }
+    }
+  },
+  "prototypeOps": [
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3205",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "navigation": "NAVIGATE",
+                "destinationId": "52:3178",
+                "transition": null,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3208",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "navigation": "NAVIGATE",
+                "destinationId": "52:3179",
+                "transition": null,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3195",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "navigation": "NAVIGATE",
+                "destinationId": "52:3178",
+                "transition": null,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3190",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "NODE",
+                "navigation": "NAVIGATE",
+                "destinationId": "44:3557",
+                "transition": null,
+                "resetScrollPosition": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3183",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "BACK"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3186",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "BACK"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3194",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "URL",
+                "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+                "openInNewTab": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "tool": "set_reactions",
+      "params": {
+        "nodeId": "52:3211",
+        "reactions": [
+          {
+            "trigger": {
+              "type": "ON_CLICK"
+            },
+            "actions": [
+              {
+                "type": "URL",
+                "url": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+                "openInNewTab": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "exportFrames": [
+    "52:3178",
+    "52:3179",
+    "52:3180",
+    "52:3400",
+    "52:3401"
+  ],
+  "finalFrameSizes": {
+    "52:3178": {
+      "width": 390,
+      "height": 1348
+    },
+    "52:3179": {
+      "width": 390,
+      "height": 1000
+    },
+    "52:3180": {
+      "width": 390,
+      "height": 1280
+    },
+    "52:3400": {
+      "width": 350,
+      "height": 358.125
+    },
+    "52:3401": {
+      "width": 350,
+      "height": 176
+    }
+  },
+  "limits": [
+    "Static prototype, not a live publishing or ad integration",
+    "Source post is a link summary, not a social repost",
+    "AdChoices info icon is a placeholder for SDK overlay",
+    "Save/Share/Saved tab and two extra explainer routes are visual only",
+    "Actual SDK rendering, consent eligibility and asset-length behaviour need validation"
+  ],
+  "imageSources": "Existing AI Austin concept, existing header artwork; no new generated images"
+}

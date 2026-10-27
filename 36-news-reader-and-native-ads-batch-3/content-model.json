@@ -1,0 +1,104 @@
+{
+  "date": "2026-10-23",
+  "status": "Prepared for design review, not published",
+  "sources": {
+    "schedule": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm",
+    "nativeOverview": "https://support.google.com/admob/answer/6239795?hl=en-GB",
+    "nativePolicy": "https://support.google.com/admob/answer/6329638",
+    "flutterNative": "https://developers.google.com/admob/flutter/native",
+    "flutterTemplates": "https://developers.google.com/admob/flutter/native/templates"
+  },
+  "article": {
+    "id": "austin-weekend-guide",
+    "type": "Original editorial guide",
+    "title": "Your Austin\nrace-weekend guide",
+    "publisher": "Slipstream",
+    "dateLabel": "23 Oct 2026",
+    "hero": "Existing AI Austin concept; label as illustration",
+    "caption": "Venue concept · AI illustration",
+    "lead": "Austin runs from 23–25 October. Here are the session times in London, plus one clock change to remember.",
+    "sections": [
+      {
+        "heading": "Friday and Saturday",
+        "body": "Friday practice begins at 18:30 and 22:00 BST. On Saturday, Practice 3 starts at 18:30, followed by qualifying at 22:00 BST."
+      },
+      {
+        "heading": "Sunday uses GMT",
+        "body": "The Grand Prix starts at 20:00 GMT on Sunday. UK clocks change that morning, so avoid treating the full weekend as one fixed timezone offset."
+      }
+    ],
+    "sourceNote": "Original Slipstream guide based on the official timetable. Session times may change.",
+    "primaryAction": "Open race weekend"
+  },
+  "sourcePost": {
+    "id": "us-official-timetable",
+    "type": "Source-link preview",
+    "publisher": "Formula1.com",
+    "title": "United States GP:\nofficial timetable",
+    "summary": "The official timetable covers the Austin weekend, including practice, qualifying and the Grand Prix. Check it for updates before planning your viewing.",
+    "attribution": "Slipstream summary · Links to the publisher",
+    "media": "Original editable session graphic, not copied publisher media",
+    "originalUrl": "https://www.formula1.com/en/latest/article/formula-1-msc-cruises-united-states-grand-prix-2026.2u6li2pzNhPzL3TSYaagrm"
+  },
+  "feed": [
+    {
+      "id": "austin-weekend-guide",
+      "title": "Your Austin race-weekend guide",
+      "category": "WEEKEND GUIDE",
+      "source": "Slipstream · 23 Oct 2026"
+    },
+    {
+      "id": "timezone-explainer",
+      "title": "Why Sunday’s race time switches to GMT",
+      "category": "EXPLAINER",
+      "source": "Slipstream · 23 Oct 2026",
+      "status": "Original planned explainer; no full detail view in this batch"
+    },
+    {
+      "id": "session-explainer",
+      "title": "Practice, qualifying and race: what’s different?",
+      "category": "FAN BASICS",
+      "source": "Slipstream · Editorial draft",
+      "status": "Original planned explainer; no full detail view in this batch"
+    },
+    {
+      "id": "large-native-ad",
+      "type": "ad",
+      "placement": "After three editorial cards; experiment only"
+    },
+    {
+      "id": "us-official-timetable",
+      "title": "Austin’s official timetable, in one place",
+      "category": "SOURCE UPDATE",
+      "source": "Formula1.com · Link summary"
+    }
+  ],
+  "ads": {
+    "status": "Fictional demo creative. No live ad network or advertiser relationship.",
+    "advertiser": "Weekend Journal · Demo",
+    "headline": "Your weekend, organised.",
+    "body": "Keep plans and notes together wherever you watch.",
+    "cta": "Learn more",
+    "badge": "Ad",
+    "badgeSize": [
+      28,
+      20
+    ],
+    "adChoicesReserve": [
+      32,
+      32
+    ],
+    "largeSize": [350, 358.125],
+    "compactSize": [350, 176],
+    "layout": "Auto height in Figma; actual SDK rendering still needs validation",
+    "mediaRatio": "16:9; SDK MediaView for actual supplied main media",
+    "notes": [
+      "Never stretch supplied assets or hide attribution/AdChoices.",
+      "Only SDK-registered creative assets receive click handling; no whole-card/background click.",
+      "Use SDK test ads in development; do not click live ads to test.",
+      "The full and compact patterns are alternatives, not simultaneous adjacent placements.",
+      "Custom Flutter layouts may need Android and iOS platform code; these are design targets, not guaranteed template output.",
+      "Actual SDK assets and validation determine release readiness; no compliant-implementation certification is claimed."
+    ]
+  }
+}
