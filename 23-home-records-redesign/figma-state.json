@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "screenId": "12:107",
+  "sectionId": "12:299",
+  "recordContainerId": "12:307",
+  "instances": {
+    "driver": "12:308",
+    "team": "12:312",
+    "season": "12:316"
+  },
+  "createdNodes": {
+    "recordFeature": "31:1702",
+    "recordCompact": "31:1703",
+    "recordGrid": "31:1704",
+    "featuredIconBox": "31:1705",
+    "featuredIdentity": "31:1706",
+    "featuredScore": "31:1707",
+    "compactTop": "31:1708",
+    "compactTitle": "31:1709",
+    "compactMetricRow": "31:1710",
+    "featuredIcon": "31:1711",
+    "featuredLabel": "31:1715",
+    "featuredName": "31:1716",
+    "featuredValue": "31:1717",
+    "featuredUnit": "31:1718",
+    "compactLabel": "31:1719",
+    "compactIconBox": "31:1720",
+    "compactValue": "31:1721",
+    "compactUnit": "31:1722",
+    "compactIcon": "31:1723"
+  },
+  "properties": {
+    "featureCategory": "Category#31:14",
+    "featureTitle": "Title#31:15",
+    "featureMetric": "Metric#31:16",
+    "featureUnit": "Unit#31:17",
+    "compactCategory": "Category#31:18",
+    "compactTitle": "Title#31:19",
+    "compactMetric": "Metric#31:20",
+    "compactUnit": "Unit#31:21",
+    "compactIcon": "Icon#31:22"
+  },
+  "previousComponent": "12:98",
+  "audit": {
+    "date": "2026-10-21",
+    "screen": {
+      "id": "12:107",
+      "width": 390,
+      "height": 1328
+    },
+    "records": {
+      "id": "12:299",
+      "x": 20,
+      "y": 1024,
+      "width": 350,
+      "height": 228
+    },
+    "navigation": {
+      "id": "12:320",
+      "x": 0,
+      "y": 1264,
+      "width": 390,
+      "height": 64
+    },
+    "visibleTextOutsideParent": [],
+    "generatedImages": 0
+  }
+}
+

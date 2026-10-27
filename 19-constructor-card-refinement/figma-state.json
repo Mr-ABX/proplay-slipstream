@@ -1,0 +1,23 @@
+{
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "date": "2026-10-20",
+  "screenId": "25:452",
+  "listId": "25:460",
+  "mainComponentId": "25:369",
+  "newNodes": {
+    "leftField": "29:1038",
+    "pointsRow": "29:1039",
+    "arrowCircle": "29:1040",
+    "texture": "30:1063",
+    "inlineRank": "29:1053",
+    "bullet": "29:1054",
+    "chevron": "30:1118"
+  },
+  "status": "Constructor cards refined in place; empty logo slots; editable vectors; visual checks passed.",
+  "affectedInstances": [
+    "26:549",
+    "26:561",
+    "26:573",
+    "26:585"
+  ]
+}

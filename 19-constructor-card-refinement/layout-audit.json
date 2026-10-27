@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-20",
+  "root": "25:460",
+  "component": "25:369",
+  "cardDimensions": [
+    350,
+    108
+  ],
+  "counts": {
+    "FRAME": 37,
+    "INSTANCE": 8,
+    "VECTOR": 48,
+    "TEXT": 24,
+    "RECTANGLE": 4
+  },
+  "textOverflow": [],
+  "rasterImageFills": [],
+  "logoSlots": [
+    {
+      "id": "I26:549;25:373",
+      "name": "ASSET SLOT / Approved constructor logo / 76 × 76",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I26:561;25:373",
+      "name": "ASSET SLOT / Approved constructor logo / 76 × 76",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I26:573;25:373",
+      "name": "ASSET SLOT / Approved constructor logo / 76 × 76",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I26:585;25:373",
+      "name": "ASSET SLOT / Approved constructor logo / 76 × 76",
+      "width": 76,
+      "height": 76
+    }
+  ],
+  "editableTexture": "30:1063"
+}

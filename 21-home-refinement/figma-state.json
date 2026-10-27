@@ -1,0 +1,81 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "pageId": "0:1",
+  "screenId": "12:107",
+  "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=12-107",
+  "scope": "Home artwork, graphic treatment and component polish in place",
+  "screen": {
+    "id": "12:107",
+    "width": 390,
+    "height": 1330
+  },
+  "sourceReference": "9:6",
+  "generatedImagesThisTurn": 0,
+  "createdHomeNodes": {
+    "headerBackdrop": "31:1270",
+    "raceImage": "31:1271",
+    "raceShade": "31:1272",
+    "newsImageCrop": "31:1273",
+    "newsShade": "31:1274",
+    "wallpaperImage": "31:1275",
+    "wallpaperShade": "31:1276",
+    "raceBadge": "31:1277",
+    "newsBadge": "31:1278",
+    "wallpaperBadge": "31:1279",
+    "countdownCells": "31:1280",
+    "homeIndicator": "31:1281",
+    "recordHeader": "31:1282",
+    "recordMetric": "31:1283",
+    "portraitDefault": "31:1284",
+    "headerImage": "31:1302",
+    "headerFade": "31:1303",
+    "newsPhoto": "31:1304",
+    "countCell0": "31:1305",
+    "countCell1": "31:1306",
+    "countCell2": "31:1307",
+    "homeBar": "31:1308",
+    "countValue0": "31:1309",
+    "countUnit0": "31:1310",
+    "countValue1": "31:1311",
+    "countUnit1": "31:1312",
+    "countValue2": "31:1313",
+    "countUnit2": "31:1314"
+  },
+  "portraitComponents": {
+    "kimiPortrait": "31:1261",
+    "russellPortrait": "31:1262",
+    "hamiltonPortrait": "31:1263",
+    "kimiCrop": "31:1264",
+    "russellCrop": "31:1265",
+    "hamiltonCrop": "31:1266",
+    "kimiImage": "31:1267",
+    "russellImage": "31:1268",
+    "hamiltonImage": "31:1269"
+  },
+  "teamPlaceholderComponents": {
+    "mercedesTile": "31:1315",
+    "ferrariTile": "31:1316",
+    "mclarenTile": "31:1317",
+    "mercedesCode": "31:1318",
+    "ferrariCode": "31:1319",
+    "mclarenCode": "31:1320"
+  },
+  "componentProperties": {
+    "portrait": "Portrait#31:12",
+    "emblem": "Emblem#31:13"
+  },
+  "sourceImages": {
+    "header": "25:410",
+    "circuit": "25:404",
+    "wallpaper": "25:409"
+  },
+  "preview": "previews/12-107.png",
+  "limits": [
+    "Static sample dates, points, headlines and countdown; not verified live data.",
+    "Team-code placeholders await approved team emblems.",
+    "Inter remains provisional pending exact brand font confirmation.",
+    "Design draft; no live-data integration, navigation wiring or production accessibility audit."
+  ]
+}
+

@@ -1,0 +1,1523 @@
+[
+  {
+    "key": "constructors",
+    "type": "FRAME",
+    "w": 390,
+    "h": 100,
+    "mode": "VERTICAL",
+    "children": [
+      {
+        "key": "cStatus",
+        "type": "FRAME",
+        "w": 350,
+        "h": 20,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "cClock",
+            "type": "TEXT",
+            "text": "9:41",
+            "w": 200,
+            "size": 12,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "cStatusIcons",
+            "type": "INSTANCE",
+            "component": "25:323",
+            "w": 62,
+            "h": 14
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "cSeason",
+        "type": "TEXT",
+        "text": "2026 FORMULA 1",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "accent",
+        "letter": 1
+      },
+      {
+        "key": "cHeading",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "cTitle",
+            "type": "TEXT",
+            "text": "Standings",
+            "w": 300,
+            "size": 34,
+            "weight": "Extra Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "cRefresh",
+            "type": "INSTANCE",
+            "component": "12:69",
+            "w": 32,
+            "h": 32,
+            "props": {
+              "Icon#12:0": "17:445"
+            }
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "cTabs",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "cTab0",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "cTab0Text",
+                "type": "TEXT",
+                "text": "Drivers",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "muted"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "surface",
+            "radius": 10
+          },
+          {
+            "key": "cTab1",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "cTab1Text",
+                "type": "TEXT",
+                "text": "Constructors",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "white"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "accentSoft",
+            "radius": 10,
+            "stroke": "accent",
+            "strokeWidth": 0.7
+          }
+        ],
+        "pad": 4,
+        "gap": 4,
+        "fill": "surface",
+        "radius": 12
+      },
+      {
+        "key": "cList",
+        "type": "FRAME",
+        "w": 350,
+        "h": 462,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "cTeam0",
+            "type": "INSTANCE",
+            "component": "25:369",
+            "w": 350,
+            "h": 108,
+            "props": {
+              "teamRankText#25:0": "P1",
+              "teamMonoText#25:1": "M",
+              "teamName#25:2": "Mercedes",
+              "teamPoints#25:3": "578 pts"
+            }
+          },
+          {
+            "key": "cTeam1",
+            "type": "INSTANCE",
+            "component": "25:369",
+            "w": 350,
+            "h": 108,
+            "props": {
+              "teamRankText#25:0": "P2",
+              "teamMonoText#25:1": "SF",
+              "teamName#25:2": "Ferrari",
+              "teamPoints#25:3": "444 pts"
+            }
+          },
+          {
+            "key": "cTeam2",
+            "type": "INSTANCE",
+            "component": "25:369",
+            "w": 350,
+            "h": 108,
+            "props": {
+              "teamRankText#25:0": "P3",
+              "teamMonoText#25:1": "McL",
+              "teamName#25:2": "McLaren",
+              "teamPoints#25:3": "339 pts"
+            }
+          },
+          {
+            "key": "cTeam3",
+            "type": "INSTANCE",
+            "component": "25:369",
+            "w": 350,
+            "h": 108,
+            "props": {
+              "teamRankText#25:0": "P4",
+              "teamMonoText#25:1": "RB",
+              "teamName#25:2": "Red Bull Racing",
+              "teamPoints#25:3": "332 pts"
+            }
+          }
+        ],
+        "gap": 10,
+        "hug": true
+      },
+      {
+        "key": "cNav",
+        "type": "FRAME",
+        "w": 350,
+        "h": 62,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "cNav0",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Home",
+              "Icon#12:14": "12:46"
+            }
+          },
+          {
+            "key": "cNav1",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "News",
+              "Icon#12:14": "12:49"
+            }
+          },
+          {
+            "key": "cNav2",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Standings",
+              "Icon#12:14": "12:53"
+            }
+          },
+          {
+            "key": "cNav3",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Races",
+              "Icon#12:14": "12:56"
+            }
+          },
+          {
+            "key": "cNav4",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "More",
+              "Icon#12:14": "12:59"
+            }
+          }
+        ],
+        "fill": "surface",
+        "radius": 16,
+        "cross": "CENTER"
+      },
+      {
+        "key": "cIndicator",
+        "type": "FRAME",
+        "w": 350,
+        "h": 10,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "cBar",
+            "type": "RECTANGLE",
+            "w": 120,
+            "h": 4,
+            "fill": "white",
+            "radius": 2
+          }
+        ],
+        "align": "CENTER",
+        "cross": "CENTER"
+      }
+    ],
+    "name": "Slipstream / Constructors / Dark · balanced imagery",
+    "x": 13200,
+    "y": -574,
+    "pad": 20,
+    "gap": 12,
+    "hug": true,
+    "fill": "canvas"
+  },
+  {
+    "key": "upcoming",
+    "type": "FRAME",
+    "w": 390,
+    "h": 100,
+    "mode": "VERTICAL",
+    "children": [
+      {
+        "key": "uStatus",
+        "type": "FRAME",
+        "w": 350,
+        "h": 20,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uClock",
+            "type": "TEXT",
+            "text": "9:41",
+            "w": 200,
+            "size": 12,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "uStatusIcons",
+            "type": "INSTANCE",
+            "component": "25:323",
+            "w": 62,
+            "h": 14
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "uBrand",
+        "type": "CLONE",
+        "source": "17:181",
+        "name": "Slipstream logo lockup"
+      },
+      {
+        "key": "uSeason",
+        "type": "TEXT",
+        "text": "2026 FORMULA 1",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "accent",
+        "letter": 1
+      },
+      {
+        "key": "uHeading",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uTitle",
+            "type": "TEXT",
+            "text": "Races",
+            "w": 300,
+            "size": 34,
+            "weight": "Extra Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "uRefresh",
+            "type": "INSTANCE",
+            "component": "12:69",
+            "w": 32,
+            "h": 32,
+            "props": {
+              "Icon#12:0": "17:445"
+            }
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "uTabs",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uTab0",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "uTab0Text",
+                "type": "TEXT",
+                "text": "Upcoming  6",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "white"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "accentSoft",
+            "radius": 10,
+            "stroke": "accent",
+            "strokeWidth": 0.7
+          },
+          {
+            "key": "uTab1",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "uTab1Text",
+                "type": "TEXT",
+                "text": "Previous  17",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "muted"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "surface",
+            "radius": 10
+          }
+        ],
+        "pad": 4,
+        "gap": 4,
+        "fill": "surface",
+        "radius": 12
+      },
+      {
+        "key": "uHero",
+        "type": "FRAME",
+        "w": 350,
+        "h": 286,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "uHeroImage",
+            "type": "IMAGE",
+            "name": "AI concept / Texas daylight circuit",
+            "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/18-remaining-screens-balanced/assets/texas-circuit-daylight-ai.png",
+            "w": 350,
+            "h": 140
+          },
+          {
+            "key": "uHeroCopy",
+            "type": "FRAME",
+            "w": 350,
+            "h": 146,
+            "mode": "VERTICAL",
+            "children": [
+              {
+                "key": "uNext",
+                "type": "TEXT",
+                "text": "NEXT RACE  ·  IN 6 DAYS",
+                "w": 322,
+                "size": 10,
+                "weight": "Bold",
+                "fill": "accent",
+                "letter": 0.5
+              },
+              {
+                "key": "uRaceName",
+                "type": "TEXT",
+                "text": "United States\nGrand Prix",
+                "w": 322,
+                "size": 23,
+                "weight": "Bold",
+                "fill": "ink",
+                "lh": 110
+              },
+              {
+                "key": "uCircuit",
+                "type": "TEXT",
+                "text": "Circuit of the Americas",
+                "w": 322,
+                "size": 12,
+                "weight": "Regular",
+                "fill": "muted"
+              },
+              {
+                "key": "uDateRow",
+                "type": "FRAME",
+                "w": 322,
+                "h": 23,
+                "mode": "HORIZONTAL",
+                "children": [
+                  {
+                    "key": "uCountry",
+                    "type": "TEXT",
+                    "text": "USA  ·  Round 18",
+                    "w": 195,
+                    "size": 12,
+                    "weight": "Bold",
+                    "fill": "ink"
+                  },
+                  {
+                    "key": "uDate",
+                    "type": "TEXT",
+                    "text": "23–25 OCT",
+                    "w": 115,
+                    "size": 14,
+                    "weight": "Bold",
+                    "fill": "ink"
+                  }
+                ],
+                "align": "SPACE_BETWEEN",
+                "cross": "CENTER"
+              }
+            ],
+            "pad": 14,
+            "gap": 6
+          }
+        ],
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 16
+      },
+      {
+        "key": "uScheduleSection",
+        "type": "FRAME",
+        "w": 350,
+        "h": 24,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uScheduleMark",
+            "type": "RECTANGLE",
+            "w": 3,
+            "h": 16,
+            "fill": "accent",
+            "radius": 2
+          },
+          {
+            "key": "uScheduleLabel",
+            "type": "TEXT",
+            "text": "Season schedule",
+            "w": 245,
+            "size": 18,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "uScheduleCount",
+            "type": "TEXT",
+            "text": "5 remaining",
+            "w": 82,
+            "size": 11,
+            "weight": "Regular",
+            "fill": "muted"
+          }
+        ],
+        "gap": 7,
+        "cross": "CENTER"
+      },
+      {
+        "key": "uList",
+        "type": "FRAME",
+        "w": 350,
+        "h": 338,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "uRace0",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "19",
+              "raceName#25:5": "Mexico City Grand Prix",
+              "raceCircuit#25:6": "Autódromo Hermanos Rodríguez",
+              "raceState#25:7": "MX  ·  In 13 days",
+              "raceDateText#25:8": "30 – 1",
+              "raceMonth#25:9": "NOVEMBER"
+            }
+          },
+          {
+            "key": "uRace1",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "20",
+              "raceName#25:5": "Brazilian Grand Prix",
+              "raceCircuit#25:6": "Autódromo José Carlos Pace",
+              "raceState#25:7": "BR  ·  In 19 days",
+              "raceDateText#25:8": "6 – 8",
+              "raceMonth#25:9": "NOVEMBER"
+            }
+          },
+          {
+            "key": "uRace2",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "21",
+              "raceName#25:5": "Qatar Grand Prix",
+              "raceCircuit#25:6": "Lusail International Circuit",
+              "raceState#25:7": "QA  ·  In 33 days",
+              "raceDateText#25:8": "20–22",
+              "raceMonth#25:9": "NOVEMBER"
+            }
+          }
+        ],
+        "gap": 10,
+        "hug": true
+      },
+      {
+        "key": "uNav",
+        "type": "FRAME",
+        "w": 350,
+        "h": 62,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uNav0",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Home",
+              "Icon#12:14": "12:46"
+            }
+          },
+          {
+            "key": "uNav1",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "News",
+              "Icon#12:14": "12:49"
+            }
+          },
+          {
+            "key": "uNav2",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Standings",
+              "Icon#12:14": "12:53"
+            }
+          },
+          {
+            "key": "uNav3",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Races",
+              "Icon#12:14": "12:56"
+            }
+          },
+          {
+            "key": "uNav4",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "More",
+              "Icon#12:14": "12:59"
+            }
+          }
+        ],
+        "fill": "surface",
+        "radius": 16,
+        "cross": "CENTER"
+      },
+      {
+        "key": "uIndicator",
+        "type": "FRAME",
+        "w": 350,
+        "h": 10,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "uBar",
+            "type": "RECTANGLE",
+            "w": 120,
+            "h": 4,
+            "fill": "white",
+            "radius": 2
+          }
+        ],
+        "align": "CENTER",
+        "cross": "CENTER"
+      }
+    ],
+    "name": "Slipstream / Upcoming Races / Dark · balanced imagery",
+    "x": 13700,
+    "y": -574,
+    "pad": 20,
+    "gap": 12,
+    "hug": true,
+    "fill": "canvas"
+  },
+  {
+    "key": "completed",
+    "type": "FRAME",
+    "w": 390,
+    "h": 100,
+    "mode": "VERTICAL",
+    "children": [
+      {
+        "key": "pStatus",
+        "type": "FRAME",
+        "w": 350,
+        "h": 20,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pClock",
+            "type": "TEXT",
+            "text": "9:41",
+            "w": 200,
+            "size": 12,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "pStatusIcons",
+            "type": "INSTANCE",
+            "component": "25:323",
+            "w": 62,
+            "h": 14
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "pBrand",
+        "type": "CLONE",
+        "source": "17:181",
+        "name": "Slipstream logo lockup"
+      },
+      {
+        "key": "pSeason",
+        "type": "TEXT",
+        "text": "2026 FORMULA 1",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "accent",
+        "letter": 1
+      },
+      {
+        "key": "pHeading",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pTitle",
+            "type": "TEXT",
+            "text": "Races",
+            "w": 300,
+            "size": 34,
+            "weight": "Extra Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "pRefresh",
+            "type": "INSTANCE",
+            "component": "12:69",
+            "w": 32,
+            "h": 32,
+            "props": {
+              "Icon#12:0": "17:445"
+            }
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "pTabs",
+        "type": "FRAME",
+        "w": 350,
+        "h": 44,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pTab0",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "pTab0Text",
+                "type": "TEXT",
+                "text": "Upcoming  6",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "muted"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "surface",
+            "radius": 10
+          },
+          {
+            "key": "pTab1",
+            "type": "FRAME",
+            "w": 169,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "pTab1Text",
+                "type": "TEXT",
+                "text": "Previous  17",
+                "w": null,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "white"
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "accentSoft",
+            "radius": 10,
+            "stroke": "accent",
+            "strokeWidth": 0.7
+          }
+        ],
+        "pad": 4,
+        "gap": 4,
+        "fill": "surface",
+        "radius": 12
+      },
+      {
+        "key": "pArchiveSection",
+        "type": "FRAME",
+        "w": 350,
+        "h": 24,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pArchiveMark",
+            "type": "RECTANGLE",
+            "w": 3,
+            "h": 16,
+            "fill": "accent",
+            "radius": 2
+          },
+          {
+            "key": "pArchiveLabel",
+            "type": "TEXT",
+            "text": "Completed rounds",
+            "w": 245,
+            "size": 18,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "pArchiveCount",
+            "type": "TEXT",
+            "text": "17 races",
+            "w": 82,
+            "size": 11,
+            "weight": "Regular",
+            "fill": "muted"
+          }
+        ],
+        "gap": 7,
+        "cross": "CENTER"
+      },
+      {
+        "key": "pList",
+        "type": "FRAME",
+        "w": 350,
+        "h": 338,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "pRace0",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "17",
+              "raceName#25:5": "Singapore Grand Prix",
+              "raceCircuit#25:6": "Marina Bay Street Circuit",
+              "raceState#25:7": "SG  ·  Finished 9 days ago",
+              "raceDateText#25:8": "9 – 11",
+              "raceMonth#25:9": "OCTOBER"
+            }
+          },
+          {
+            "key": "pRace1",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "16",
+              "raceName#25:5": "Bahrain Grand Prix",
+              "raceCircuit#25:6": "Bahrain International Circuit",
+              "raceState#25:7": "BH  ·  Finished 16 days ago",
+              "raceDateText#25:8": "2 – 4",
+              "raceMonth#25:9": "OCTOBER"
+            }
+          },
+          {
+            "key": "pRace2",
+            "type": "INSTANCE",
+            "component": "25:370",
+            "w": 350,
+            "h": 106,
+            "props": {
+              "raceRoundText#25:4": "15",
+              "raceName#25:5": "Azerbaijan Grand Prix",
+              "raceCircuit#25:6": "Baku City Circuit",
+              "raceState#25:7": "AZ  ·  Finished 24 days ago",
+              "raceDateText#25:8": "24–26",
+              "raceMonth#25:9": "SEPTEMBER"
+            }
+          }
+        ],
+        "gap": 10,
+        "hug": true
+      },
+      {
+        "key": "pNav",
+        "type": "FRAME",
+        "w": 350,
+        "h": 62,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pNav0",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Home",
+              "Icon#12:14": "12:46"
+            }
+          },
+          {
+            "key": "pNav1",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "News",
+              "Icon#12:14": "12:49"
+            }
+          },
+          {
+            "key": "pNav2",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Standings",
+              "Icon#12:14": "12:53"
+            }
+          },
+          {
+            "key": "pNav3",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Races",
+              "Icon#12:14": "12:56"
+            }
+          },
+          {
+            "key": "pNav4",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "More",
+              "Icon#12:14": "12:59"
+            }
+          }
+        ],
+        "fill": "surface",
+        "radius": 16,
+        "cross": "CENTER"
+      },
+      {
+        "key": "pIndicator",
+        "type": "FRAME",
+        "w": 350,
+        "h": 10,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "pBar",
+            "type": "RECTANGLE",
+            "w": 120,
+            "h": 4,
+            "fill": "white",
+            "radius": 2
+          }
+        ],
+        "align": "CENTER",
+        "cross": "CENTER"
+      }
+    ],
+    "name": "Slipstream / Completed Races / Dark",
+    "x": 14200,
+    "y": -574,
+    "pad": 20,
+    "gap": 12,
+    "hug": true,
+    "fill": "canvas"
+  },
+  {
+    "key": "more",
+    "type": "FRAME",
+    "w": 390,
+    "h": 100,
+    "mode": "VERTICAL",
+    "children": [
+      {
+        "key": "mStatus",
+        "type": "FRAME",
+        "w": 350,
+        "h": 20,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "mClock",
+            "type": "TEXT",
+            "text": "9:41",
+            "w": 200,
+            "size": 12,
+            "weight": "Bold",
+            "fill": "ink"
+          },
+          {
+            "key": "mStatusIcons",
+            "type": "INSTANCE",
+            "component": "25:323",
+            "w": 62,
+            "h": 14
+          }
+        ],
+        "align": "SPACE_BETWEEN",
+        "cross": "CENTER"
+      },
+      {
+        "key": "mBrand",
+        "type": "CLONE",
+        "source": "17:181",
+        "name": "Slipstream logo lockup"
+      },
+      {
+        "key": "mTitle",
+        "type": "TEXT",
+        "text": "More",
+        "w": 350,
+        "size": 34,
+        "weight": "Extra Bold",
+        "fill": "ink"
+      },
+      {
+        "key": "mWallpaper",
+        "type": "FRAME",
+        "w": 350,
+        "h": 182,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "mWallpaperImage",
+            "type": "IMAGE",
+            "name": "AI concept / White-red studio car",
+            "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/18-remaining-screens-balanced/assets/white-red-car-daylight-ai.png",
+            "w": 350,
+            "h": 120
+          },
+          {
+            "key": "mWallpaperCopy",
+            "type": "FRAME",
+            "w": 350,
+            "h": 62,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "mWallText",
+                "type": "FRAME",
+                "w": 286,
+                "h": 42,
+                "mode": "VERTICAL",
+                "children": [
+                  {
+                    "key": "mWallTitle",
+                    "type": "TEXT",
+                    "text": "Wallpapers",
+                    "w": 286,
+                    "size": 15,
+                    "weight": "Bold",
+                    "fill": "ink"
+                  },
+                  {
+                    "key": "mWallSub",
+                    "type": "TEXT",
+                    "text": "Fresh racing artwork for your screen",
+                    "w": 286,
+                    "size": 11,
+                    "weight": "Regular",
+                    "fill": "muted"
+                  }
+                ],
+                "gap": 3,
+                "align": "CENTER"
+              },
+              {
+                "key": "mWallArrow",
+                "type": "INSTANCE",
+                "component": "12:36",
+                "w": 20,
+                "h": 20
+              }
+            ],
+            "pad": 12,
+            "gap": 12,
+            "cross": "CENTER"
+          }
+        ],
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 16
+      },
+      {
+        "key": "mPrefLabel",
+        "type": "TEXT",
+        "text": "PREFERENCES",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "muted",
+        "letter": 1
+      },
+      {
+        "key": "mAppearance",
+        "type": "FRAME",
+        "w": 350,
+        "h": 66,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "mSunBox",
+            "type": "FRAME",
+            "w": 36,
+            "h": 36,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "mSun",
+                "type": "INSTANCE",
+                "component": "25:444",
+                "w": 20,
+                "h": 20
+              }
+            ],
+            "align": "CENTER",
+            "cross": "CENTER",
+            "fill": "soft",
+            "radius": 10
+          },
+          {
+            "key": "mAppearanceCopy",
+            "type": "FRAME",
+            "w": 230,
+            "h": 42,
+            "mode": "VERTICAL",
+            "children": [
+              {
+                "key": "mAppearanceTitle",
+                "type": "TEXT",
+                "text": "Appearance",
+                "w": 230,
+                "size": 14,
+                "weight": "Bold",
+                "fill": "ink"
+              },
+              {
+                "key": "mAppearanceSub",
+                "type": "TEXT",
+                "text": "Dark theme",
+                "w": 230,
+                "size": 11,
+                "weight": "Regular",
+                "fill": "muted"
+              }
+            ],
+            "gap": 3,
+            "align": "CENTER"
+          },
+          {
+            "key": "mToggle",
+            "type": "FRAME",
+            "w": 40,
+            "h": 24,
+            "mode": "HORIZONTAL",
+            "children": [
+              {
+                "key": "mToggleThumb",
+                "type": "RECTANGLE",
+                "w": 18,
+                "h": 18,
+                "radius": 9,
+                "fill": "white"
+              }
+            ],
+            "pad": 3,
+            "align": "MAX",
+            "cross": "CENTER",
+            "fill": "accent",
+            "radius": 12
+          }
+        ],
+        "pad": 12,
+        "gap": 10,
+        "cross": "CENTER",
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 14
+      },
+      {
+        "key": "mMyLabel",
+        "type": "TEXT",
+        "text": "MY FORMULA 1",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "muted",
+        "letter": 1
+      },
+      {
+        "key": "mMyGroup",
+        "type": "FRAME",
+        "w": 350,
+        "h": 264,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "mSaved",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Saved stories",
+              "menuSubtitle#25:11": "News saved for later"
+            }
+          },
+          {
+            "key": "mDriver",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Favourite driver",
+              "menuSubtitle#25:11": "Personalise your driver updates"
+            }
+          },
+          {
+            "key": "mTeam",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Favourite team",
+              "menuSubtitle#25:11": "Follow a constructor more closely"
+            }
+          },
+          {
+            "key": "mRecords",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "All-time records",
+              "menuSubtitle#25:11": "Drivers, teams, wins and poles"
+            }
+          }
+        ],
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 14,
+        "hug": true
+      },
+      {
+        "key": "mSupportLabel",
+        "type": "TEXT",
+        "text": "SUPPORT",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "muted",
+        "letter": 1
+      },
+      {
+        "key": "mSupportGroup",
+        "type": "FRAME",
+        "w": 350,
+        "h": 198,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "mRate",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Rate Slipstream",
+              "menuSubtitle#25:11": "Share your experience on the store"
+            }
+          },
+          {
+            "key": "mShare",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Share the app",
+              "menuSubtitle#25:11": "Invite another Formula 1 fan"
+            }
+          },
+          {
+            "key": "mHelp",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Help & feedback",
+              "menuSubtitle#25:11": "Suggestions and bug reports"
+            }
+          }
+        ],
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 14,
+        "hug": true
+      },
+      {
+        "key": "mAboutLabel",
+        "type": "TEXT",
+        "text": "ABOUT",
+        "w": 350,
+        "size": 11,
+        "weight": "Bold",
+        "fill": "muted",
+        "letter": 1
+      },
+      {
+        "key": "mAboutGroup",
+        "type": "FRAME",
+        "w": 350,
+        "h": 198,
+        "mode": "VERTICAL",
+        "children": [
+          {
+            "key": "mPrivacy",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Privacy policy",
+              "menuSubtitle#25:11": "How we handle your information"
+            }
+          },
+          {
+            "key": "mTerms",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "Terms of use",
+              "menuSubtitle#25:11": "Using Slipstream"
+            }
+          },
+          {
+            "key": "mAbout",
+            "type": "INSTANCE",
+            "component": "25:371",
+            "w": 350,
+            "h": 66,
+            "props": {
+              "menuTitle#25:10": "About Slipstream",
+              "menuSubtitle#25:11": "Version 1.0.0"
+            }
+          }
+        ],
+        "fill": "surface",
+        "stroke": "border",
+        "radius": 14,
+        "hug": true
+      },
+      {
+        "key": "mNav",
+        "type": "FRAME",
+        "w": 350,
+        "h": 62,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "mNav0",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Home",
+              "Icon#12:14": "12:46"
+            }
+          },
+          {
+            "key": "mNav1",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "News",
+              "Icon#12:14": "12:49"
+            }
+          },
+          {
+            "key": "mNav2",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Standings",
+              "Icon#12:14": "12:53"
+            }
+          },
+          {
+            "key": "mNav3",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "Races",
+              "Icon#12:14": "12:56"
+            }
+          },
+          {
+            "key": "mNav4",
+            "type": "INSTANCE",
+            "component": "12:102",
+            "w": 70,
+            "h": 58,
+            "props": {
+              "Label#12:15": "More",
+              "Icon#12:14": "12:59"
+            }
+          }
+        ],
+        "fill": "surface",
+        "radius": 16,
+        "cross": "CENTER"
+      },
+      {
+        "key": "mIndicator",
+        "type": "FRAME",
+        "w": 350,
+        "h": 10,
+        "mode": "HORIZONTAL",
+        "children": [
+          {
+            "key": "mBar",
+            "type": "RECTANGLE",
+            "w": 120,
+            "h": 4,
+            "fill": "white",
+            "radius": 2
+          }
+        ],
+        "align": "CENTER",
+        "cross": "CENTER"
+      }
+    ],
+    "name": "Slipstream / More / Dark · balanced imagery",
+    "x": 14700,
+    "y": -574,
+    "pad": 20,
+    "gap": 12,
+    "hug": true,
+    "fill": "canvas"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-20",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "screenId": "17:165",
+  "listId": "17:207",
+  "mainComponentId": "17:163",
+  "newNodes": {
+    "leftField": "31:1160",
+    "arrowCircle": "31:1161",
+    "underline": "31:1162",
+    "texture": "31:1175",
+    "chevron": "31:1230"
+  },
+  "affectedInstances": [
+    "17:293",
+    "17:307",
+    "17:321",
+    "17:335"
+  ],
+  "status": "Driver cards and tab styling refined in place; visual and layout checks passed.",
+  "pending": [
+    "Fill the four empty helmet slots with approved artwork.",
+    "Replace sample names, points, numbers and positions with verified product data before implementation."
+  ]
+}

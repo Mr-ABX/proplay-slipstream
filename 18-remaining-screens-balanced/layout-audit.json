@@ -1,0 +1,78 @@
+[
+  {
+    "screen": "constructors",
+    "nodeId": "25:452",
+    "width": 390,
+    "height": 768,
+    "counts": {
+      "FRAME": 30,
+      "TEXT": 26,
+      "INSTANCE": 21,
+      "GROUP": 2,
+      "VECTOR": 23,
+      "RECTANGLE": 5
+    },
+    "textCount": 26,
+    "textOverflow": [],
+    "literalNewlineEscapes": [],
+    "imageFillNodes": []
+  },
+  {
+    "screen": "upcoming",
+    "nodeId": "25:453",
+    "width": 390,
+    "height": 1006.2178344726562,
+    "counts": {
+      "FRAME": 28,
+      "TEXT": 36,
+      "INSTANCE": 16,
+      "GROUP": 4,
+      "VECTOR": 27,
+      "RECTANGLE": 3
+    },
+    "textCount": 36,
+    "textOverflow": [],
+    "literalNewlineEscapes": [],
+    "imageFillNodes": [
+      "26:643"
+    ]
+  },
+  {
+    "screen": "completed",
+    "nodeId": "25:454",
+    "width": 390,
+    "height": 708.2178344726562,
+    "counts": {
+      "FRAME": 25,
+      "TEXT": 31,
+      "INSTANCE": 16,
+      "GROUP": 4,
+      "VECTOR": 27,
+      "RECTANGLE": 2
+    },
+    "textCount": 31,
+    "textOverflow": [],
+    "literalNewlineEscapes": [],
+    "imageFillNodes": []
+  },
+  {
+    "screen": "more",
+    "nodeId": "25:455",
+    "width": 390,
+    "height": 1317.017822265625,
+    "counts": {
+      "FRAME": 53,
+      "TEXT": 36,
+      "INSTANCE": 43,
+      "GROUP": 11,
+      "VECTOR": 57,
+      "RECTANGLE": 3
+    },
+    "textCount": 36,
+    "textOverflow": [],
+    "literalNewlineEscapes": [],
+    "imageFillNodes": [
+      "26:796"
+    ]
+  }
+]

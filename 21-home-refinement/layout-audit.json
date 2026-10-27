@@ -1,0 +1,65 @@
+{
+  "date": "2026-10-21",
+  "screen": {
+    "id": "12:107",
+    "width": 390,
+    "height": 1330
+  },
+  "visibleTextOutsideParent": [],
+  "types": {
+    "FRAME": 84,
+    "RECTANGLE": 29,
+    "GROUP": 2,
+    "VECTOR": 42,
+    "TEXT": 84,
+    "INSTANCE": 52
+  },
+  "headerBackdrop": {
+    "id": "31:1270",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 107,
+    "clipsContent": true
+  },
+  "raceCard": {
+    "id": "12:137",
+    "x": 20,
+    "y": 107,
+    "width": 350,
+    "height": 272
+  },
+  "imageFillNodes": [
+    {
+      "id": "31:1302",
+      "name": "headerImage"
+    },
+    {
+      "id": "31:1271",
+      "name": "Race artwork / User-provided daylight circuit"
+    },
+    {
+      "id": "31:1304",
+      "name": "Kimi Antonelli / Kuyper CC BY-SA 4.0 / archival photograph"
+    },
+    {
+      "id": "I12:223;31:1284;31:1267",
+      "name": "kimiImage"
+    },
+    {
+      "id": "I12:232;31:1284;31:1268",
+      "name": "russellImage"
+    },
+    {
+      "id": "I12:241;31:1284;31:1269",
+      "name": "hamiltonImage"
+    },
+    {
+      "id": "31:1275",
+      "name": "Wallpaper / User-supplied Crimson Velocity art"
+    }
+  ],
+  "generatedImagesThisTurn": 0,
+  "headerArtworkEndsBeforeRaceCard": true
+}
+

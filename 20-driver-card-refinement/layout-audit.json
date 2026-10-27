@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-20",
+  "screenId": "17:165",
+  "listId": "17:207",
+  "mainComponentId": "17:163",
+  "screenDimensions": [
+    390,
+    768
+  ],
+  "cardDimensions": [
+    350,
+    108
+  ],
+  "counts": {
+    "FRAME": 46,
+    "TEXT": 31,
+    "INSTANCE": 25,
+    "GROUP": 2,
+    "VECTOR": 67,
+    "RECTANGLE": 13
+  },
+  "textOverflow": [],
+  "rasterImageFills": [],
+  "helmetSlots": [
+    {
+      "id": "I17:293;17:174",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I17:307;17:174",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I17:321;17:174",
+      "width": 76,
+      "height": 76
+    },
+    {
+      "id": "I17:335;17:174",
+      "width": 76,
+      "height": 76
+    }
+  ],
+  "constructorComponentUnchanged": true
+}
