@@ -1,0 +1,59 @@
+{
+  "date": "2026-10-21",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "screens": {
+    "drivers": "17:165",
+    "constructors": "25:452",
+    "home": "12:107",
+    "homeTeams": "12:250"
+  },
+  "assetComponents": {
+    "mercedesLarge": "38:6576",
+    "mercedesSmall": "38:6577",
+    "ferrariLarge": "38:6578",
+    "ferrariSmall": "38:6579",
+    "mclarenLarge": "38:6580",
+    "mclarenSmall": "38:6581",
+    "redbullLarge": "38:6582",
+    "antonelliHelmet": "38:6583",
+    "russellHelmet": "38:6584",
+    "hamiltonHelmet": "38:6585",
+    "verstappenHelmet": "38:6586",
+    "antonelliHelmetImage": "38:6587",
+    "russellHelmetImage": "38:6588",
+    "hamiltonHelmetImage": "38:6589",
+    "verstappenHelmetImage": "38:6590"
+  },
+  "vectorArt": {
+    "mercedesLarge": "38:6591",
+    "mercedesSmall": "38:6593",
+    "ferrariLarge": "38:6595",
+    "ferrariSmall": "38:6655",
+    "mclarenLarge": "38:6715",
+    "mclarenSmall": "38:6717",
+    "redbullLarge": "38:6719"
+  },
+  "helmetInstance": "39:6727",
+  "constructorLogoInstance": "39:6729",
+  "helmetProperty": {
+    "ok": true,
+    "componentId": "17:163",
+    "propertyId": "Helmet artwork#39:27",
+    "name": "Helmet artwork"
+  },
+  "constructorLogoProperty": {
+    "ok": true,
+    "componentId": "25:369",
+    "propertyId": "Team emblem#39:28",
+    "name": "Team emblem"
+  },
+  "homeEmblemProperty": "Emblem#31:13",
+  "creditNode": "40:6894",
+  "activeTabs": [
+    "17:253",
+    "26:548"
+  ],
+  "sourceTab": "26:641",
+  "helmetProductionStatus": "2025 low-resolution draft references; high-resolution replacements and commercial permissions outstanding"
+}
+

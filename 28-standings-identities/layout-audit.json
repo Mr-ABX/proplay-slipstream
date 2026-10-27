@@ -1,0 +1,52 @@
+{
+  "screens": [
+    {
+      "id": "17:165",
+      "width": 390,
+      "height": 696,
+      "visibleTextNodes": 29,
+      "textOutsideParent": []
+    },
+    {
+      "id": "25:452",
+      "width": 390,
+      "height": 696,
+      "visibleTextNodes": 29,
+      "textOutsideParent": []
+    },
+    {
+      "id": "12:107",
+      "width": 390,
+      "height": 1392,
+      "visibleTextNodes": 82,
+      "textOutsideParent": []
+    }
+  ],
+  "tabAlignment": [
+    {
+      "id": "17:253",
+      "label": "Drivers",
+      "horizontalCentreError": 0,
+      "verticalCentreError": 0
+    },
+    {
+      "id": "17:254",
+      "label": "Constructors",
+      "horizontalCentreError": 0,
+      "verticalCentreError": 0
+    },
+    {
+      "id": "26:547",
+      "label": "Drivers",
+      "horizontalCentreError": 0,
+      "verticalCentreError": 0
+    },
+    {
+      "id": "26:548",
+      "label": "Constructors",
+      "horizontalCentreError": 0.000003814697265625,
+      "verticalCentreError": 0
+    }
+  ]
+}
+

@@ -1,0 +1,30 @@
+[
+  {
+    "key": "mercedes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Mercedes-Benz_free_logo.svg",
+    "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/28-standings-identities/assets/logos/mercedes.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 1574
+  },
+  {
+    "key": "mclaren",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/McLaren_Speedmark.svg",
+    "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/28-standings-identities/assets/logos/mclaren.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 814
+  },
+  {
+    "key": "ferrari",
+    "url": "https://media.formula1.com/image/upload/common/f1/2025/ferrari/2025ferrarilogolight.svg",
+    "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/28-standings-identities/assets/logos/ferrari.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 45709
+  },
+  {
+    "key": "redbull",
+    "url": "https://media.formula1.com/image/upload/common/f1/2025/redbullracing/2025redbullracinglogowhite.svg",
+    "path": "/Volumes/WORK/ABX-2 (CODE AND PROJECTS)/Codex Projects-02/CLIENT WORK/ProPlay/28-standings-identities/assets/logos/redbull.svg",
+    "contentType": "image/svg+xml",
+    "bytes": 16308
+  }
+]

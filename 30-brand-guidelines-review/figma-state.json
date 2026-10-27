@@ -1,0 +1,244 @@
+{
+  "date": "2026-10-22",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "section": "45:2585",
+  "pages": {
+    "guideCover": "47:2616",
+    "guideLogoPage": "47:2617",
+    "guideFoundations": "47:2618"
+  },
+  "content": {
+    "coverMasthead": "47:2619",
+    "coverStatus": "47:2620",
+    "coverEditorial": "47:2621",
+    "coverHeroMark": "47:2622",
+    "coverDivider": "47:2632",
+    "coverMeta": "47:2633",
+    "cFooterLine": "47:2634",
+    "cFooter": "47:2635",
+    "lTop": "47:2636",
+    "logoPageTitle": "47:2637",
+    "logoPageIntro": "47:2638",
+    "logoMainRow": "47:2639",
+    "logoLowerRow": "47:2640",
+    "lFooterLine": "47:2641",
+    "lFooter": "47:2642",
+    "fTop": "47:2643",
+    "foundationsTitle": "47:2644",
+    "foundationsIntro": "47:2645",
+    "paletteTitle": "47:2646",
+    "foundationsDivider": "47:2647",
+    "typeSpec": "47:2648",
+    "foundationDraftNote": "47:2649",
+    "fFooterLine": "47:2650",
+    "fFooter": "47:2651",
+    "paletteRows": "47:2652",
+    "coverMark": "47:2653",
+    "coverWordmark": "47:2663",
+    "coverRedLine": "47:2664",
+    "coverEyebrow": "47:2665",
+    "coverName": "47:2666",
+    "coverTitle": "47:2667",
+    "coverDescription": "47:2668",
+    "cFooterLeft": "47:2669",
+    "cFooterRight": "47:2670",
+    "lLabel": "47:2671",
+    "lVersion": "47:2672",
+    "logoPrimaryCard": "47:2673",
+    "logoReverseCard": "47:2674",
+    "logoMonoCard": "47:2675",
+    "logoRedCard": "47:2676",
+    "logoUsageNote": "47:2677",
+    "lFooterLeft": "47:2678",
+    "lFooterRight": "47:2679",
+    "fLabel": "47:2680",
+    "fVersion": "47:2681",
+    "typeFamily": "47:2682",
+    "typeHeadline": "47:2683",
+    "typeHeadlineSpec": "47:2684",
+    "typeBody": "47:2685",
+    "typeBodySpec": "47:2686",
+    "typeRule": "47:2687",
+    "typeNumerals": "47:2688",
+    "fFooterLeft": "47:2689",
+    "fFooterRight": "47:2690",
+    "paletteRow1": "47:2691",
+    "paletteRow2": "47:2692",
+    "primarySymbol": "48:2693",
+    "primaryCaption": "48:2703",
+    "whiteSymbol": "48:2704",
+    "whiteCaption": "48:2714",
+    "monoSymbol": "48:2715",
+    "monoCaption": "48:2725",
+    "redWhiteSymbol": "48:2726",
+    "redWhiteCaption": "48:2736",
+    "logoNoteTitle": "48:2737",
+    "logoNoteBody": "48:2738",
+    "swatch0": "48:2739",
+    "swatch1": "48:2740",
+    "swatch2": "48:2741",
+    "swatch3": "48:2742",
+    "swatch4": "48:2743",
+    "swatch5": "48:2744",
+    "swatchChip0": "48:2745",
+    "swatchName0": "48:2746",
+    "swatchHex0": "48:2747",
+    "swatchChip1": "48:2748",
+    "swatchName1": "48:2749",
+    "swatchHex1": "48:2750",
+    "swatchChip2": "48:2751",
+    "swatchName2": "48:2752",
+    "swatchHex2": "48:2753",
+    "swatchChip3": "48:2754",
+    "swatchName3": "48:2755",
+    "swatchHex3": "48:2756",
+    "swatchChip4": "48:2757",
+    "swatchName4": "48:2758",
+    "swatchHex4": "48:2759",
+    "swatchChip5": "48:2760",
+    "swatchName5": "48:2761",
+    "swatchHex5": "48:2762"
+  },
+  "symbolMasters": {
+    "original": "47:2586",
+    "white": "47:2596",
+    "black": "47:2606"
+  },
+  "sourceLogo": "12:111",
+  "sourceImageGuide": "25:451",
+  "status": "Three editable review pages complete; remaining guide pages not built.",
+  "format": {
+    "figmaWidth": 1200,
+    "figmaHeight": 849,
+    "pdf": "A4 landscape"
+  },
+  "workingPalette": {
+    "canvas": {
+      "id": "VariableID:25:354",
+      "value": {
+        "r": 0.0313725508749485,
+        "g": 0.03921568766236305,
+        "b": 0.054901961237192154,
+        "a": 1,
+        "hex": "#080A0E"
+      }
+    },
+    "surface": {
+      "id": "VariableID:25:355",
+      "value": {
+        "r": 0.06666667014360428,
+        "g": 0.0784313753247261,
+        "b": 0.09803921729326248,
+        "a": 1,
+        "hex": "#111419"
+      }
+    },
+    "soft": {
+      "id": "VariableID:25:356",
+      "value": {
+        "r": 0.125490203499794,
+        "g": 0.1411764770746231,
+        "b": 0.1725490242242813,
+        "a": 1,
+        "hex": "#20242C"
+      }
+    },
+    "ink": {
+      "id": "VariableID:25:357",
+      "value": {
+        "r": 0.95686274766922,
+        "g": 0.9607843160629272,
+        "b": 0.9686274528503418,
+        "a": 1,
+        "hex": "#F4F5F7"
+      }
+    },
+    "muted": {
+      "id": "VariableID:25:358",
+      "value": {
+        "r": 0.6549019813537598,
+        "g": 0.686274528503418,
+        "b": 0.7372549176216125,
+        "a": 1,
+        "hex": "#A7AFBC"
+      }
+    },
+    "border": {
+      "id": "VariableID:25:359",
+      "value": {
+        "r": 0.16862745583057404,
+        "g": 0.1882352977991104,
+        "b": 0.2235294133424759,
+        "a": 1,
+        "hex": "#2B3039"
+      }
+    },
+    "accent": {
+      "id": "VariableID:25:360",
+      "value": {
+        "r": 0.9803921580314636,
+        "g": 0.027450980618596077,
+        "b": 0.21568627655506134,
+        "a": 1,
+        "hex": "#FA0737"
+      }
+    },
+    "accentSoft": {
+      "id": "VariableID:25:361",
+      "value": {
+        "r": 0.16862745583057404,
+        "g": 0.062745101749897,
+        "b": 0.0941176488995552,
+        "a": 1,
+        "hex": "#2B1018"
+      }
+    },
+    "teal": {
+      "id": "VariableID:25:362",
+      "value": {
+        "r": 0,
+        "g": 0.8117647171020508,
+        "b": 0.7686274647712708,
+        "a": 1,
+        "hex": "#00CFC4"
+      }
+    },
+    "orange": {
+      "id": "VariableID:25:363",
+      "value": {
+        "r": 1,
+        "g": 0.6078431606292725,
+        "b": 0.250980406999588,
+        "a": 1,
+        "hex": "#FF9B40"
+      }
+    },
+    "blue": {
+      "id": "VariableID:25:364",
+      "value": {
+        "r": 0.43529412150382996,
+        "g": 0.7019608020782471,
+        "b": 1,
+        "a": 1,
+        "hex": "#6FB3FF"
+      }
+    },
+    "white": {
+      "id": "VariableID:25:365",
+      "value": {
+        "r": 1,
+        "g": 1,
+        "b": 1,
+        "a": 1,
+        "hex": "#FFFFFF"
+      }
+    }
+  },
+  "openDecisions": [
+    "Reconcile legacy logo reds with working product red #FA0737",
+    "Define and test logo clear space and minimum sizes",
+    "Review marketing/display font before changing existing Inter UI"
+  ],
+  "tool": "Installed Figwright MCP; final writes and exports completed through Figwright"
+}
+
