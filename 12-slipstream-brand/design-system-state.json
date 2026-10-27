@@ -1,0 +1,614 @@
+{
+  "runId": "slipstream-foundations-2026-10-10",
+  "scope": "tokens-foundations",
+  "fileKey": "CVfnlk301iQClwylic2qEW",
+  "status": "draft foundations visually checked; components next",
+  "createdNodeIds": [
+    "6:44",
+    "6:45",
+    "6:46",
+    "6:47",
+    "6:48",
+    "6:49",
+    "6:50",
+    "6:51",
+    "6:52",
+    "6:53",
+    "6:54",
+    "6:55",
+    "6:56",
+    "6:57",
+    "6:58",
+    "6:59",
+    "6:60",
+    "6:61",
+    "6:62",
+    "6:63",
+    "6:64",
+    "6:65",
+    "6:66",
+    "6:67",
+    "6:68",
+    "6:69",
+    "6:70",
+    "6:71",
+    "6:72",
+    "6:73",
+    "6:74",
+    "6:75",
+    "6:76",
+    "6:77",
+    "6:78",
+    "6:79",
+    "6:80",
+    "6:81",
+    "6:82",
+    "6:83"
+  ],
+  "collections": [
+    {
+      "id": "VariableCollectionId:6:2",
+      "name": "Slipstream · Primitives",
+      "modes": [
+        {
+          "name": "Value",
+          "modeId": "6:0"
+        }
+      ]
+    },
+    {
+      "id": "VariableCollectionId:6:3",
+      "name": "Slipstream · Semantic / Draft",
+      "modes": [
+        {
+          "name": "Dark",
+          "modeId": "6:1"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "id": "VariableID:6:4",
+      "name": "color/bg/canvas",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.04313725605607033,
+          "g": 0.062745101749897,
+          "b": 0.08235294371843338,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-bg-canvas)"
+      }
+    },
+    {
+      "id": "VariableID:6:5",
+      "name": "color/bg/canvas",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:4"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-bg-canvas)"
+      }
+    },
+    {
+      "id": "VariableID:6:6",
+      "name": "color/bg/surface",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.08235294371843338,
+          "g": 0.11764705926179886,
+          "b": 0.15294118225574493,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-bg-surface)"
+      }
+    },
+    {
+      "id": "VariableID:6:7",
+      "name": "color/bg/surface",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:6"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-bg-surface)"
+      }
+    },
+    {
+      "id": "VariableID:6:8",
+      "name": "color/text/primary",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.9529411792755127,
+          "g": 0.9686274528503418,
+          "b": 0.9803921580314636,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-text-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:9",
+      "name": "color/text/primary",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:8"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-text-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:10",
+      "name": "color/text/secondary",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.7098039388656616,
+          "g": 0.7647058963775635,
+          "b": 0.8078431487083435,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-text-secondary)"
+      }
+    },
+    {
+      "id": "VariableID:6:11",
+      "name": "color/text/secondary",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:10"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-text-secondary)"
+      }
+    },
+    {
+      "id": "VariableID:6:12",
+      "name": "color/action/primary",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.3843137323856354,
+          "g": 0.9019607901573181,
+          "b": 0.8117647171020508,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-action-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:13",
+      "name": "color/action/primary",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:12"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-action-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:14",
+      "name": "color/action/on-primary",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.04313725605607033,
+          "g": 0.062745101749897,
+          "b": 0.08235294371843338,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-action-on-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:15",
+      "name": "color/action/on-primary",
+      "scopes": [
+        "TEXT_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:14"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-action-on-primary)"
+      }
+    },
+    {
+      "id": "VariableID:6:16",
+      "name": "color/border/default",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 0.32549020648002625,
+          "g": 0.40392157435417175,
+          "b": 0.4745098054409027,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-border-default)"
+      }
+    },
+    {
+      "id": "VariableID:6:17",
+      "name": "color/border/default",
+      "scopes": [
+        "STROKE_COLOR"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:16"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-border-default)"
+      }
+    },
+    {
+      "id": "VariableID:6:18",
+      "name": "color/status/warning",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 1,
+          "g": 0.8156862854957581,
+          "b": 0.501960813999176,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-status-warning)"
+      }
+    },
+    {
+      "id": "VariableID:6:19",
+      "name": "color/status/warning",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:18"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-status-warning)"
+      }
+    },
+    {
+      "id": "VariableID:6:20",
+      "name": "color/status/error",
+      "scopes": [],
+      "values": {
+        "6:0": {
+          "r": 1,
+          "g": 0.6078431606292725,
+          "b": 0.6078431606292725,
+          "a": 1
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-status-error)"
+      }
+    },
+    {
+      "id": "VariableID:6:21",
+      "name": "color/status/error",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:20"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-color-status-error)"
+      }
+    },
+    {
+      "id": "VariableID:6:22",
+      "name": "spacing/1",
+      "scopes": [],
+      "values": {
+        "6:0": 4
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-1)"
+      }
+    },
+    {
+      "id": "VariableID:6:23",
+      "name": "spacing/1",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:22"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-1)"
+      }
+    },
+    {
+      "id": "VariableID:6:24",
+      "name": "spacing/2",
+      "scopes": [],
+      "values": {
+        "6:0": 8
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-2)"
+      }
+    },
+    {
+      "id": "VariableID:6:25",
+      "name": "spacing/2",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:24"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-2)"
+      }
+    },
+    {
+      "id": "VariableID:6:26",
+      "name": "spacing/3",
+      "scopes": [],
+      "values": {
+        "6:0": 12
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-3)"
+      }
+    },
+    {
+      "id": "VariableID:6:27",
+      "name": "spacing/3",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:26"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-3)"
+      }
+    },
+    {
+      "id": "VariableID:6:28",
+      "name": "spacing/4",
+      "scopes": [],
+      "values": {
+        "6:0": 16
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-4)"
+      }
+    },
+    {
+      "id": "VariableID:6:29",
+      "name": "spacing/4",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:28"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-4)"
+      }
+    },
+    {
+      "id": "VariableID:6:30",
+      "name": "spacing/6",
+      "scopes": [],
+      "values": {
+        "6:0": 24
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-6)"
+      }
+    },
+    {
+      "id": "VariableID:6:31",
+      "name": "spacing/6",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:30"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-6)"
+      }
+    },
+    {
+      "id": "VariableID:6:32",
+      "name": "spacing/8",
+      "scopes": [],
+      "values": {
+        "6:0": 32
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-8)"
+      }
+    },
+    {
+      "id": "VariableID:6:33",
+      "name": "spacing/8",
+      "scopes": [
+        "GAP"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:32"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-spacing-8)"
+      }
+    },
+    {
+      "id": "VariableID:6:34",
+      "name": "radius/sm",
+      "scopes": [],
+      "values": {
+        "6:0": 8
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-radius-sm)"
+      }
+    },
+    {
+      "id": "VariableID:6:35",
+      "name": "radius/sm",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:34"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-radius-sm)"
+      }
+    },
+    {
+      "id": "VariableID:6:36",
+      "name": "radius/md",
+      "scopes": [],
+      "values": {
+        "6:0": 16
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-radius-md)"
+      }
+    },
+    {
+      "id": "VariableID:6:37",
+      "name": "radius/md",
+      "scopes": [
+        "CORNER_RADIUS"
+      ],
+      "values": {
+        "6:1": {
+          "type": "VARIABLE_ALIAS",
+          "id": "VariableID:6:36"
+        }
+      },
+      "codeSyntax": {
+        "WEB": "var(--ss-radius-md)"
+      }
+    }
+  ],
+  "textStyles": [
+    {
+      "id": "S:4396c1b350c1f9d5142f9b4a5313c78975cf53e6,",
+      "name": "Slipstream/Display"
+    },
+    {
+      "id": "S:cc3af5e614171bcd3ddbacac1ef0580350bd0007,",
+      "name": "Slipstream/Heading"
+    },
+    {
+      "id": "S:96a2f9d273f68aef4db4fd37b393a10b231f68d9,",
+      "name": "Slipstream/Title"
+    },
+    {
+      "id": "S:388d75dacca089a66977714cf2c1bb2966604635,",
+      "name": "Slipstream/Body"
+    },
+    {
+      "id": "S:0c64df0930b6479dde87d0af00a3c7a76827e4bd,",
+      "name": "Slipstream/Label"
+    },
+    {
+      "id": "S:9df5b12a065e5d6e210f8f472960d412333dfeb4,",
+      "name": "Slipstream/Caption"
+    }
+  ],
+  "board": {
+    "id": "6:44",
+    "width": 1120,
+    "height": 1503
+  }
+}

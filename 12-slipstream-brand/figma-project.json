@@ -1,0 +1,23 @@
+{
+  "client": "ProPlay",
+  "product": "Slipstream",
+  "team": "AB - Personals",
+  "fileKey": "CVfnlk301iQClwylic2qEW",
+  "url": "https://www.figma.com/design/CVfnlk301iQClwylic2qEW?node-id=2-4",
+  "planningBoardId": "2:4",
+  "pages": [
+    {
+      "id": "0:1",
+      "name": "00 \u00b7 Brief & Strategy"
+    },
+    {
+      "id": "2:2",
+      "name": "01 \u00b7 Identity & Foundations"
+    },
+    {
+      "id": "2:3",
+      "name": "02 \u00b7 Product & Launch"
+    }
+  ],
+  "status": "Planning board created and visually checked; other pages reserved; identity not yet drafted."
+}

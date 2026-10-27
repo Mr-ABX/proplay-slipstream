@@ -1,0 +1,947 @@
+{
+  "runId": "slipstream-redline-2026-10-13",
+  "scope": "starter-components-and-three-test-screens",
+  "qa": {
+    "whiteOnRed": 5.026933643615333,
+    "primaryTextOnSurface": 15.635412416187659,
+    "secondaryTextOnSurface": 9.352888339011608
+  },
+  "redlineBuild": {
+    "createdNodeIds": [
+      "9:9",
+      "9:10",
+      "9:11",
+      "9:12",
+      "9:13",
+      "9:14",
+      "9:15",
+      "9:16",
+      "9:17",
+      "9:18",
+      "9:19",
+      "9:20",
+      "9:21",
+      "9:22",
+      "9:23",
+      "9:24",
+      "9:25",
+      "9:26",
+      "9:27",
+      "9:28",
+      "9:29",
+      "9:31",
+      "9:33",
+      "9:34",
+      "9:35",
+      "9:36",
+      "9:37",
+      "9:38",
+      "9:39",
+      "9:40",
+      "9:41",
+      "9:42",
+      "9:43",
+      "9:44",
+      "9:46",
+      "9:48",
+      "9:49",
+      "9:50",
+      "9:51",
+      "9:52",
+      "9:53",
+      "9:54",
+      "9:55",
+      "9:56",
+      "9:57",
+      "9:58",
+      "9:59",
+      "9:63",
+      "9:67",
+      "9:68",
+      "9:69",
+      "9:70",
+      "9:71",
+      "9:72",
+      "9:73",
+      "9:74",
+      "9:75",
+      "9:76",
+      "9:77",
+      "9:78",
+      "9:82",
+      "9:86",
+      "9:87",
+      "9:88",
+      "9:89",
+      "9:90",
+      "9:91",
+      "9:92",
+      "9:93",
+      "9:94",
+      "9:95",
+      "9:96",
+      "9:97",
+      "9:98",
+      "9:99",
+      "9:100",
+      "9:101",
+      "9:102",
+      "9:103",
+      "9:104",
+      "9:105",
+      "9:106",
+      "9:107",
+      "9:108",
+      "9:109",
+      "9:114",
+      "9:119",
+      "9:120",
+      "9:121",
+      "9:122",
+      "9:124",
+      "9:125",
+      "9:126",
+      "9:127",
+      "9:132"
+    ],
+    "variables": [
+      {
+        "id": "VariableID:9:3",
+        "name": "primitive/red/600",
+        "scopes": [],
+        "values": {
+          "9:0": {
+            "r": 0.8509804010391235,
+            "g": 0.11372549086809158,
+            "b": 0.2078431397676468,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:9:4",
+        "name": "primitive/red/700",
+        "scopes": [],
+        "values": {
+          "9:0": {
+            "r": 0.7215686440467834,
+            "g": 0.07058823853731155,
+            "b": 0.16470588743686676,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:9:5",
+        "name": "primitive/white",
+        "scopes": [],
+        "values": {
+          "9:0": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:9:6",
+        "name": "color/action/primary",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "values": {
+          "9:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9:3"
+          }
+        }
+      },
+      {
+        "id": "VariableID:9:7",
+        "name": "color/action/pressed",
+        "scopes": [
+          "FRAME_FILL",
+          "SHAPE_FILL"
+        ],
+        "values": {
+          "9:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9:4"
+          }
+        }
+      },
+      {
+        "id": "VariableID:9:8",
+        "name": "color/action/on-primary",
+        "scopes": [
+          "TEXT_FILL"
+        ],
+        "values": {
+          "9:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:9:5"
+          }
+        }
+      }
+    ],
+    "collectionId": "VariableCollectionId:9:2",
+    "logoId": "9:9",
+    "reviewId": "9:15",
+    "components": {
+      "Button": [
+        {
+          "id": "9:18",
+          "name": "State=Default",
+          "properties": {
+            "Label#9:4": {
+              "type": "TEXT",
+              "defaultValue": "Set reminder"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Default",
+              "variantOptions": [
+                "Default",
+                "Pressed",
+                "Disabled",
+                "Loading"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:20",
+          "name": "State=Pressed",
+          "properties": {
+            "Label#9:4": {
+              "type": "TEXT",
+              "defaultValue": "Set reminder"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Default",
+              "variantOptions": [
+                "Default",
+                "Pressed",
+                "Disabled",
+                "Loading"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:22",
+          "name": "State=Disabled",
+          "properties": {
+            "Label#9:4": {
+              "type": "TEXT",
+              "defaultValue": "Set reminder"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Default",
+              "variantOptions": [
+                "Default",
+                "Pressed",
+                "Disabled",
+                "Loading"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:24",
+          "name": "State=Loading",
+          "properties": {
+            "Label#9:4": {
+              "type": "TEXT",
+              "defaultValue": "Set reminder"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Default",
+              "variantOptions": [
+                "Default",
+                "Pressed",
+                "Disabled",
+                "Loading"
+              ]
+            }
+          }
+        }
+      ],
+      "Status badge": [
+        {
+          "id": "9:33",
+          "name": "State=Upcoming",
+          "properties": {
+            "Status#9:9": {
+              "type": "TEXT",
+              "defaultValue": "Upcoming"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Finished",
+                "Delayed",
+                "Offline"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:35",
+          "name": "State=Finished",
+          "properties": {
+            "Status#9:9": {
+              "type": "TEXT",
+              "defaultValue": "Upcoming"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Finished",
+                "Delayed",
+                "Offline"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:37",
+          "name": "State=Delayed",
+          "properties": {
+            "Status#9:9": {
+              "type": "TEXT",
+              "defaultValue": "Upcoming"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Finished",
+                "Delayed",
+                "Offline"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:39",
+          "name": "State=Offline",
+          "properties": {
+            "Status#9:9": {
+              "type": "TEXT",
+              "defaultValue": "Upcoming"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Finished",
+                "Delayed",
+                "Offline"
+              ]
+            }
+          }
+        }
+      ],
+      "Session row": [
+        {
+          "id": "9:48",
+          "name": "State=Upcoming",
+          "properties": {
+            "Session#9:16": {
+              "type": "TEXT",
+              "defaultValue": "Qualifying"
+            },
+            "Time#9:17": {
+              "type": "TEXT",
+              "defaultValue": "Saturday · 18:00"
+            },
+            "Meta#9:18": {
+              "type": "TEXT",
+              "defaultValue": "Your local time"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Reminder set"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:52",
+          "name": "State=Reminder set",
+          "properties": {
+            "Session#9:16": {
+              "type": "TEXT",
+              "defaultValue": "Qualifying"
+            },
+            "Time#9:17": {
+              "type": "TEXT",
+              "defaultValue": "Saturday · 18:00"
+            },
+            "Meta#9:18": {
+              "type": "TEXT",
+              "defaultValue": "Your local time"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Upcoming",
+              "variantOptions": [
+                "Upcoming",
+                "Reminder set"
+              ]
+            }
+          }
+        }
+      ],
+      "Spoiler card": [
+        {
+          "id": "9:67",
+          "name": "State=Hidden",
+          "properties": {
+            "Title#9:25": {
+              "type": "TEXT",
+              "defaultValue": "Catch up on your terms"
+            },
+            "Body#9:26": {
+              "type": "TEXT",
+              "defaultValue": "Results are hidden. Open when you are ready."
+            },
+            "Action#9:27": {
+              "type": "TEXT",
+              "defaultValue": "Reveal catch-up →"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Hidden",
+              "variantOptions": [
+                "Hidden",
+                "Revealed"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:71",
+          "name": "State=Revealed",
+          "properties": {
+            "Title#9:25": {
+              "type": "TEXT",
+              "defaultValue": "Catch up on your terms"
+            },
+            "Body#9:26": {
+              "type": "TEXT",
+              "defaultValue": "Results are hidden. Open when you are ready."
+            },
+            "Action#9:27": {
+              "type": "TEXT",
+              "defaultValue": "Reveal catch-up →"
+            },
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Hidden",
+              "variantOptions": [
+                "Hidden",
+                "Revealed"
+              ]
+            }
+          }
+        }
+      ],
+      "Navigation": [
+        {
+          "id": "9:86",
+          "name": "State=Home",
+          "properties": {
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Home",
+              "variantOptions": [
+                "Home",
+                "Weekend",
+                "Standings",
+                "Settings"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:91",
+          "name": "State=Weekend",
+          "properties": {
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Home",
+              "variantOptions": [
+                "Home",
+                "Weekend",
+                "Standings",
+                "Settings"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:96",
+          "name": "State=Standings",
+          "properties": {
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Home",
+              "variantOptions": [
+                "Home",
+                "Weekend",
+                "Standings",
+                "Settings"
+              ]
+            }
+          }
+        },
+        {
+          "id": "9:101",
+          "name": "State=Settings",
+          "properties": {
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Home",
+              "variantOptions": [
+                "Home",
+                "Weekend",
+                "Standings",
+                "Settings"
+              ]
+            }
+          }
+        }
+      ],
+      "Premium card": [
+        {
+          "id": "9:119",
+          "name": "State=Default",
+          "properties": {
+            "State": {
+              "type": "VARIANT",
+              "defaultValue": "Default",
+              "variantOptions": [
+                "Default"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "sets": [
+      {
+        "id": "9:26",
+        "name": "Slipstream/Button"
+      },
+      {
+        "id": "9:41",
+        "name": "Slipstream/Status badge"
+      },
+      {
+        "id": "9:56",
+        "name": "Slipstream/Session row"
+      },
+      {
+        "id": "9:75",
+        "name": "Slipstream/Spoiler card"
+      },
+      {
+        "id": "9:106",
+        "name": "Slipstream/Navigation"
+      },
+      {
+        "id": "9:124",
+        "name": "Slipstream/Premium card"
+      }
+    ]
+  },
+  "redlineFix": {
+    "mutatedNodeIds": [
+      "9:26",
+      "9:41",
+      "9:34",
+      "9:36",
+      "9:38",
+      "9:40",
+      "9:56",
+      "9:51",
+      "9:55",
+      "9:75",
+      "9:68",
+      "9:69",
+      "9:70",
+      "9:72",
+      "9:73",
+      "9:74",
+      "9:106",
+      "9:124",
+      "9:122",
+      "I9:122;9:19"
+    ],
+    "components": [
+      {
+        "id": "9:26",
+        "name": "Slipstream/Button",
+        "y": 80,
+        "height": 430
+      },
+      {
+        "id": "9:41",
+        "name": "Slipstream/Status badge",
+        "y": 590,
+        "height": 430
+      },
+      {
+        "id": "9:56",
+        "name": "Slipstream/Session row",
+        "y": 1100,
+        "height": 250
+      },
+      {
+        "id": "9:75",
+        "name": "Slipstream/Spoiler card",
+        "y": 1430,
+        "height": 250
+      },
+      {
+        "id": "9:106",
+        "name": "Slipstream/Navigation",
+        "y": 1760,
+        "height": 430
+      },
+      {
+        "id": "9:124",
+        "name": "Slipstream/Premium card",
+        "y": 2270,
+        "height": 250
+      }
+    ],
+    "nestedButtonWidth": 318
+  },
+  "redlineScreens": {
+    "createdNodeIds": [
+      "11:2",
+      "11:3",
+      "11:4",
+      "11:5",
+      "11:6",
+      "11:7",
+      "11:8",
+      "11:9",
+      "11:10",
+      "11:11",
+      "11:12",
+      "11:13",
+      "11:14",
+      "11:15",
+      "11:16",
+      "11:17",
+      "11:18",
+      "11:19",
+      "11:20",
+      "11:21",
+      "11:22",
+      "11:23",
+      "11:24",
+      "11:25",
+      "11:27",
+      "11:35",
+      "11:36",
+      "11:40",
+      "11:46",
+      "11:51",
+      "11:52",
+      "11:53",
+      "11:54",
+      "11:55",
+      "11:56",
+      "11:57",
+      "11:58",
+      "11:59",
+      "11:60",
+      "11:61",
+      "11:62",
+      "11:63",
+      "11:64",
+      "11:65",
+      "11:69",
+      "11:73",
+      "11:77",
+      "11:81",
+      "11:82",
+      "11:87",
+      "11:88",
+      "11:89",
+      "11:90",
+      "11:91",
+      "11:92",
+      "11:93",
+      "11:94",
+      "11:95",
+      "11:96",
+      "11:97",
+      "11:98",
+      "11:99",
+      "11:100",
+      "11:101",
+      "11:102",
+      "11:103",
+      "11:104",
+      "11:105",
+      "11:106",
+      "11:107",
+      "11:108",
+      "11:109",
+      "11:110",
+      "11:112",
+      "11:113",
+      "11:114",
+      "I11:27;11:20",
+      "I11:27;11:21",
+      "I11:27;11:22",
+      "I11:27;11:23",
+      "I11:27;11:24",
+      "I11:27;11:25",
+      "I11:27;11:25;9:19",
+      "I11:36;9:68",
+      "I11:36;9:69",
+      "I11:36;9:70",
+      "I11:40;9:120",
+      "I11:40;9:121",
+      "I11:40;9:122",
+      "I11:40;9:122;9:19",
+      "I11:46;9:87",
+      "I11:46;9:88",
+      "I11:46;9:89",
+      "I11:46;9:90",
+      "I11:65;9:49",
+      "I11:65;9:50",
+      "I11:65;9:51",
+      "I11:69;9:49",
+      "I11:69;9:50",
+      "I11:69;9:51",
+      "I11:73;9:53",
+      "I11:73;9:54",
+      "I11:73;9:55",
+      "I11:77;9:49",
+      "I11:77;9:50",
+      "I11:77;9:51",
+      "I11:82;9:92",
+      "I11:82;9:93",
+      "I11:82;9:94",
+      "I11:82;9:95",
+      "I11:110;9:19",
+      "I11:114;9:102",
+      "I11:114;9:103",
+      "I11:114;9:104",
+      "I11:114;9:105",
+      "I11:25;9:19"
+    ],
+    "wrapperId": "11:2",
+    "heroId": "11:19",
+    "screens": [
+      {
+        "id": "11:6",
+        "name": "01 / Home",
+        "width": 382,
+        "height": 1078
+      },
+      {
+        "id": "11:51",
+        "name": "02 / Weekend",
+        "width": 382,
+        "height": 976
+      },
+      {
+        "id": "11:87",
+        "name": "03 / Plus offer",
+        "width": 382,
+        "height": 963
+      }
+    ],
+    "nodeTypes": {
+      "TEXT": 63,
+      "FRAME": 16,
+      "VECTOR": 12,
+      "GROUP": 3,
+      "INSTANCE": 13
+    },
+    "imageNodes": [],
+    "fontFamilies": [
+      "Inter"
+    ],
+    "instances": 13
+  },
+  "redlineFinalFix": {
+    "createdNodeIds": [
+      "12:31",
+      "12:32",
+      "12:33",
+      "12:34",
+      "12:35",
+      "12:36",
+      "12:37",
+      "12:38",
+      "12:39",
+      "12:40",
+      "12:41",
+      "12:42",
+      "12:43",
+      "12:44",
+      "12:45",
+      "12:46"
+    ],
+    "mutatedNodeIds": [
+      "9:25",
+      "9:86",
+      "9:87",
+      "9:88",
+      "9:89",
+      "9:90",
+      "9:91",
+      "9:92",
+      "9:93",
+      "9:94",
+      "9:95",
+      "9:96",
+      "9:97",
+      "9:98",
+      "9:99",
+      "9:100",
+      "9:101",
+      "9:102",
+      "9:103",
+      "9:104",
+      "9:105"
+    ],
+    "navigationTargets": [
+      {
+        "variant": "State=Home",
+        "targets": [
+          {
+            "id": "12:31",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:32",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:33",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:34",
+            "width": 72,
+            "height": 48
+          }
+        ]
+      },
+      {
+        "variant": "State=Weekend",
+        "targets": [
+          {
+            "id": "12:35",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:36",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:37",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:38",
+            "width": 72,
+            "height": 48
+          }
+        ]
+      },
+      {
+        "variant": "State=Standings",
+        "targets": [
+          {
+            "id": "12:39",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:40",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:41",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:42",
+            "width": 72,
+            "height": 48
+          }
+        ]
+      },
+      {
+        "variant": "State=Settings",
+        "targets": [
+          {
+            "id": "12:43",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:44",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:45",
+            "width": 72,
+            "height": 48
+          },
+          {
+            "id": "12:46",
+            "width": 72,
+            "height": 48
+          }
+        ]
+      }
+    ],
+    "loadingLabel": "Working…",
+    "logo": {
+      "id": "9:9",
+      "descendantTypes": [
+        "VECTOR",
+        "GROUP",
+        "VECTOR",
+        "VECTOR",
+        "VECTOR"
+      ]
+    }
+  }
+}

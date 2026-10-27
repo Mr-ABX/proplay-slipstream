@@ -1,0 +1,20 @@
+[
+  {
+    "source": "01-client-roadmap.md",
+    "output": "01-Client-Roadmap.docx",
+    "source_words": 850,
+    "bytes": 41446
+  },
+  {
+    "source": "02-private-role-fees-and-tools.md",
+    "output": "02-PRIVATE-Role-Fees-and-Tools.docx",
+    "source_words": 799,
+    "bytes": 40916
+  },
+  {
+    "source": "03-meeting-agenda-and-research-notes.md",
+    "output": "03-Meeting-Agenda-and-Research.docx",
+    "source_words": 712,
+    "bytes": 41384
+  }
+]

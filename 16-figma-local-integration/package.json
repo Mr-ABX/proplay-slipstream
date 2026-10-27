@@ -1,0 +1,7 @@
+{
+  "name": "proplay-figma-local-integration",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned local Figwright integration for ProPlay design work",
+  "dependencies": { "@figwright/mcp": "0.6.0" }
+}

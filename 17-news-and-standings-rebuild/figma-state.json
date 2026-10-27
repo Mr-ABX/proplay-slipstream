@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-20",
+  "fileKey": "HXxVfC9936WPH0XlIzlnr4",
+  "fileName": "Slipstream Updated UI - Draft 1",
+  "pageId": "0:1",
+  "news": {
+    "referenceId": "9:4",
+    "screenId": "17:164",
+    "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=17-164"
+  },
+  "standings": {
+    "referenceId": "9:3",
+    "screenId": "17:165",
+    "url": "https://www.figma.com/design/HXxVfC9936WPH0XlIzlnr4?node-id=17-165",
+    "latestRefinement": "../20-driver-card-refinement/README.md"
+  },
+  "mainComponents": {
+    "categoryChip": "17:161",
+    "storyCard": "17:162",
+    "helmetCard": "17:163",
+    "navigationItem": "12:102",
+    "iconButton": "12:69",
+    "statusIcons": "25:323"
+  },
+  "knownNodes": {
+    "driverNumber": "17:210",
+    "driverRank": "17:209",
+    "positionContainer": "17:173",
+    "driverIdentity": "17:175",
+    "newsStatusText": "17:215",
+    "standingsStatusText": "17:247",
+    "newsStatusRow": "17:180",
+    "standingsStatusRow": "17:203",
+    "newsFilters": "17:194",
+    "newsCarousel": "17:198",
+    "standingsList": "17:207",
+    "positionBadge": "25:302",
+    "newsTopStoryBadge": "25:348",
+    "newsIndicatorArea": "25:349",
+    "standingsIndicatorArea": "25:350"
+  },
+  "icons": {
+    "search": "17:442",
+    "refresh": "17:445",
+    "bookmark": "17:448",
+    "share": "17:454"
+  },
+  "properties": {
+    "chip": {
+      "label": "chipLabel#17:0"
+    },
+    "story": {
+      "time": "miniTime#17:1",
+      "category": "miniCategory#17:2",
+      "title": "miniTitle#17:3",
+      "tag": "miniTag#17:4"
+    },
+    "helmet": {
+      "rank": "rank#17:5",
+      "number": "number#17:6",
+      "name": "driverName#17:7",
+      "team": "team#17:8",
+      "points": "points#17:9"
+    }
+  },
+  "status": "Editable News and driver standings drafts visually verified after polish.",
+  "lastInterruption": "Previous account usage interruption recovered; targeted write batches succeeded on 20 October 2026.",
+  "currentConnection": "Figwright 0.6.0 end-to-end connected to Slipstream Updated UI - Draft 1; session claimed during work.",
+  "pending": [
+    "Replace dedicated photo and helmet slots with user-supplied approved assets.",
+    "Confirm source font and refine final typography/background treatment.",
+    "Wire prototype interactions if requested."
+  ],
+  "verifiedAudit": "layout-audit.json",
+  "previews": {
+    "news": "previews/17-164.png",
+    "standings": "../20-driver-card-refinement/previews/17-165.png"
+  }
+}

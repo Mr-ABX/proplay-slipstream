@@ -1,0 +1,54 @@
+{
+  "news": {
+    "nodeId": "17:164",
+    "name": "Slipstream / News / Editable trace v1",
+    "width": 390,
+    "height": 911.2178344726562,
+    "counts": {
+      "FRAME": 23,
+      "TEXT": 41,
+      "INSTANCE": 30,
+      "GROUP": 4,
+      "VECTOR": 35,
+      "RECTANGLE": 14
+    },
+    "textCount": 40,
+    "literals": [],
+    "textBoundsIssues": [],
+    "imageFillCount": 0
+  },
+  "standings": {
+    "nodeId": "17:165",
+    "name": "Slipstream / Driver Standings / Editable trace v1",
+    "width": 390,
+    "height": 763,
+    "counts": {
+      "FRAME": 30,
+      "TEXT": 31,
+      "INSTANCE": 25,
+      "GROUP": 2,
+      "VECTOR": 23,
+      "RECTANGLE": 9
+    },
+    "textCount": 30,
+    "literals": [],
+    "textBoundsIssues": [],
+    "imageFillCount": 0
+  },
+  "date": "2026-10-20",
+  "positionBadge": "25:302",
+  "statusComponent": "25:323",
+  "statusInstances": [
+    "25:324",
+    "25:336"
+  ],
+  "newFrames": [
+    "25:348",
+    "25:349",
+    "25:350"
+  ],
+  "homeBars": [
+    "25:351",
+    "25:352"
+  ]
+}
