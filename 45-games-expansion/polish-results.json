@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Completed flag quiz cannot advance again",
+    "All four fitted wheels show done",
+    "Completed word result fits320px",
+    "Landing has six linked cards"
+  ],
+  "errors": []
+}

@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "index.html",
+    "leaderboard.html",
+    "grid-pulse/index.html",
+    "paddock-words/index.html",
+    "apex-switch/index.html",
+    "pit-stop-rhythm/index.html",
+    "flag-sprint/index.html"
+  ],
+  "games": 6,
+  "externalRuntimeRequests": 0,
+  "imageGenerationCalls": 0,
+  "mode": "local web prototypes; online ranking and ad SDKs not connected"
+}

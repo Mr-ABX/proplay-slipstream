@@ -1,5 +1,7 @@
 # ProPlay project workspace
 
+Latest playable batch: [six-game Slipstream arcade, local leaderboard and monetisation/radio notes](45-games-expansion/README.md). [Game hub](games/index.html), [local scores](games/leaderboard.html), and [macOS local launcher](games/Run-Slipstream-Arcade.command). The private GitHub backup was verified before this batch; online rankings, native app integration and ad serving remain unconnected.
+
 Latest interactive prototype: [Slipstream landing page, playable Lights Out game and six-panel store concepts](44-interactive-launch/README.md). [Open the landing page](44-interactive-launch/index.html), [view the clean media overview](44-interactive-launch/store-concepts/six-panel-exact-ui-overview.png), or [play the game](games/lights-out/index.html). Research separates traffic hypotheses from verified evidence; no publication or store upload has occurred.
 
 Latest small refinement: [Chakra statistic numbers + Crimson Light Trails header](43-chakra-stats-and-light-header/README.md). Only the Chakra comparison and newest light Home were edited.

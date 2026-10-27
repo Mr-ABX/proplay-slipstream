@@ -1,5 +1,7 @@
 # Slipstream — companion, play and store-media concepts
 
+Updated by [batch 45](../45-games-expansion/README.md): the landing now links all six original web games and the working local leaderboard. The original store concepts remain preserved. Only Lights Out is embedded directly in this HTML; share the sibling `games/` files for the other games and scoreboard.
+
 Prepared 27 October 2026. Everything in this batch is local and reviewable; nothing has been published. Earlier app/Figma designs are preserved.
 
 ## Open these first

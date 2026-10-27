@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    "Six accessible hub cards and no external runtime dependencies",
+    "Grid Pulse twelve cues, deliberate wrong-tap penalty, holds, completion and local save",
+    "Grid timed run cancels without a new score on blur",
+    "Word input validation, daily persistence/reload deduplication and separate practice score",
+    "Four displayed-marker timing hits, repeat-key lock and valid score save",
+    "Ten flag questions, correct-answer scoring and educational explanations",
+    "Apex Switch real 30-second clean run, generated gates and completion score",
+    "Apex collision ends the run",
+    "Existing Lights Out five-clean-run bridge saves to shared local board",
+    "Shared browser board, separate games/modes, only real saved test runs",
+    "All eight pages fit 320/390/768/1440px without horizontal overflow",
+    "Confirmed board clear removes only arcade history",
+    "Landing-page links reach all six games",
+    "Local preview server does not serve private research paths"
+  ],
+  "browserErrors": [],
+  "externalRequests": []
+}

@@ -27,12 +27,12 @@
 <path d="M27.2274 11.6136C28.4759 11.6136 29.488 10.602 29.488 9.35418C29.488 8.10632 28.4759 7.09473 27.2274 7.09473C25.9789 7.09473 24.9668 8.10632 24.9668 9.35418C24.9668 10.602 25.9789 11.6136 27.2274 11.6136Z" fill="#FB010B"/>
 <path d="M29.6387 8.2998L32.7532 9.50484L31.4974 11.1618H29.287C29.4763 10.9359 29.6288 10.6818 29.7391 10.4086H30.0908C30.4927 10.4086 30.4927 9.65548 29.9903 9.65548H29.9401C29.9546 9.1855 29.851 8.7194 29.6387 8.2998Z" fill="#FB010B"/>
 </svg><span>SLIPSTREAM</span></a>
-<a class="header-link" href="../../44-interactive-launch/index.html#interactive">← Back to Interactive</a>
+<a class="header-link" href="../index.html">← All games / local leaderboard</a>
 </header>
 <main>
 <section class="intro" aria-labelledby="title">
 <div><p class="eyebrow">SLIPSTREAM INTERACTIVE / ORIGINAL MINI GAME</p><h1 id="title">Lights Out.</h1><p>Five lights. One cue. Wait for the blackout, then react. Find your rhythm over five rounds.</p></div>
-<span class="local-tag">No sign-in. No leaderboard. Just your run.</span>
+<span class="local-tag">No sign-in. Local scores only.</span>
 </section>
 <div class="layout">
 <div>
@@ -268,5 +268,56 @@ byId("clear").addEventListener("click",function(){
 });
 paintHistory();render(engine.snapshot());
 })();
+</script>
+
+
+
+
+
+
+
+<script id="arcade-score-bridge">
+(function(root){
+'use strict';
+var DEFINITIONS=[
+{id:'lights-out',name:'Lights Out',category:'REACTION',description:'Five red lights. One cue. Find your clean-start rhythm.',unit:'ms',lower:true,accent:'#fb010b'},
+{id:'grid-pulse',name:'Grid Pulse',category:'FOCUS',description:'Read the symbol. Find the matching tile. Hold when asked.',unit:'ms',lower:true,accent:'#72dbc3'},
+{id:'paddock-words',name:'Paddock Words',category:'WORD PUZZLE',description:'An original racing clue. Five guesses. One daily word.',unit:'guesses',lower:true,accent:'#dfb674'},
+{id:'apex-switch',name:'Apex Switch',category:'ARCADE',description:'Find the open lane. Pass the gates. Keep the run clean.',unit:'gates',lower:false,accent:'#85aaff'},
+{id:'pit-stop-rhythm',name:'Pit Stop Rhythm',category:'PRECISION',description:'Four wheels. Four moments. Stop the marker in the zone.',unit:'pts',lower:false,accent:'#c0a1f4'},
+{id:'flag-sprint',name:'Flag Sprint',category:'KNOWLEDGE',description:'Ten flag calls. Pick the response, then learn why.',unit:'pts',lower:false,accent:'#f3bb7b'}];
+var WORDS=[
+['BRAKE','Used to reduce speed before a corner.'],['TYRES','The car’s contact with the track; compounds change grip.'],['SLICK','A dry-weather tyre with no tread grooves.'],['TRACK','The course on which a race takes place.'],['SPEED','Distance covered per unit of time.'],['FLAGS','Visual signals used to communicate with drivers.'],['POLES','First starting-grid positions earned in qualifying.'],['CHICANE','A linked sequence of tight corners that changes direction.'],['SECTOR','One of the timed sections into which a lap is divided.'],['PODIUM','The place where the top three finishers celebrate.'],['GARAGE','The team’s working space beside the pit lane.'],['STINT','A continuous spell of driving between stops.'],['DRAFT','Following in another car’s wake to reduce drag.'],['TORQUE','The turning force produced by an engine or motor.'],['CAMBER','The angle of a wheel relative to vertical.'],['MARBLES','Loose pieces of tyre rubber that collect off the racing line.'],['PITLANE','The controlled lane where teams service their cars.'],['KERB','The raised edging beside parts of the track.'],['PADDOCK','The working area behind the garages.'],['VISOR','The clear protective panel on a helmet.'],['HELMET','Protective headwear worn by a driver.'],['CLUTCH','The mechanism that connects or disconnects engine drive.'],['ENGINE','The machine that converts energy into mechanical power.'],['HYBRID','A power system that combines combustion and electrical energy.'],['APEX','The inner point of a corner a driver aims to pass close to.'],['GRID','The arranged starting positions before a race.']];
+var FLAGS=[
+{flag:'yellow',title:'Single yellow',q:'A single waved yellow flag appears. What is the correct response?',answers:['Slow down, do not overtake, be ready to change direction.','Keep full speed until the next corner.','Overtake if the car ahead is slower.'],correct:0,why:'A single yellow warns of danger beside or partly on the track. Reduce speed and do not overtake.'},
+{flag:'double-yellow',title:'Double yellow',q:'Two yellow flags are waved. What should you be prepared to do?',answers:['Use the full racing line at full speed.','Slow significantly and be prepared to change direction or stop.','Make a mandatory pit stop on this lap.'],correct:1,why:'Double yellow signals a more serious hazard. Be ready to change direction or stop; overtaking is prohibited.'},
+{flag:'red',title:'Red flag',q:'The session is stopped with a red flag. What is the safe response?',answers:['Race back to the line.','Overtake before slowing down.','Slow down and follow race-control instructions.'],correct:2,why:'A red flag stops the session. Drivers must slow down and follow the applicable race-control procedure.'},
+{flag:'green',title:'Green flag',q:'What does a green flag generally indicate after a yellow-flag area?',answers:['The track is clear beyond the flagged area.','A slow vehicle is ahead.','The session has ended.'],correct:0,why:'Green is used to indicate that the track is clear. It can mark the end of a local yellow-flag zone.'},
+{flag:'blue',title:'Blue flag',q:'During a race, a blue flag tells a driver about to be lapped to…',answers:['Defend the position at all costs.','Allow the following car to pass at the earliest opportunity.','Stop on the racing line.'],correct:1,why:'In a race, blue flags are shown to a driver about to be lapped. The following car must be allowed through.'},
+{flag:'chequered',title:'Chequered flag',q:'What does the chequered flag signal?',answers:['A technical problem with a car.','The start of a safety-car period.','The end of a race or session.'],correct:2,why:'The black-and-white chequered flag signals the end of a race or session.'},
+{flag:'white',title:'White flag',q:'What does a waved white flag warn about?',answers:['A much slower vehicle on this section of track.','One lap remaining in every competition.','A compulsory tyre change.'],correct:0,why:'The white flag warns of a much slower vehicle on the section of track controlled by that flag point.'},
+{flag:'black-orange',title:'Black / orange disc',q:'Shown with a driver’s number, this flag indicates…',answers:['A new fastest lap.','A mechanical problem requiring a return to the pits.','Permission to exceed track limits.'],correct:1,why:'The black flag with an orange disc warns of a potentially dangerous mechanical problem. The driver must stop at the pits on the next lap.'},
+{flag:'black-white',title:'Black / white diagonal',q:'What is this diagonal black-and-white flag used for?',answers:['Ending qualifying.','Calling every car into the pits.','A warning for unsporting conduct or an action that can bring a penalty if repeated.'],correct:2,why:'This is a warning for unsporting conduct or for an action that may bring a penalty if repeated.'},
+{flag:'black',title:'Black flag',q:'A black flag is shown with a driver’s number. What does it require?',answers:['Stop at the pits the next time the driver approaches the pit entry.','Drive one extra lap at full speed.','Treat it as a weather forecast.'],correct:0,why:'The black flag orders the identified driver to stop at the pits on the next approach. Follow officials’ instructions.'}
+];
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function rng(seed){var n=seed>>>0||1234567;return function(){n^=n<<13;n^=n>>>17;n^=n<<5;return(n>>>0)/4294967296;};}
+function day(d){return(d||new Date()).toISOString().slice(0,10);}
+function feedback(answer,guess){answer=answer.toUpperCase();guess=guess.toUpperCase();if(answer.length!==guess.length)throw Error('Length mismatch');var out=Array(answer.length).fill('absent'),bag={};for(var i=0;i<answer.length;i++){if(answer[i]===guess[i])out[i]='correct';else bag[answer[i]]=(bag[answer[i]]||0)+1;}for(var j=0;j<guess.length;j++){if(out[j]!=='correct'&&bag[guess[j]]>0){out[j]='present';bag[guess[j]]--;}}return out;}
+function rhythmScore(position,target){return Math.round(Math.max(0,1-Math.abs(position-target)/.30)*100);}
+function flagScore(correct,elapsed){return correct?1000+Math.round(Math.max(0,1-Math.max(0,Math.min(elapsed,10000))/10000)*100):0;}
+function ordered(records,game){var def=DEFINITIONS.find(function(g){return g.id===game;});return records.filter(function(r){return r.game===game;}).slice().sort(function(a,b){return(def.lower?a.score-b.score:b.score-a.score)||a.at.localeCompare(b.at);});}
+var KEY='slipstream.arcade.v1',memory=[],available=true;
+function clean(r){return r&&DEFINITIONS.some(function(g){return g.id===r.game;})&&typeof r.id==='string'&&r.id.length<160&&Number.isFinite(r.score)&&r.score>=0&&r.score<1000000&&typeof r.at==='string'&&Number.isFinite(Date.parse(r.at))&&['practice','daily'].includes(r.mode);}
+function records(){if(!available)return memory.slice();try{var a=JSON.parse(localStorage.getItem(KEY)||'[]');memory=Array.isArray(a)?a.filter(clean).slice(-300):[];return memory.slice();}catch(e){available=false;return memory.slice();}}
+function record(r){if(!clean(r))return false;var a=records();if(a.some(function(x){return x.id===r.id;}))return false;a.push(r);a=a.slice(-300);memory=a;if(available)try{localStorage.setItem(KEY,JSON.stringify(a));}catch(e){available=false;}return true;}
+function clear(){memory=[];try{localStorage.removeItem(KEY);}catch(e){available=false;}}
+function storageGet(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}}
+function storageSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){return false;}}
+var api={games:DEFINITIONS,words:WORDS,flags:FLAGS,hash:hash,rng:rng,day:day,feedback:feedback,rhythmScore:rhythmScore,flagScore:flagScore,ordered:ordered,records:records,record:record,clear:clear,storageGet:storageGet,storageSet:storageSet,storageAvailable:function(){return available;}};
+if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SlipstreamArcade=api;
+})(globalThis);
+
+(function(){var saved=-1;var old=window.slipstreamReactionGame.onChange;window.slipstreamReactionGame.onChange=function(s){old(s);if(s.state==='complete'&&s.sessionId!==saved){saved=s.sessionId;if(s.summary.valid===5){SlipstreamArcade.record({id:'lights-out-'+Date.now()+'-'+s.sessionId,game:'lights-out',score:s.summary.median,mode:'practice',at:new Date().toISOString()});document.getElementById('toast').textContent='Five clean starts: this run is also on your local arcade leaderboard.';}else document.getElementById('toast').textContent='Run saved in recent history. Arcade ranking needs five clean starts.';}};})();
 </script>
 </body></html>

@@ -1,5 +1,7 @@
 # Slipstream — Lights Out
 
+Batch 45 update: [all six games](../index.html) now share a [local arcade board](../leaderboard.html). The reaction engine is preserved. Only five-clean-start runs enter that board; mixed runs remain in the existing recent history. No online ranking or other-player scores are connected. Use [Run-Slipstream-Arcade.command](../Run-Slipstream-Arcade.command) for a consistent local origin across the game files.
+
 Open **index.html** directly in a browser, or double-click **Run-Lights-Out.command** on macOS. It needs no installation, server or Internet connection.
 
 Five red light groups build up, followed by a random hold. Tap the reaction area or press **Space** when every red light goes out. A run is **five attempts**; false starts count as attempts but are excluded from the median and best valid time. Leaving the tab cancels the active round without counting it.
