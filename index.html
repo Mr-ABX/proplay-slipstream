@@ -1,0 +1,3517 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slipstream — F1 Ad Strategy & Monetization Prototype</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Clean Icon Font -->
+  <!-- Pure Local SVGs Used Everywhere (Zero Font Dependencies) -->
+  
+  <style>
+    :root {
+      /* Dark Theme (04 / MAJOR SCREENS — Dark • current 2:488, 2:618, 2:872) */
+      --bg-canvas: #06070B;
+      --bg-surface: #0E1219;
+      --bg-surface-elevated: #151A24;
+      --bg-surface-subtle: #10141D;
+      --bg-glass: rgba(14, 18, 25, 0.88);
+      --text-primary: #F5F7FA;
+      --text-secondary: #9BA3B2;
+      --text-muted: #647082;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-card: rgba(255, 255, 255, 0.09);
+      --accent-red: #E10600;
+      --accent-red-bright: #FF2424;
+      --accent-red-glow: rgba(225, 6, 0, 0.35);
+      --ad-highlight-bg: rgba(225, 6, 0, 0.12);
+      --ad-highlight-border: #E10600;
+      --ad-badge-bg: #E10600;
+      --ad-badge-text: #FFFFFF;
+      --nav-bg: rgba(10, 13, 19, 0.94);
+      --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    [data-phone-theme="light"] {
+      /* Light Theme (05 / MAJOR SCREENS — Light • refined 137:9690, 137:9820) */
+      --bg-canvas: #F4F5F8;
+      --bg-surface: #FFFFFF;
+      --bg-surface-elevated: #F8F9FC;
+      --bg-surface-subtle: #EEF1F6;
+      --bg-glass: rgba(255, 255, 255, 0.92);
+      --text-primary: #0D1117;
+      --text-secondary: #4B5565;
+      --text-muted: #6E7787;
+      --border-subtle: rgba(15, 23, 42, 0.08);
+      --border-card: rgba(15, 23, 42, 0.10);
+      --accent-red: #E10600;
+      --accent-red-bright: #D90400;
+      --accent-red-glow: rgba(225, 6, 0, 0.25);
+      --ad-highlight-bg: rgba(225, 6, 0, 0.08);
+      --ad-highlight-border: #E10600;
+      --ad-badge-bg: #E10600;
+      --ad-badge-text: #FFFFFF;
+      --nav-bg: rgba(255, 255, 255, 0.96);
+      --shadow-card: 0 6px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #040508;
+      background-image: 
+        radial-gradient(circle at 50% 10%, rgba(225, 6, 0, 0.14), transparent 45%),
+        radial-gradient(circle at 15% 90%, rgba(20, 28, 45, 0.5), transparent 40%),
+        radial-gradient(circle at 85% 80%, rgba(225, 6, 0, 0.08), transparent 35%);
+      color: #F5F7FA;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    /* Full-Height Center Stage with zero scrolling outside the phone */
+    .viewport-stage {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 12px;
+    }
+
+    /* Floating Top Left / Right Off-Canvas Trigger Buttons */
+    .trigger-bar {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      right: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      z-index: 50;
+    }
+
+    
+    .offcanvas-trigger-btn {
+      pointer-events: auto;
+      background: rgba(14, 18, 25, 0.92);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: #F5F7FA;
+      padding: 9px 16px;
+      border-radius: 99px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      user-select: none;
+    }
+
+    .offcanvas-trigger-btn:hover {
+      background: #171E2B;
+      border-color: rgba(225, 6, 0, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .offcanvas-trigger-btn.active {
+      background: rgba(225, 6, 0, 0.16);
+      border-color: #E10600;
+      box-shadow: 0 0 20px rgba(225, 6, 0, 0.35);
+      color: #FFFFFF;
+    }
+
+    .drawer-pill-state {
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #9BA3B2;
+      transition: all 0.2s;
+    }
+
+    .offcanvas-trigger-btn.active .drawer-pill-state {
+      background: #E10600;
+      color: #FFFFFF;
+    }
+
+    /* Backdrop Dimmer for Off-Canvas */
+    .offcanvas-backdrop {
+      display: none !important;
+      pointer-events: none !important;
+    }
+
+    /* Off-Canvas Drawers (Left & Right) */
+    .offcanvas-drawer {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 420px;
+      max-width: 90vw;
+      background: #0B0E14;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .offcanvas-left {
+      left: 0;
+      transform: translateX(-105%);
+      border-radius: 0 24px 24px 0;
+    }
+
+    .offcanvas-right {
+      right: 0;
+      transform: translateX(105%);
+      border-radius: 24px 0 0 24px;
+    }
+
+    .offcanvas-left.open,
+    .offcanvas-right.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 20px 22px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .drawer-close-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #CBD5E1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s;
+    }
+
+    .drawer-close-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      color: #FFFFFF;
+    }
+
+    .drawer-body {
+      padding: 20px 22px;
+      overflow-y: auto;
+      overflow-y: overlay;
+      flex: 1;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+    }
+
+    .drawer-body::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    .drawer-body::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .drawer-body::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 99px;
+    }
+
+    .drawer-body::-webkit-scrollbar-thumb:hover {
+      background: var(--accent-red);
+    }
+
+    /* Controls Styling */
+    .control-card {
+      background: #11151F;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+
+    .control-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9BA3B2;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .segmented-control {
+      display: flex;
+      background: #080A0E;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 3px;
+      border-radius: 9px;
+      gap: 3px;
+    }
+
+    .seg-btn {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #8A94A6;
+      padding: 7px 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      border-radius: 7px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s;
+    }
+
+    .seg-btn.active {
+      background: #19202E;
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+
+    .seg-btn.active-red {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(225, 6, 0, 0.4);
+    }
+
+    /* Telemetry UK-Focused Metrics */
+    .telemetry-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .telemetry-box {
+      background: #0C1017;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+
+    .telemetry-num {
+      font-family: 'Manrope', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .telemetry-num.green { color: #32D74B; }
+    .telemetry-num.gold { color: #FFD60A; }
+    .telemetry-num.red { color: #FF453A; }
+
+    .telemetry-lbl {
+      font-size: 10px;
+      color: #8A94A6;
+      margin-top: 2px;
+    }
+
+    /* Phone Mockup Container (Responsive Auto-Scale to Fit Exact Viewport) */
+    .phone-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      max-height: 100%;
+      user-select: none;
+    }
+
+    .phone-bezel {
+      width: 404px;
+      height: 852px;
+      background: #020305;
+      border-radius: 54px;
+      padding: 8px;
+      border: 3px solid #232836;
+      box-shadow: 
+        0 30px 90px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(255, 255, 255, 0.06) inset;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transform-origin: center center;
+    }
+
+    .phone-viewport {
+      width: 388px;
+      height: 836px;
+      background: var(--bg-canvas);
+      color: var(--text-primary);
+      border-radius: 46px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+
+    /* Status Bar with Dynamic Island */
+    .ios-statusbar {
+      height: 44px;
+      padding: 12px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13.5px;
+      font-weight: 700;
+      z-index: 30;
+      flex-shrink: 0;
+      color: var(--text-primary);
+    }
+
+    .dynamic-island {
+      width: 114px;
+      height: 28px;
+      background: #000000;
+      border-radius: 99px;
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 35;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .status-icons {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+    }
+
+    /* Scrollable App Container */
+    .app-scroll {
+      flex: 1;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding-bottom: 84px;
+      position: relative;
+      scroll-behavior: smooth;
+    }
+
+    .app-scroll::-webkit-scrollbar {
+      width: 0;
+    }
+
+    /* Cinematic Header Artwork Arc */
+    .header-arc-bg {
+      position: absolute;
+      top: -44px;
+      left: 0;
+      width: 388px;
+      height: 210px;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .header-arc-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+    }
+
+    /* Brand Top Row */
+    .brand-top-row {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 18px 4px;
+    }
+
+    .brand-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-logo-wrap img {
+      height: 22px;
+      width: auto;
+    }
+
+    .top-icon-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .circle-icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-card);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .circle-icon-btn:hover {
+      border-color: var(--accent-red);
+      transform: translateY(-1px);
+    }
+
+    .circle-icon-btn i {
+      font-size: 16px;
+    }
+
+    .page-heading-block {
+      position: relative;
+      z-index: 2;
+      padding: 4px 18px 14px;
+    }
+
+    .page-kicker {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 2px;
+    }
+
+    .page-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: var(--text-primary);
+    }
+
+    .page-sub {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    /* Section Heading with Red Vertical Bar */
+    .sec-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 18px 10px;
+    }
+
+    .sec-title-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-red-bar {
+      width: 3.5px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--accent-red);
+    }
+
+    .sec-title-text {
+      font-family: 'Manrope', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .sec-link {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    .sec-link:hover {
+      color: var(--accent-red);
+    }
+
+    /* Next Race Hero Card (Home) */
+    .race-hero-card {
+      margin: 0 18px;
+      border-radius: 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      z-index: 2;
+    }
+
+    .race-art-top {
+      position: relative;
+      height: 194px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: #FFFFFF;
+    }
+
+    .race-art-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    .race-art-grad {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8,10,14,0.2) 0%, rgba(8,10,14,0.72) 65%, rgba(14,18,25,0.98) 100%);
+      z-index: 1;
+    }
+
+    .race-art-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .next-race-pill {
+      position: absolute;
+      top: 14px;
+      left: 16px;
+      z-index: 2;
+      background: rgba(18, 10, 12, 0.85);
+      border: 1px solid rgba(225, 6, 0, 0.5);
+      padding: 4px 10px;
+      border-radius: 99px;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #FF3B30;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pulse-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #FF3B30;
+      box-shadow: 0 0 8px #FF3B30;
+    }
+
+    .race-gp-name {
+      font-family: 'Manrope', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .race-meta-line {
+      font-size: 11.5px;
+      color: #C4CBD8;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 3px;
+    }
+
+    .race-meta-line i {
+      font-size: 12px;
+      color: var(--accent-red-bright);
+    }
+
+    .race-session-bar {
+      padding: 12px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--bg-surface);
+    }
+
+    .session-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .session-flag-box {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(225, 6, 0, 0.14);
+      color: #FF3B30;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .session-kicker {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .session-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .session-time {
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+
+    .countdown-right {
+      text-align: right;
+    }
+
+    .countdown-boxes {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 3px;
+    }
+
+    .cd-unit {
+      text-align: center;
+      min-width: 28px;
+    }
+
+    .cd-num {
+      font-family: 'Manrope', sans-serif;
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.1;
+    }
+
+    .cd-lbl {
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+    }
+
+    .race-actions-row {
+      padding: 0 16px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .view-race-pill {
+      flex: 1;
+      height: 38px;
+      border-radius: 99px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-card);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5px 0 14px;
+      color: var(--text-primary);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .red-circle-arrow {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+    }
+
+    /* Top Story Hero Card */
+    .top-story-card {
+      margin: 0 18px;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      height: 200px;
+      border: 1px solid var(--border-card);
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+    }
+
+    .top-story-card.tall {
+      height: 246px;
+    }
+
+    .top-story-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .top-story-card:hover .top-story-img {
+      transform: scale(1.03);
+    }
+
+    .top-story-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(8,10,14,0.12) 0%, rgba(8,10,14,0.65) 55%, rgba(8,10,14,0.96) 100%);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .story-badge-red {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 99px;
+      align-self: flex-start;
+    }
+
+    .story-meta-kicker {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #FF453A;
+      margin-bottom: 4px;
+    }
+
+    .story-headline {
+      font-family: 'Manrope', sans-serif;
+      font-size: 15.5px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #FFFFFF;
+      padding-right: 38px;
+    }
+
+    .story-corner-btn {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: rgba(14, 18, 25, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    /* ============================================================================
+       PURE RED ATTENTION-GRABBING NATIVE AD COMPONENT
+       ============================================================================ */
+    .native-ad-slot {
+      margin: 14px 18px 6px;
+      border-radius: 16px;
+      background: var(--ad-highlight-bg);
+      border: 1.5px solid var(--ad-highlight-border);
+      padding: 13px 14px;
+      position: relative;
+      box-shadow: 0 8px 24px var(--accent-red-glow);
+      transition: all 0.2s ease;
+    }
+
+    .ad-attribution-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .ad-attr-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ad-badge-pill {
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: var(--ad-badge-bg);
+      color: var(--ad-badge-text);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ad-sponsor-name {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .ad-choices-btn {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid var(--text-secondary);
+      color: var(--text-secondary);
+      font-size: 10px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    .ad-compact-body {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .ad-icon-tile {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-red);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(225, 6, 0, 0.45);
+    }
+
+    .ad-copy-col {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .ad-headline {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 2px;
+    }
+
+    .ad-subtext {
+      font-size: 11px;
+      color: var(--text-secondary);
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .ad-cta-compact {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      padding: 8px 13px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform 0.12s, box-shadow 0.15s;
+    }
+
+    .ad-cta-compact:hover {
+      transform: scale(1.03);
+      box-shadow: 0 4px 14px var(--accent-red-glow);
+    }
+
+    /* Standings Card (Home) */
+    .ranking-card {
+      margin: 0 18px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .ranking-row {
+      display: flex;
+      align-items: center;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      gap: 12px;
+    }
+
+    .ranking-row:last-child {
+      border-bottom: none;
+    }
+
+    .rank-num {
+      width: 16px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-secondary);
+    }
+
+    .driver-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      object-fit: cover;
+      background: #1A202C;
+    }
+
+    .team-logo-img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+    }
+
+    .rank-info {
+      flex: 1;
+    }
+
+    .rank-first {
+      font-size: 10.5px;
+      color: var(--text-secondary);
+    }
+
+    .rank-main {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .rank-sub {
+      font-size: 10.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .pts-pill {
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 5px 10px;
+      text-align: center;
+      min-width: 54px;
+    }
+
+    .pts-val {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .pts-lbl {
+      font-size: 8px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    /* Horizontal Filter Pills (News & Wallpapers) */
+    .filter-scroll-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 18px 14px;
+      overflow-x: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .filter-scroll-row::-webkit-scrollbar {
+      height: 0;
+    }
+
+    .filter-pill {
+      padding: 7px 14px;
+      border-radius: 99px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-pill.active {
+      background: var(--accent-red);
+      color: #FFFFFF;
+      border-color: var(--accent-red);
+      box-shadow: 0 4px 12px rgba(225, 6, 0, 0.35);
+    }
+
+    /* News Horizontal Carousel */
+    .stories-carousel {
+      display: flex;
+      gap: 10px;
+      padding: 0 18px 6px;
+      overflow-x: auto;
+    }
+
+    .stories-carousel::-webkit-scrollbar {
+      height: 0;
+    }
+
+    .mini-story-card {
+      width: 144px;
+      flex-shrink: 0;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 14px;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .mini-story-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-red);
+    }
+
+    .mini-story-thumb {
+      height: 92px;
+      position: relative;
+    }
+
+    .mini-story-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .mini-time-tag {
+      position: absolute;
+      top: 6px;
+      left: 8px;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: #FFFFFF;
+      background: rgba(8, 10, 14, 0.65);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .mini-story-body {
+      padding: 9px 10px 10px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .mini-cat {
+      font-size: 9px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--accent-red);
+      margin-bottom: 3px;
+    }
+
+    .mini-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+      flex: 1;
+    }
+
+    .mini-hash {
+      font-size: 9.5px;
+      color: var(--text-muted);
+    }
+
+    /* Feed Story Row */
+    .feed-story-row {
+      margin: 0 18px 10px;
+      padding: 11px;
+      border-radius: 15px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      transition: border-color 0.15s;
+    }
+
+    .feed-story-row:hover {
+      border-color: var(--accent-red);
+    }
+
+    .feed-thumb {
+      width: 82px;
+      height: 68px;
+      border-radius: 10px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bg-surface-elevated);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    /* Subpage Top Navigation */
+    .inner-topbar {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 18px 12px;
+    }
+
+    .inner-back-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .inner-bar-label {
+      font-family: 'Manrope', sans-serif;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    /* News Source-Link Subpage (52:3179) */
+    .publisher-row {
+      margin: 4px 18px 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .pub-icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+    }
+
+    .timetable-glance-card {
+      margin: 14px 18px 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+
+    .glance-row {
+      display: flex;
+      align-items: center;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--border-subtle);
+      gap: 12px;
+    }
+
+    .glance-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .glance-day-num {
+      font-family: 'Manrope', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      width: 30px;
+      color: var(--text-primary);
+    }
+
+    .glance-day-name {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      width: 32px;
+    }
+
+    .glance-session {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .external-open-btn {
+      margin: 12px 18px 8px;
+      width: calc(100% - 36px);
+      height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(160, 12, 12, 0.6) 0%, rgba(95, 8, 8, 0.78) 100%);
+      border: 1px solid var(--accent-red);
+      color: #FFFFFF;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(225, 6, 0, 0.25);
+      transition: all 0.15s ease;
+    }
+
+    .external-open-btn:hover {
+      background: linear-gradient(180deg, rgba(200, 16, 16, 0.8) 0%, rgba(130, 10, 10, 0.9) 100%);
+      transform: translateY(-1px);
+    }
+
+    /* ============================================================================
+       MORE SCREEN (FIGMA 2:872)
+       ============================================================================ */
+    .more-wallpaper-card {
+      margin: 0 18px 16px;
+      height: 126px;
+      border-radius: 18px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid var(--border-card);
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+    }
+
+    .more-wallpaper-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+
+    .more-wallpaper-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .more-wallpaper-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(6,7,11,0.92) 0%, rgba(6,7,11,0.65) 55%, rgba(6,7,11,0.2) 100%);
+      padding: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .settings-group {
+      margin: 0 18px 16px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .settings-group-kicker {
+      padding: 10px 18px 6px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .settings-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-subtle);
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .settings-row:last-child {
+      border-bottom: none;
+    }
+
+    .settings-row:hover {
+      background: var(--bg-surface-elevated);
+    }
+
+    .settings-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .settings-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--bg-surface-elevated);
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .settings-label {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .settings-sub {
+      font-size: 11px;
+      color: var(--text-secondary);
+    }
+
+    /* iOS Toggle Switch */
+    .ios-switch {
+      position: relative;
+      display: inline-block;
+      width: 44px;
+      height: 26px;
+    }
+
+    .ios-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #2A3142;
+      transition: 0.25s;
+      border-radius: 99px;
+    }
+
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 20px;
+      width: 20px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: 0.25s;
+      border-radius: 50%;
+    }
+
+    input:checked + .slider {
+      background-color: var(--accent-red);
+    }
+
+    input:checked + .slider:before {
+      transform: translateX(18px);
+    }
+
+    /* Wallpapers Grid (53:3499) */
+    .wallpapers-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 0 18px 16px;
+    }
+
+    .wall-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 16px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+      position: relative;
+    }
+
+    .wall-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-red);
+    }
+
+    .wall-thumb-wrap {
+      height: 196px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .wall-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .wall-status-pill {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      padding: 3px 8px;
+      border-radius: 99px;
+      font-size: 9px;
+      font-weight: 800;
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .wall-status-pill.locked {
+      background: rgba(10, 13, 18, 0.78);
+      border: 1px solid rgba(255, 214, 10, 0.45);
+      color: #FFD60A;
+    }
+
+    .wall-status-pill.unlocked {
+      background: rgba(16, 48, 28, 0.85);
+      border: 1px solid rgba(50, 215, 75, 0.5);
+      color: #32D74B;
+    }
+
+    .wall-card-info {
+      padding: 10px 12px 12px;
+    }
+
+    .wall-card-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 2px;
+    }
+
+    .wall-card-meta {
+      font-size: 10.5px;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .wall-card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 6px;
+    }
+
+    .wall-tag-chip {
+      font-size: 9px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--bg-surface-elevated);
+      color: var(--text-secondary);
+    }
+
+    /* Wallpaper Phone Crop Preview (53:3500) */
+    .phone-crop-preview-wrap {
+      width: 224px;
+      height: 368px;
+      margin: 6px auto 14px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      position: relative;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    .phone-crop-preview-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lockscreen-clock-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.35) 0%, transparent 45%, rgba(0,0,0,0.45) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 28px;
+      color: #FFFFFF;
+      pointer-events: none;
+    }
+
+    .ls-date {
+      font-size: 10px;
+      font-weight: 600;
+      opacity: 0.9;
+    }
+
+    .ls-time {
+      font-family: 'Manrope', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+    }
+
+    .rewarded-unlock-btn {
+      margin: 8px 18px;
+      width: calc(100% - 36px);
+      height: 48px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #E10600 0%, #9E0400 100%);
+      border: 1px solid #FF453A;
+      color: #FFFFFF;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 8px 24px rgba(225, 6, 0, 0.35);
+      transition: transform 0.15s;
+    }
+
+    .rewarded-unlock-btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .rewarded-unlock-btn.unlocked-btn {
+      background: linear-gradient(135deg, #15803D 0%, #166534 100%);
+      border-color: #32D74B;
+      box-shadow: 0 8px 24px rgba(50, 215, 75, 0.25);
+    }
+
+    .secondary-action-btn {
+      background: var(--bg-surface-elevated);
+      border: 1px solid var(--border-card);
+      color: var(--text-primary);
+      height: 42px;
+      border-radius: 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* Bottom 5-Tab Navigation Bar */
+    .bottom-navbar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 72px;
+      background: var(--nav-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border-card);
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.35);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      padding: 6px 6px 14px;
+      z-index: 40;
+      overflow: hidden;
+    }
+
+    .nav-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: var(--text-secondary);
+      font-size: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 12px;
+      position: relative;
+      background: none;
+      border: none;
+      transition: color 0.15s;
+    }
+
+    .nav-tab i {
+      font-size: 18px;
+    }
+
+    .nav-tab.active {
+      color: var(--accent-red);
+    }
+
+    .nav-tab.active::after {
+      content: '';
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      position: absolute;
+      bottom: 2px;
+    }
+
+    .nav-tab.disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* Rewarded Video Modal */
+    .rewarded-modal-overlay {
+      position: absolute;
+      inset: 0;
+      background: #06080C;
+      z-index: 80;
+      display: none;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 48px 18px 24px;
+      color: #FFFFFF;
+    }
+
+    .rewarded-modal-overlay.open {
+      display: flex;
+    }
+
+    /* Developer Playbook Drawer Styling */
+    .playbook-step {
+      background: #11151F;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .playbook-step h4 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .playbook-step p {
+      font-size: 12px;
+      color: #9BA3B2;
+      line-height: 1.5;
+    }
+
+    .playbook-step ul {
+      padding-left: 18px;
+      margin-top: 6px;
+      font-size: 11.5px;
+      color: #9BA3B2;
+      line-height: 1.5;
+    }
+
+    .code-pill {
+      font-family: monospace;
+      font-size: 11px;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: #FF5A52;
+    }
+  
+    .luc-icon, .icon-svg-wrapper {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      vertical-align: middle;
+      color: inherit;
+    }
+    .icon-svg-wrapper svg, .luc-icon svg {
+      width: 1em;
+      height: 1em;
+      fill: none;
+      stroke: currentColor;
+    }
+    .nav-tab svg {
+      width: 22px;
+      height: 22px;
+      stroke-width: 2;
+      display: block;
+      margin: 0 auto;
+    }
+    .circle-icon-btn svg {
+      width: 17px;
+      height: 17px;
+    }
+    .subad-action-pill svg, .drawer-title svg {
+      width: 16px;
+      height: 16px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- FLOATING OFF-CANVAS TRIGGER BUTTONS (Zero Screen Clutter) -->
+  <div class="trigger-bar">
+    <button class="offcanvas-trigger-btn" id="btn-toggle-left" onclick="toggleDrawer('left')" title="Toggle Controls & UK Telemetry (or press [ key)">
+      <span class="icon-svg-wrapper icon-sliders" style="color:var(--accent-red);"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="1" x2="7" y1="14" y2="14"/><line x1="9" x2="15" y1="8" y2="8"/><line x1="17" x2="23" y1="16" y2="16"/></svg></span>
+      <span>Controls & UK AdMob Telemetry</span>
+      <span class="drawer-pill-state" id="left-pill-state">Open</span>
+    </button>
+    <button class="offcanvas-trigger-btn" id="btn-toggle-right" onclick="toggleDrawer('right')" title="Toggle Ad Strategy Playbook (or press ] key)">
+      <span class="icon-svg-wrapper icon-file-text" style="color:var(--accent-red);"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg></span>
+      <span>Ad Strategy Playbook</span>
+      <span class="drawer-pill-state" id="right-pill-state">Open</span>
+    </button>
+  </div>
+
+  <!-- BACKDROP DIMMER -->
+  <div class="offcanvas-backdrop" id="drawer-backdrop" onclick="closeAllDrawers()"></div>
+
+  <!-- LEFT OFF-CANVAS: AD CONTROLS & REAL UK ADMOB TELEMETRY -->
+  <aside class="offcanvas-drawer offcanvas-left" id="drawer-left">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <i class="icon-sliders" style="color:var(--accent-red);"></i>
+        <span>Ad Strategy & UK Telemetry</span>
+      </div>
+      <button class="drawer-close-btn" onclick="toggleDrawer('left')" title="Close Drawer (Esc)"><span class="icon-svg-wrapper icon-x"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span></button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Theme Switcher -->
+      <div class="control-card">
+        <div class="control-label">
+          <span>Theme (Figma Matched)</span>
+          <span id="theme-indicator" style="color:var(--accent-red);">Dark Current</span>
+        </div>
+        <div class="segmented-control">
+          <button class="seg-btn active" id="theme-dark-btn" onclick="setPhoneTheme('dark')">Dark Current (2:618)</button>
+          <button class="seg-btn" id="theme-light-btn" onclick="setPhoneTheme('light')">Light Refined (137:9820)</button>
+        </div>
+      </div>
+
+      <!-- In-Feed Ad Style -->
+      <div class="control-card">
+        <div class="control-label">
+          <span>In-Feed Native Ad Style</span>
+        </div>
+        <div class="segmented-control">
+          <button class="seg-btn active-red" id="adstyle-red" onclick="setAdStyle('red')">Pure Red (Attention)</button>
+          <button class="seg-btn" id="adstyle-subtle" onclick="setAdStyle('subtle')">Subtle Card</button>
+          <button class="seg-btn" id="adstyle-off" onclick="setAdStyle('off')">Hide Ads</button>
+        </div>
+      </div>
+
+      <!-- External News Subpage Banner Position -->
+      <div class="control-card">
+        <div class="control-label">
+          <span>External News Subpage Banner</span>
+        </div>
+        <div class="segmented-control">
+          <button class="seg-btn active-red" id="subad-before" onclick="setSubpageAdPos('before')">Before Button</button>
+          <button class="seg-btn" id="subad-after" onclick="setSubpageAdPos('after')">After Button</button>
+          <button class="seg-btn" id="subad-both" onclick="setSubpageAdPos('both')">Both</button>
+        </div>
+      </div>
+
+      <!-- Quick Screen Switcher -->
+      <div class="control-card">
+        <div class="control-label"><span>Quick Preview Screen</span></div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:6px;">
+          <button class="seg-btn active" onclick="navigateApp('home')">Home Screen</button>
+          <button class="seg-btn" onclick="navigateApp('news')">News Feed</button>
+          <button class="seg-btn" onclick="openNewsArticle('cota2026')">External News</button>
+          <button class="seg-btn" onclick="navigateApp('more')">More (Settings)</button>
+          <button class="seg-btn" style="grid-column:1/-1;" onclick="openWallpapersFromMore()">Wallpapers Gallery</button>
+        </div>
+      </div>
+
+      <!-- Impression Frequency Capping & Limit Control -->
+      <div class="control-card">
+        <div class="control-label">
+          <span>Impression Frequency Capping</span>
+          <span id="metric-cap-status" style="color:#32D74B; font-weight:700;">Unlimited</span>
+        </div>
+        <p style="font-size:11px; color:#8A94A6; margin-bottom:8px; line-height:1.4;">
+          Test session limits to protect user retention against ad fatigue.
+        </p>
+        <div class="segmented-control">
+          <button class="seg-btn active-red" id="cap-none" onclick="setAdCapLimit(0)">Unlimited</button>
+          <button class="seg-btn" id="cap-3" onclick="setAdCapLimit(3)">Max 3</button>
+          <button class="seg-btn" id="cap-5" onclick="setAdCapLimit(5)">Max 5</button>
+          <button class="seg-btn" id="cap-10" onclick="setAdCapLimit(10)">Max 10</button>
+        </div>
+      </div>
+
+      <!-- Real UK AdMob Telemetry Calculation & Reset -->
+      <div class="control-card">
+        <div class="control-label" style="display:flex; justify-content:space-between; align-items:center;">
+          <span>🇬🇧 UK AdMob Model (Real eCPM)</span>
+          <button onclick="resetTelemetry()" style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); color:#F5F7FA; font-size:10.5px; font-weight:700; padding:3px 10px; border-radius:99px; cursor:pointer; display:inline-flex; align-items:center; gap:5px; transition:all 0.15s;" onmouseover="this.style.background='#E10600'; this.style.borderColor='#E10600';" onmouseout="this.style.background='rgba(255,255,255,0.08)'; this.style.borderColor='rgba(255,255,255,0.15)';">
+            <span class="icon-svg-wrapper" style="width:12px; height:12px;"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>
+            <span>Reset to 0</span>
+          </button>
+        </div>
+        <p style="font-size:11px; color:#8A94A6; margin-bottom:10px; line-height:1.4;">
+          UK F1 demographic benchmarks: <strong>Native Ads: £4.50 eCPM ($5.85)</strong> | <strong>Rewarded: £18.00 eCPM ($23.40)</strong>. Formula: <code>Revenue = (Impressions × eCPM) / 1000</code>.
+        </p>
+
+        <!-- Dynamic Rate Sliders / Presets for Quick Testing -->
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; background:#080A0E; padding:8px 10px; border-radius:10px; border:1px solid rgba(255,255,255,0.06);">
+          <div>
+            <div style="font-size:9.5px; color:#9BA3B2; text-transform:uppercase; font-weight:700; margin-bottom:3px;">Native eCPM (£)</div>
+            <select onchange="setTelemetryRate('native', this.value)" style="width:100%; background:#11151F; color:#FFF; border:1px solid rgba(255,255,255,0.12); padding:4px 6px; border-radius:6px; font-size:11px; font-weight:700;">
+              <option value="4.50" selected>£4.50 (UK Benchmark)</option>
+              <option value="3.00">£3.00 (Conservative)</option>
+              <option value="6.50">£6.50 (High Tier-1)</option>
+              <option value="8.00">£8.00 (GP Weekend Surge)</option>
+            </select>
+          </div>
+          <div>
+            <div style="font-size:9.5px; color:#9BA3B2; text-transform:uppercase; font-weight:700; margin-bottom:3px;">Rewarded eCPM (£)</div>
+            <select onchange="setTelemetryRate('rewarded', this.value)" style="width:100%; background:#11151F; color:#FFF; border:1px solid rgba(255,255,255,0.12); padding:4px 6px; border-radius:6px; font-size:11px; font-weight:700;">
+              <option value="18.00" selected>£18.00 (UK Benchmark)</option>
+              <option value="12.00">£12.00 (Conservative)</option>
+              <option value="25.00">£25.00 (High Tier-1)</option>
+              <option value="32.00">£32.00 (GP Weekend Surge)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="telemetry-grid">
+          <div class="telemetry-box">
+            <div class="telemetry-num" id="metric-views">0</div>
+            <div class="telemetry-lbl">Total Screen Views</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-num" id="metric-impressions">0</div>
+            <div class="telemetry-lbl">Native In-Feed Impr.</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-num green" id="metric-rewards">0</div>
+            <div class="telemetry-lbl">Rewarded Videos</div>
+          </div>
+          <div class="telemetry-box">
+            <div class="telemetry-num gold" id="metric-ecpm">£0.00</div>
+            <div class="telemetry-lbl">Weighted eCPM</div>
+          </div>
+        </div>
+
+        <div style="margin-top:10px; padding:10px 12px; border-radius:10px; background:#080A0E; border:1px solid rgba(255,255,255,0.06); display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:11.5px; color:#9BA3B2;">Estimated Session Revenue</span>
+          <span style="font-family:'Manrope',sans-serif; font-size:15px; font-weight:800; color:#32D74B;" id="metric-rev">£0.0000</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- RIGHT OFF-CANVAS: DEVELOPER & TEAM AD STRATEGY PLAYBOOK -->
+  <aside class="offcanvas-drawer offcanvas-right" id="drawer-right">
+    <div class="drawer-header">
+      <div class="drawer-title">
+        <i class="icon-file-text" style="color:var(--accent-red);"></i>
+        <span>Ad Strategy Playbook (Developer Guide)</span>
+      </div>
+      <button class="drawer-close-btn" onclick="toggleDrawer('right')" title="Close Drawer (Esc)"><span class="icon-svg-wrapper icon-x"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></span></button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="playbook-step">
+        <h4>1. Sleek In-Feed Native Ads <span style="color:#32D74B; font-size:11px;">£4.50–£7.00 eCPM</span></h4>
+        <p>
+          Instead of intrusive banners or full-screen interstitials, use <strong>AdMob Native Advanced</strong> matching Figma component <span class="code-pill">52:3401</span>.
+        </p>
+        <ul>
+          <li><strong>Home Placement:</strong> Injected below <em>Latest News</em>, above <em>Top Drivers</em>.</li>
+          <li><strong>News Placement:</strong> Injected between the horizontal story carousel and <em>More News</em>.</li>
+          <li><strong>Pure Red Accent:</strong> Clear <span class="code-pill">Ad</span> badge + subtle pure red border to maximize contrast without breaking dark mode aesthetics.</li>
+        </ul>
+      </div>
+
+      <div class="playbook-step">
+        <h4>2. Pre-CTA Banner on External News <span style="color:#32D74B; font-size:11px;">High CTR (95% Viewability)</span></h4>
+        <p>
+          On news subpages (<span class="code-pill">52:3179</span>), users read the Slipstream summary and pause before tapping <em>"Open original on Formula1.com"</em>.
+        </p>
+        <ul>
+          <li><strong>Position:</strong> Placed directly <strong>above</strong> the primary red outbound button.</li>
+          <li><strong>AdMob Policy Guardrail:</strong> 16px vertical gap + distinct card container ensures Google bots never flag it as "accidental click encouragement".</li>
+        </ul>
+      </div>
+
+      <div class="playbook-step">
+        <h4>3. Rewarded Video for Wallpapers <span style="color:#FFD60A; font-size:11px;">£18.00–£30.00+ eCPM</span></h4>
+        <p>
+          100% user-opted value exchange. Replaces forced popups entirely.
+        </p>
+        <ul>
+          <li>Users browse wallpapers via <strong>More → Wallpapers</strong> and view 9:16 phone crops.</li>
+          <li>Tapping <em>"Watch Video Ad to Unlock"</em> initiates a 5s–15s AdMob Rewarded video.</li>
+          <li>Unlocks full HD download for the entire session.</li>
+        </ul>
+      </div>
+
+      <div class="playbook-step" style="background:rgba(225,6,0,0.06); border-color:rgba(225,6,0,0.3);">
+        <h4>⚡ Why Zero Full-Screen Interstitials Wins</h4>
+        <p>
+          F1 race fans open the app during live sessions for fast telemetry, standings, and timetables. A surprise interstitial causes instant uninstalls and low App Store ratings. Natural in-feed cards + rewarded wallpapers generate consistent, high-retention revenue.
+        </p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CENTER VIEWPORT STAGE: RESPONSIVE PHONE MOCKUP -->
+  <main class="viewport-stage">
+    <div class="phone-container" id="phone-container">
+      <div class="phone-bezel" id="phone-bezel">
+        <div class="phone-viewport" id="phone-viewport" data-phone-theme="dark">
+          
+          <!-- iOS Dynamic Island & Status Bar -->
+          <div class="dynamic-island"></div>
+          <div class="ios-statusbar">
+            <span>9:41</span>
+            <div class="status-icons">
+              <i class="icon-signal"></i>
+              <i class="icon-wifi"></i>
+              <i class="icon-battery-charging"></i>
+            </div>
+          </div>
+
+          <!-- SCROLLABLE APP CONTENT CONTAINER -->
+          <div class="app-scroll" id="app-scroll">
+            <!-- Rendered dynamically by renderApp() -->
+          </div>
+
+          <!-- REWARDED VIDEO AD FULLSCREEN MODAL (Inside Phone) -->
+          <div class="rewarded-modal-overlay" id="rewarded-modal">
+            <div>
+              <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:12px;">
+                <span style="background:rgba(255,255,255,0.12); padding:4px 10px; border-radius:99px; font-size:11px; font-weight:700;" id="video-timer-badge">Reward in 5s</span>
+                <div style="display:flex; gap:8px;">
+                  <button class="circle-icon-btn" style="width:30px; height:30px; background:rgba(255,255,255,0.1); color:#FFF;" onclick="toggleMuteAd()" id="mute-ad-btn"><i class="icon-volume-2"></i></button>
+                  <button class="circle-icon-btn" style="width:30px; height:30px; background:rgba(255,255,255,0.1); color:#FFF;" onclick="attemptCloseRewardedAd()"><i class="icon-x"></i></button>
+                </div>
+              </div>
+              <div style="width:100%; height:4px; background:rgba(255,255,255,0.15); border-radius:99px; overflow:hidden; margin-bottom:18px;">
+                <div id="video-progress-bar" style="width:0%; height:100%; background:var(--accent-red); transition:width 0.25s linear;"></div>
+              </div>
+            </div>
+
+            <div style="position:relative; border-radius:18px; overflow:hidden; height:400px; border:1px solid rgba(255,255,255,0.15); box-shadow:0 20px 50px rgba(0,0,0,0.6);">
+              <img id="rewarded-ad-img" src="assets/wall_crimson_motion.png" style="width:100%; height:100%; object-fit:cover;" alt="Ad Video" />
+              <div style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(0,0,0,0.88) 100%); display:flex; flex-direction:column; justify-content:flex-end; padding:18px;">
+                <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(225,6,0,0.9); padding:3px 9px; border-radius:6px; font-size:9.5px; font-weight:800; align-self:flex-start; margin-bottom:6px;">
+                  <span>ADMOB REWARDED VIDEO · UK DEMO</span>
+                </div>
+                <div style="font-family:'Manrope',sans-serif; font-size:20px; font-weight:800; line-height:1.15; margin-bottom:5px;">
+                  Silverstone Chrono 2026 Edition
+                </div>
+                <p style="font-size:11.5px; color:#D0D7E2; margin-bottom:10px;">
+                  Precision titanium motorsport telemetry watch. Built for British GP race timing.
+                </p>
+                <div id="reward-unlocked-banner" style="display:none; background:rgba(50,215,75,0.2); border:1px solid #32D74B; color:#32D74B; padding:8px 10px; border-radius:8px; font-size:11.5px; font-weight:700; text-align:center;">
+                  ✓ Reward Granted! Click below to claim your HD Wallpaper.
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <button id="claim-reward-btn" onclick="completeRewardedUnlock()" style="width:100%; height:46px; border-radius:12px; border:1px solid rgba(255,255,255,0.2); background:#1E2430; color:#8A94A6; font-family:'Manrope',sans-serif; font-size:13px; font-weight:800; cursor:not-allowed;">
+                Watch <span id="btn-sec-left">5</span>s to Unlock HD Wallpaper...
+              </button>
+              <div style="text-align:center; font-size:10px; color:#687285; margin-top:8px;">
+                Google AdMob Rewarded Video · 100% User Opt-In
+              </div>
+            </div>
+          </div>
+
+          <!-- CREDITS & USAGE MODAL SHEET -->
+          <div class="rewarded-modal-overlay" id="usage-sheet-modal" style="background:rgba(6,8,12,0.92); backdrop-filter:blur(14px); justify-content:flex-end; padding:20px;">
+            <div style="background:var(--bg-surface); border:1px solid var(--border-card); border-radius:20px; padding:18px; color:var(--text-primary);">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                <span style="font-size:10px; font-weight:800; letter-spacing:0.1em; color:var(--accent-red);">ARTWORK & USAGE RIGHTS</span>
+                <button class="seg-btn active" onclick="closeUsageSheet()">Done</button>
+              </div>
+              <h3 style="font-family:'Manrope',sans-serif; font-size:18px; font-weight:800; margin-bottom:6px;" id="sheet-wall-title">Circuit daylight</h3>
+              <p style="font-size:11.5px; color:var(--text-secondary); line-height:1.5; margin-bottom:8px;">
+                Original Slipstream AI concept art. Bounded 9:16 phone crop provided for personal lock-screen use.
+              </p>
+              <p style="font-size:11.5px; color:var(--text-secondary); line-height:1.5; margin-bottom:8px;">
+                <strong>IP & AdMob Compliance:</strong> Contains zero FOM broadcast stills, zero Getty/Motorsport Images photos, and zero team trademarks.
+              </p>
+              <div style="padding:8px 10px; border-radius:8px; background:var(--bg-surface-elevated); font-size:10.5px; color:var(--text-muted);">
+                Independent motorsport artwork. Not affiliated with Formula 1, the FIA, or any team.
+              </div>
+            </div>
+          </div>
+
+          <!-- BOTTOM 5-TAB NAVIGATION BAR -->
+          <nav class="bottom-navbar">
+            <button class="nav-tab active" id="nav-home" onclick="navigateApp('home')">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              <span>Home</span>
+            </button>
+            <button class="nav-tab" id="nav-news" onclick="navigateApp('news')">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
+              <span>News</span>
+            </button>
+            <button class="nav-tab disabled" title="Screen not active in prototype" onclick="showInactiveTabAlert('Standings')">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              <span>Standings</span>
+            </button>
+            <button class="nav-tab disabled" title="Screen not active in prototype" onclick="showInactiveTabAlert('Races')">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>
+              <span>Races</span>
+            </button>
+            <button class="nav-tab" id="nav-more" onclick="navigateApp('more')">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              <span>More</span>
+            </button>
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // ============================================================================
+    // APPLICATION STATE & REAL FIGMA DATA
+    // ============================================================================
+    const state = {
+      screen: 'home',           // 'home' | 'news' | 'article' | 'more' | 'wallpapers' | 'wall-preview'
+      theme: 'dark',            // 'dark' | 'light'
+      adStyle: 'red',           // 'red' | 'subtle' | 'off'
+      subpageAdPos: 'before',   // 'before' | 'after' | 'both'
+      newsFilter: 'Latest',
+      wallpaperTag: 'All',
+      activeArticleId: 'cota2026',
+      activeWallpaperId: 'circuit',
+      showLockClock: false,
+      unlockedWallpapers: {},
+      views: 0,                 // Fresh start from 0
+      impressions: 0,           // Fresh start from 0
+      rewardsUnlocked: 0,       // Fresh start from 0
+      adCapLimit: 0,            // 0 = Unlimited, or 3, 5, 10
+      customNative_eCPM: 4.50,  // UK baseline £4.50
+      customRewarded_eCPM: 18.00,// UK baseline £18.00
+      adMuted: false,
+      rewardTimer: null,
+      rewardSecondsLeft: 5
+    };
+
+    const NEWS_ARTICLES = {
+      cota2026: {
+        id: 'cota2026',
+        category: 'RACE WEEKEND',
+        publisher: 'Formula1.com',
+        date: '23 Oct 2026',
+        timeAgo: '2 hr ago',
+        title: 'United States GP: What to expect from COTA 2026',
+        subtitle: 'Source-link preview · 23 Oct 2026',
+        image: 'assets/story_cota.png',
+        tags: ['#USGP', '#Preview', '#COTA'],
+        summary: 'The official Austin weekend preview covers setup demands across Sector 1’s high-speed Esses, tyre degradation forecasts in Texas heat, and full session timings for Practice, Qualifying, and Sunday’s Grand Prix.',
+        externalUrl: 'https://www.formula1.com',
+        hasTimetable: true
+      },
+      kimi: {
+        id: 'kimi',
+        category: 'TOP STORY · F1 OFFICIAL',
+        publisher: 'Formula1.com',
+        date: '23 Oct 2026',
+        timeAgo: '2 hr ago',
+        title: 'Kimi’s title chance + should drivers decide strategy? – United States GP Preview',
+        subtitle: 'Source-link preview · 23 Oct 2026',
+        image: 'assets/kimi_top_story.png',
+        tags: ['#Antonelli', '#Mercedes', '#USGP'],
+        summary: 'With Andrea Kimi Antonelli leading the 2026 Drivers’ Standings on 340 points ahead of George Russell (238 pts), paddock analysts debate cockpit strategy calls heading into Circuit of the Americas.',
+        externalUrl: 'https://www.formula1.com',
+        hasTimetable: true
+      },
+      verstappen: {
+        id: 'verstappen',
+        category: 'DRIVER NEWS',
+        publisher: 'Motorsport.com',
+        date: '23 Oct 2026',
+        timeAgo: '5 hr ago',
+        title: 'Verstappen backs Colapinto after strong weekend performance',
+        subtitle: 'Source-link preview · 23 Oct 2026',
+        image: 'assets/story_verstappen.png',
+        tags: ['#Verstappen', '#Colapinto', '#Paddock'],
+        summary: 'Following a standout points finish under pressure, Franco Colapinto earns high praise from Max Verstappen ahead of the Americas triple-header.',
+        externalUrl: 'https://www.motorsport.com',
+        hasTimetable: false
+      },
+      ferrari: {
+        id: 'ferrari',
+        category: 'TECHNICAL',
+        publisher: 'Formula1.com',
+        date: '23 Oct 2026',
+        timeAgo: '6 hr ago',
+        title: 'How Ferrari’s upgrades could change the 2026 title race',
+        subtitle: 'Source-link preview · 23 Oct 2026',
+        image: 'assets/story_ferrari.png',
+        tags: ['#Ferrari', '#Tech', '#Hamilton'],
+        summary: 'Scuderia Ferrari brings a revised floor edge and rear diffuser package to Austin as Lewis Hamilton and Charles Leclerc push to close the constructor gap to Mercedes.',
+        externalUrl: 'https://www.formula1.com',
+        hasTimetable: false
+      },
+      timetable: {
+        id: 'timetable',
+        category: 'SOURCE UPDATE',
+        publisher: 'Formula1.com',
+        date: '23 Oct 2026',
+        timeAgo: '3 hr ago',
+        title: 'United States GP: official timetable',
+        subtitle: 'Source-link preview · 23 Oct 2026',
+        image: 'assets/austin_guide_hero.png',
+        tags: ['#USGP', '#Schedule', '#Austin'],
+        summary: 'The official timetable covers the Austin weekend, including practice, qualifying and the Grand Prix. Check it for updates before planning your viewing.',
+        externalUrl: 'https://www.formula1.com',
+        hasTimetable: true
+      }
+    };
+
+    const WALLPAPERS = {
+      circuit: {
+        id: 'circuit',
+        title: 'Circuit daylight',
+        category: 'Tracks',
+        kind: 'Tracks · AI concept',
+        dimensions: '1536 × 1024 source · AI concept',
+        image: 'assets/wall_circuit_daylight.png',
+        tags: ['Tracks', 'COTA', 'Daylight', '2026 Concept']
+      },
+      racer: {
+        id: 'racer',
+        title: 'White-red racer',
+        category: 'Cars',
+        kind: 'Cars · AI concept',
+        dimensions: '1536 × 1024 source · AI concept',
+        image: 'assets/wall_white_red_racer.png',
+        tags: ['Cars', 'Aero & Studio', '2026 Concept']
+      },
+      golden: {
+        id: 'golden',
+        title: 'Golden hour',
+        category: 'Tracks',
+        kind: 'Tracks · AI concept',
+        dimensions: '1672 × 941 source · AI concept',
+        image: 'assets/wall_golden_hour.png',
+        tags: ['Tracks', 'Sunset', 'COTA']
+      },
+      crimson: {
+        id: 'crimson',
+        title: 'Crimson motion',
+        category: 'Cars',
+        kind: 'Cars · AI concept',
+        dimensions: '1672 × 941 source · AI concept',
+        image: 'assets/wall_crimson_motion.png',
+        tags: ['Cars', 'Night Race', 'Aero & Studio']
+      }
+    };
+
+    // ============================================================================
+    // RESPONSIVE PHONE AUTO-SCALING (Fits Viewport Height with Zero Outer Scroll)
+    // ============================================================================
+    function autoScalePhone() {
+      const bezel = document.getElementById('phone-bezel');
+      const stage = document.querySelector('.viewport-stage');
+      if (!bezel || !stage) return;
+
+      const availHeight = stage.clientHeight - 24; // 12px margin
+      const naturalHeight = 852;
+      const naturalWidth = 404;
+
+      const scale = Math.min(availHeight / naturalHeight, 1);
+      bezel.style.transform = `scale(${scale})`;
+    }
+
+    window.addEventListener('resize', autoScalePhone);
+
+    // ============================================================================
+    // OFF-CANVAS DRAWER CONTROLLER
+    // ============================================================================
+    // ============================================================================
+    // DUAL INDEPENDENT SIDEBAR DRAWER CONTROLLER (Both Can Be Open Together)
+    // ============================================================================
+    function isDrawerOpen(side) {
+      const drawer = document.getElementById('drawer-' + side);
+      return drawer ? drawer.classList.contains('open') : false;
+    }
+
+    function toggleDrawer(side) {
+      const drawer = document.getElementById('drawer-' + side);
+      const btn = document.getElementById('btn-toggle-' + side);
+      const pillState = document.getElementById(side + '-pill-state');
+      if (!drawer) return;
+
+      const willOpen = !drawer.classList.contains('open');
+      if (willOpen) {
+        drawer.classList.add('open');
+        if (btn) btn.classList.add('active');
+        if (pillState) pillState.innerText = 'Close';
+      } else {
+        drawer.classList.remove('open');
+        if (btn) btn.classList.remove('active');
+        if (pillState) pillState.innerText = 'Open';
+      }
+      syncBackdrop();
+    }
+
+    function openDrawer(side) {
+      const drawer = document.getElementById('drawer-' + side);
+      const btn = document.getElementById('btn-toggle-' + side);
+      const pillState = document.getElementById(side + '-pill-state');
+      if (drawer && !drawer.classList.contains('open')) {
+        drawer.classList.add('open');
+        if (btn) btn.classList.add('active');
+        if (pillState) pillState.innerText = 'Close';
+        syncBackdrop();
+      }
+    }
+
+    function closeDrawer(side) {
+      const drawer = document.getElementById('drawer-' + side);
+      const btn = document.getElementById('btn-toggle-' + side);
+      const pillState = document.getElementById(side + '-pill-state');
+      if (drawer && drawer.classList.contains('open')) {
+        drawer.classList.remove('open');
+        if (btn) btn.classList.remove('active');
+        if (pillState) pillState.innerText = 'Open';
+        syncBackdrop();
+      }
+    }
+
+    function closeAllDrawers() {
+      ['left', 'right'].forEach(side => {
+        const drawer = document.getElementById('drawer-' + side);
+        const btn = document.getElementById('btn-toggle-' + side);
+        const pillState = document.getElementById(side + '-pill-state');
+        if (drawer) drawer.classList.remove('open');
+        if (btn) btn.classList.remove('active');
+        if (pillState) pillState.innerText = 'Open';
+      });
+      syncBackdrop();
+    }
+
+    function syncBackdrop() {
+      // Backdrop dimmer eliminated completely: phone remains 100% crystal clear and interactable
+    }
+
+    // Click outside handler: Clicking the empty background canvas closes any open drawer, while leaving the phone untouched
+    document.addEventListener('pointerdown', (e) => {
+      const clickedInsideDrawer = e.target.closest('.offcanvas-drawer');
+      const clickedInsideTrigger = e.target.closest('.offcanvas-trigger-btn');
+      const clickedInsidePhone = e.target.closest('.phone-bezel');
+
+      // If clicked inside the phone, DO NOT close anything — user can interact with the phone freely!
+      if (clickedInsideDrawer || clickedInsideTrigger || clickedInsidePhone) {
+        return;
+      }
+
+      // If clicked on the empty desk/background outside the phone and drawers, close sidebars
+      if (isDrawerOpen('left') || isDrawerOpen('right')) {
+        closeAllDrawers();
+      }
+    });
+
+    // Keyboard Shortcuts: ESC closes, '[' toggles left controls, ']' toggles right playbook
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeAllDrawers();
+      } else if (e.key === '[' && !e.target.matches('input, textarea')) {
+        toggleDrawer('left');
+      } else if (e.key === ']' && !e.target.matches('input, textarea')) {
+        toggleDrawer('right');
+      }
+    });
+
+    // ============================================================================
+    // NATIVE AD RENDERER (Pure Red Attention Accent or Subtle Card)
+    // ============================================================================
+    function renderNativeAd({ sponsor = 'Weekend Journal · Partner', headline = 'Your race weekend, organised.', subtext = 'Sync Austin session times & circuit notes across your devices.', cta = 'Learn more' } = {}) {
+      if (state.adStyle === 'off') return '';
+      // Check Impression Frequency Cap Limit
+      if (state.adCapLimit > 0 && state.impressions >= state.adCapLimit) {
+        return `
+          <div class="native-ad-slot" style="border:1px dashed rgba(255,255,255,0.15); background:rgba(255,255,255,0.02); text-align:center; padding:12px; margin:12px 18px; border-radius:14px;">
+            <div style="font-size:11px; color:#8A94A6; font-weight:700;">Ad Slot Suppressed (Impression Cap: ${state.adCapLimit} Reached)</div>
+          </div>
+        `;
+      }
+
+      const isPureRed = state.adStyle === 'red';
+      const borderStyle = isPureRed ? 'border: 1.5px solid #E10600; box-shadow: 0 4px 18px rgba(225, 6, 0, 0.35); background: rgba(225, 6, 0, 0.1);' : 'border: 1px solid var(--border-card); background: var(--bg-surface);';
+
+      return `
+        <div class="native-ad-slot" style="${borderStyle}">
+          <div class="ad-attribution-bar">
+            <div class="ad-attr-left">
+              <span class="ad-badge-pill" style="background:#E10600; color:#FFF;">Ad</span>
+              <span class="ad-sponsor-name">${sponsor}</span>
+            </div>
+            <button class="ad-choices-btn" title="AdMob AdChoices">i</button>
+          </div>
+          <div class="ad-compact-body">
+            <div class="ad-icon-tile" style="background:#E10600;">
+              <i class="icon-calendar" style="color:#FFF;"></i>
+            </div>
+            <div class="ad-copy-col">
+              <div class="ad-headline">${headline}</div>
+              <div class="ad-subtext">${subtext}</div>
+            </div>
+            <button class="ad-cta-compact" onclick="alert('Simulated AdMob Native Ad Click')">${cta}</button>
+          </div>
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 1: HOME (Figma 2:488 Dark & 137:9690 Light)
+    // ============================================================================
+    function renderHomeScreen() {
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+      const logoImg = state.theme === 'dark' ? 'assets/logo_dark.png' : 'assets/logo_light.png';
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="brand-top-row">
+          <div class="brand-logo-wrap">
+            <img src="${logoImg}" alt="Slipstream" />
+          </div>
+          <div class="top-icon-actions">
+            <button class="circle-icon-btn" title="Notifications"><i class="icon-bell"></i></button>
+            <button class="circle-icon-btn" title="Race Calendar" onclick="openNewsArticle('timetable')"><i class="icon-calendar"></i></button>
+          </div>
+        </div>
+
+        <div class="page-heading-block">
+          <h1 class="page-title">Home</h1>
+          <div class="page-sub">YOUR FORMULA 1 COMPANION</div>
+        </div>
+
+        <!-- 02 / Next Race Card -->
+        <div class="race-hero-card">
+          <div class="race-art-top">
+            <img class="race-art-bg" src="assets/cota_hero.png" alt="COTA" />
+            <div class="race-art-grad"></div>
+            <div class="next-race-pill">
+              <span class="pulse-dot"></span>
+              <span>NEXT RACE · ROUND 18</span>
+            </div>
+            <div class="race-art-content">
+              <div class="race-gp-name">United States<br/>Grand Prix</div>
+              <div class="race-meta-line"><i class="icon-map-pin"></i> Circuit of the Americas</div>
+              <div class="race-meta-line"><i class="icon-calendar"></i> 23 – 25 October 2026</div>
+            </div>
+          </div>
+          <div class="race-session-bar">
+            <div class="session-left">
+              <div class="session-flag-box"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></div>
+              <div>
+                <div class="session-kicker">NEXT SESSION</div>
+                <div class="session-name">Practice 1</div>
+                <div class="session-time">Fri, 23 Oct · 20:00 BST</div>
+              </div>
+            </div>
+            <div class="countdown-right">
+              <div class="session-kicker">STARTS IN</div>
+              <div class="countdown-boxes">
+                <div class="cd-unit"><div class="cd-num">10</div><div class="cd-lbl">DAYS</div></div>
+                <div class="cd-unit"><div class="cd-num">03</div><div class="cd-lbl">HRS</div></div>
+                <div class="cd-unit"><div class="cd-num">40</div><div class="cd-lbl">MIN</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="race-actions-row">
+            <button class="view-race-pill" onclick="openNewsArticle('timetable')">
+              <span>View race details</span>
+              <span class="red-circle-arrow"><i class="icon-arrow-right"></i></span>
+            </button>
+            <button class="circle-icon-btn" onclick="openNewsArticle('timetable')"><i class="icon-calendar"></i></button>
+            <button class="circle-icon-btn" onclick="openNewsArticle('cota2026')"><i class="icon-external-link"></i></button>
+          </div>
+        </div>
+
+        <!-- 03 / Latest News -->
+        <div class="sec-header">
+          <div class="sec-title-left">
+            <div class="sec-red-bar"></div>
+            <span class="sec-title-text">Latest News</span>
+          </div>
+          <button class="sec-link" onclick="navigateApp('news')">View all <i class="icon-arrow-right"></i></button>
+        </div>
+
+        <div class="top-story-card" onclick="openNewsArticle('kimi')">
+          <img class="top-story-img" src="assets/kimi_top_story.png" alt="Kimi" />
+          <div class="top-story-overlay">
+            <span class="story-badge-red">TOP STORY</span>
+            <div>
+              <div class="story-meta-kicker" style="color:#CBD5E1;">F1 OFFICIAL · 2 hr ago</div>
+              <div class="story-headline">Kimi’s title chance + should drivers decide strategy? – United States GP Preview</div>
+            </div>
+            <div class="story-corner-btn"><i class="icon-external-link"></i></div>
+          </div>
+        </div>
+
+        <!-- IN-FEED AD SLOT ON HOME SCREEN -->
+        ${renderNativeAd({
+          sponsor: 'Weekend Journal · Partner',
+          headline: 'Your race weekend, organised.',
+          subtext: 'Sync Austin session times & circuit notes across your devices.',
+          cta: 'Open'
+        })}
+
+        <!-- 04 / Top Drivers -->
+        <div class="sec-header">
+          <div class="sec-title-left">
+            <div class="sec-red-bar"></div>
+            <span class="sec-title-text">Top Drivers</span>
+          </div>
+          <button class="sec-link" onclick="showInactiveTabAlert('Standings')">View all <i class="icon-arrow-right"></i></button>
+        </div>
+
+        <div class="ranking-card">
+          <div class="ranking-row">
+            <span class="rank-num">1</span>
+            <img class="driver-avatar" src="assets/driver_antonelli.png" alt="Antonelli" />
+            <div class="rank-info">
+              <div class="rank-first">Andrea Kimi</div>
+              <div class="rank-main">ANTONELLI</div>
+              <div class="rank-sub"><span style="color:#00D2BE;">●</span> Mercedes</div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">340</div><div class="pts-lbl">PTS</div></div>
+          </div>
+          <div class="ranking-row">
+            <span class="rank-num">2</span>
+            <img class="driver-avatar" src="assets/driver_russell.png" alt="Russell" />
+            <div class="rank-info">
+              <div class="rank-first">George</div>
+              <div class="rank-main">RUSSELL</div>
+              <div class="rank-sub"><span style="color:#00D2BE;">●</span> Mercedes</div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">238</div><div class="pts-lbl">PTS</div></div>
+          </div>
+          <div class="ranking-row">
+            <span class="rank-num">3</span>
+            <img class="driver-avatar" src="assets/driver_hamilton.png" alt="Hamilton" />
+            <div class="rank-info">
+              <div class="rank-first">Lewis</div>
+              <div class="rank-main">HAMILTON</div>
+              <div class="rank-sub"><span style="color:#E10600;">●</span> Ferrari</div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">229</div><div class="pts-lbl">PTS</div></div>
+          </div>
+        </div>
+
+        <!-- 05 / Top Teams -->
+        <div class="sec-header">
+          <div class="sec-title-left">
+            <div class="sec-red-bar"></div>
+            <span class="sec-title-text">Top Teams</span>
+          </div>
+          <button class="sec-link" onclick="showInactiveTabAlert('Standings')">View all <i class="icon-arrow-right"></i></button>
+        </div>
+
+        <div class="ranking-card">
+          <div class="ranking-row">
+            <span class="rank-num">1</span>
+            <img class="team-logo-img" src="assets/team_mercedes.png" alt="Mercedes" />
+            <div class="rank-info">
+              <div class="rank-main">MERCEDES</div>
+              <div class="rank-sub"><span style="background:rgba(0,210,190,0.15); color:#00D2BE; padding:1px 6px; border-radius:4px; font-size:9px; font-weight:700;">ANT/RUS</span></div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">578</div><div class="pts-lbl">PTS</div></div>
+          </div>
+          <div class="ranking-row">
+            <span class="rank-num">2</span>
+            <img class="team-logo-img" src="assets/team_ferrari.png" alt="Ferrari" />
+            <div class="rank-info">
+              <div class="rank-main">FERRARI</div>
+              <div class="rank-sub"><span style="background:rgba(225,6,0,0.18); color:#FF453A; padding:1px 6px; border-radius:4px; font-size:9px; font-weight:700;">HAM/LEC</span></div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">444</div><div class="pts-lbl">PTS</div></div>
+          </div>
+          <div class="ranking-row">
+            <span class="rank-num">3</span>
+            <img class="team-logo-img" src="assets/team_mclaren.png" alt="McLaren" />
+            <div class="rank-info">
+              <div class="rank-main">MCLAREN</div>
+              <div class="rank-sub"><span style="background:rgba(255,135,0,0.18); color:#FF8700; padding:1px 6px; border-radius:4px; font-size:9px; font-weight:700;">NOR/PIA</span></div>
+            </div>
+            <div class="pts-pill"><div class="pts-val">339</div><div class="pts-lbl">PTS</div></div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 2: NEWS FEED (Figma 2:618 Dark & 137:9820 Light)
+    // ============================================================================
+    function renderNewsScreen() {
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+      const logoImg = state.theme === 'dark' ? 'assets/logo_dark.png' : 'assets/logo_light.png';
+      const categories = ['Latest', 'F1 News', 'Featured', 'Interviews', 'Race Weekend'];
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="brand-top-row">
+          <div class="brand-logo-wrap">
+            <img src="${logoImg}" alt="Slipstream" />
+          </div>
+          <div class="top-icon-actions">
+            <button class="circle-icon-btn" title="Search News"><i class="icon-search"></i></button>
+          </div>
+        </div>
+
+        <div class="page-heading-block" style="padding-bottom:10px;">
+          <h1 class="page-title">News</h1>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filter-scroll-row">
+          ${categories.map(cat => `
+            <button class="filter-pill ${state.newsFilter === cat ? 'active' : ''}" onclick="setNewsFilter('${cat}')">${cat}</button>
+          `).join('')}
+        </div>
+
+        <!-- Top Story Hero Card -->
+        <div class="top-story-card tall" onclick="openNewsArticle('kimi')">
+          <img class="top-story-img" src="assets/kimi_top_story.png" alt="Kimi" />
+          <div class="top-story-overlay">
+            <div style="display:flex; justify-content:space-between; align-items:center; width:100%;">
+              <span class="story-badge-red">TOP STORY</span>
+              <div style="display:flex; gap:6px;">
+                <span class="circle-icon-btn" style="width:32px; height:32px; border-radius:50%; background:rgba(12,15,21,0.75); color:#FFF;"><i class="icon-bookmark"></i></span>
+                <span class="circle-icon-btn" style="width:32px; height:32px; border-radius:50%; background:rgba(12,15,21,0.75); color:#FFF;"><i class="icon-share-2"></i></span>
+              </div>
+            </div>
+            <div>
+              <div class="story-meta-kicker">F1 OFFICIAL · 2 hr ago</div>
+              <div class="story-headline" style="font-size:17px;">Kimi’s title chance + should drivers decide strategy? – United States GP Preview</div>
+            </div>
+            <div class="story-corner-btn" style="border-radius:50%;"><i class="icon-arrow-right"></i></div>
+          </div>
+        </div>
+
+        <!-- Pagination Dots -->
+        <div style="display:flex; justify-content:center; align-items:center; gap:5px; margin:10px 0 2px;">
+          <span style="width:16px; height:4px; border-radius:99px; background:var(--accent-red);"></span>
+          <span style="width:4px; height:4px; border-radius:50%; background:var(--text-muted); opacity:0.4;"></span>
+          <span style="width:4px; height:4px; border-radius:50%; background:var(--text-muted); opacity:0.4;"></span>
+        </div>
+
+        <!-- Latest Stories Carousel -->
+        <div class="sec-header" style="padding-top:12px;">
+          <div class="sec-title-left">
+            <div class="sec-red-bar"></div>
+            <span class="sec-title-text">Latest stories</span>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span style="font-size:11px; color:var(--text-muted);">322 stories</span>
+            <button class="sec-link" onclick="openNewsArticle('cota2026')">View all <i class="icon-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <div class="stories-carousel">
+          <div class="mini-story-card" onclick="openNewsArticle('cota2026')">
+            <div class="mini-story-thumb">
+              <img src="assets/story_cota.png" alt="COTA 2026" />
+              <span class="mini-time-tag">2 hr ago</span>
+            </div>
+            <div class="mini-story-body">
+              <div class="mini-cat">RACE WEEKEND</div>
+              <div class="mini-title">United States GP: What to expect from COTA 2026</div>
+              <div class="mini-hash">#USGP #Preview</div>
+            </div>
+          </div>
+
+          <div class="mini-story-card" onclick="openNewsArticle('verstappen')">
+            <div class="mini-story-thumb">
+              <img src="assets/story_verstappen.png" alt="Verstappen" />
+              <span class="mini-time-tag">5 hr ago</span>
+            </div>
+            <div class="mini-story-body">
+              <div class="mini-cat">DRIVER NEWS</div>
+              <div class="mini-title">Verstappen backs Colapinto after strong weekend</div>
+              <div class="mini-hash">#Verstappen</div>
+            </div>
+          </div>
+
+          <div class="mini-story-card" onclick="openNewsArticle('ferrari')">
+            <div class="mini-story-thumb">
+              <img src="assets/story_ferrari.png" alt="Ferrari" />
+              <span class="mini-time-tag">6 hr ago</span>
+            </div>
+            <div class="mini-story-body">
+              <div class="mini-cat">TECHNICAL</div>
+              <div class="mini-title">How Ferrari’s upgrades could change the title race</div>
+              <div class="mini-hash">#Ferrari #Tech</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PURE RED IN-FEED AD SLOT ON NEWS FEED -->
+        ${renderNativeAd({
+          sponsor: 'Weekend Journal · UK Demo',
+          headline: 'Your weekend, organised.',
+          subtext: 'Keep plans and notes together wherever you watch.',
+          cta: 'Learn more'
+        })}
+
+        <!-- More News Section -->
+        <div class="sec-header">
+          <div class="sec-title-left">
+            <div class="sec-red-bar"></div>
+            <span class="sec-title-text">More news</span>
+          </div>
+          <span style="font-size:11px; color:var(--text-secondary);">Sort: Latest</span>
+        </div>
+
+        <div class="feed-story-row" onclick="openNewsArticle('ferrari')">
+          <img class="feed-thumb" src="assets/video_story_thumb.png" alt="Mercedes on track" />
+          <div style="flex:1;">
+            <div class="mini-cat">VIDEO · ARCHIVE</div>
+            <div style="font-family:'Manrope',sans-serif; font-size:13.5px; font-weight:800; color:var(--text-primary); line-height:1.25; margin-bottom:3px;">
+              Mercedes on track: A closer look
+            </div>
+            <div style="font-size:11px; color:var(--text-secondary);">Car details, racecraft and strategy</div>
+          </div>
+        </div>
+
+        <div class="feed-story-row" onclick="openNewsArticle('timetable')">
+          <div class="feed-thumb"><i class="icon-clock" style="font-size:24px;"></i></div>
+          <div style="flex:1;">
+            <div class="mini-cat" style="color:var(--text-secondary);">SOURCE UPDATE</div>
+            <div style="font-family:'Manrope',sans-serif; font-size:13.5px; font-weight:800; color:var(--text-primary); line-height:1.25; margin-bottom:3px;">
+              Austin’s official timetable, in one place
+            </div>
+            <div style="font-size:11px; color:var(--text-secondary);">Formula1.com · Link summary</div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 3: NEWS EXTERNAL SUBPAGE (Figma 52:3179)
+    // ============================================================================
+    function renderNewsArticleSubpage() {
+      const art = NEWS_ARTICLES[state.activeArticleId] || NEWS_ARTICLES.cota2026;
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+
+      const preButtonAd = (state.subpageAdPos === 'before' || state.subpageAdPos === 'both')
+        ? renderNativeAd({
+            sponsor: 'Paddock Travel · Official Partner',
+            headline: 'Heading to Circuit of the Americas?',
+            subtext: 'Compare turn-by-turn grandstand views & Austin shuttle passes.',
+            cta: 'View Guide'
+          })
+        : '';
+
+      const postButtonAd = (state.subpageAdPos === 'after' || state.subpageAdPos === 'both')
+        ? renderNativeAd({
+            sponsor: 'Weekend Journal · Partner',
+            headline: 'Never miss lights out in Austin.',
+            subtext: 'Add automatic timezone-adjusted F1 session reminders.',
+            cta: 'Learn more'
+          })
+        : '';
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="inner-topbar">
+          <div class="inner-back-left">
+            <button class="circle-icon-btn" onclick="navigateApp('news')"><i class="icon-chevron-left"></i></button>
+            <span class="inner-bar-label">Source update</span>
+          </div>
+          <div class="top-icon-actions">
+            <button class="circle-icon-btn" onclick="alert('Saved story to Bookmarks')"><i class="icon-bookmark"></i></button>
+            <button class="circle-icon-btn" onclick="alert('Native OS Share Sheet triggered')"><i class="icon-share-2"></i></button>
+          </div>
+        </div>
+
+        <div class="publisher-row">
+          <div class="pub-icon-box"><i class="icon-external-link"></i></div>
+          <div>
+            <div style="font-family:'Manrope',sans-serif; font-size:14px; font-weight:800; color:var(--text-primary);">${art.publisher}</div>
+            <div style="font-size:11.5px; color:var(--text-secondary);">${art.subtitle}</div>
+          </div>
+        </div>
+
+        <div style="padding:0 18px 8px; position:relative; z-index:2;">
+          <div style="font-size:10px; font-weight:800; color:var(--accent-red); letter-spacing:0.08em; margin-bottom:4px;">${art.category}</div>
+          <h1 style="font-family:'Manrope',sans-serif; font-size:23px; font-weight:800; line-height:1.18; color:var(--text-primary); letter-spacing:-0.02em;">
+            ${art.title}
+          </h1>
+        </div>
+
+        <div style="margin:8px 18px 10px; border-radius:16px; overflow:hidden; height:164px; border:1px solid var(--border-card); position:relative;">
+          <img src="${art.image}" style="width:100%; height:100%; object-fit:cover;" alt="${art.title}" />
+          <div style="position:absolute; bottom:8px; left:10px; display:flex; gap:6px;">
+            ${art.tags.map(t => `<span style="background:rgba(8,10,14,0.78); color:#FFF; font-size:10px; font-weight:700; padding:3px 8px; border-radius:6px;">${t}</span>`).join('')}
+          </div>
+        </div>
+
+        ${art.hasTimetable ? `
+          <div class="timetable-glance-card">
+            <div style="font-size:10px; font-weight:700; letter-spacing:0.08em; color:var(--text-secondary); margin-bottom:6px;">
+              AUSTIN / WEEKEND AT A GLANCE
+            </div>
+            <div class="glance-row">
+              <span class="glance-day-num">23</span>
+              <span class="glance-day-name">FRI</span>
+              <span class="glance-session">Practice 1 + Practice 2</span>
+            </div>
+            <div class="glance-row">
+              <span class="glance-day-num">24</span>
+              <span class="glance-day-name">SAT</span>
+              <span class="glance-session">Practice 3 + Qualifying</span>
+            </div>
+            <div class="glance-row">
+              <span class="glance-day-num">25</span>
+              <span class="glance-day-name">SUN</span>
+              <span class="glance-session">Grand Prix</span>
+            </div>
+          </div>
+        ` : ''}
+
+        <div style="padding:6px 18px 10px;">
+          <div style="font-size:10px; font-weight:700; letter-spacing:0.08em; color:var(--text-secondary); margin-bottom:6px;">
+            SLIPSTREAM SUMMARY
+          </div>
+          <p style="font-size:14.5px; line-height:1.55; color:var(--text-primary); font-weight:400;">
+            ${art.summary}
+          </p>
+        </div>
+
+        <!-- BANNER BEFORE BUTTON -->
+        ${preButtonAd}
+
+        <!-- PRIMARY OUTBOUND CTA BUTTON -->
+        <button class="external-open-btn" onclick="window.open('${art.externalUrl}', '_blank')">
+          <span>Open original on ${art.publisher}</span>
+          <i class="icon-external-link"></i>
+        </button>
+        <div style="padding:2px 18px 12px; font-size:11px; color:var(--text-muted); line-height:1.4;">
+          Summary by Slipstream. Full source opens on the publisher’s website.
+        </div>
+
+        <!-- BANNER AFTER BUTTON (IF SELECTED) -->
+        ${postButtonAd}
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 4: MORE SCREEN (Figma 2:872 — Hosts the Wallpapers Card)
+    // ============================================================================
+    function renderMoreScreen() {
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+      const logoImg = state.theme === 'dark' ? 'assets/logo_dark.png' : 'assets/logo_light.png';
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="brand-top-row">
+          <div class="brand-logo-wrap">
+            <img src="${logoImg}" alt="Slipstream" />
+          </div>
+        </div>
+
+        <div class="page-heading-block" style="padding-bottom:12px;">
+          <h1 class="page-title">More</h1>
+        </div>
+
+        <!-- Wallpapers Hero Card inside More Screen (Figma 2:892) -->
+        <div class="more-wallpaper-card" onclick="openWallpapersFromMore()">
+          <img src="assets/wallpaper_drop_banner.png" alt="Wallpapers" />
+          <div class="more-wallpaper-overlay">
+            <div>
+              <div style="font-family:'Manrope',sans-serif; font-size:19px; font-weight:800; color:#FFF;">Wallpapers</div>
+              <div style="font-size:12px; color:#CBD5E1; margin-top:2px;">Find your next lock screen</div>
+            </div>
+            <div style="width:34px; height:34px; border-radius:50%; background:rgba(255,255,255,0.15); display:flex; align-items:center; justify-content:center; color:#FFF;">
+              <i class="icon-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- PREFERENCES (Figma 2:900) -->
+        <div class="settings-group-kicker">PREFERENCES</div>
+        <div class="settings-group">
+          <div class="settings-row" onclick="toggleThemeViaSettings()">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-sun"></i></div>
+              <div>
+                <div class="settings-label">Appearance</div>
+                <div class="settings-sub" id="settings-theme-lbl">${state.theme === 'dark' ? 'Dark theme' : 'Light theme'}</div>
+              </div>
+            </div>
+            <label class="ios-switch">
+              <input type="checkbox" id="theme-switch-chk" ${state.theme === 'dark' ? 'checked' : ''} onchange="toggleThemeViaSettings()" />
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <!-- MY FORMULA 1 (Figma 2:908) -->
+        <div class="settings-group-kicker">MY FORMULA 1</div>
+        <div class="settings-group">
+          <div class="settings-row" onclick="alert('Saved stories')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-bookmark"></i></div>
+              <div>
+                <div class="settings-label">Saved stories</div>
+                <div class="settings-sub">News saved for later</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+          <div class="settings-row" onclick="alert('Favourite driver')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-user"></i></div>
+              <div>
+                <div class="settings-label">Favourite driver</div>
+                <div class="settings-sub">Personalise your driver updates</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+          <div class="settings-row" onclick="alert('All-time records')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-award"></i></div>
+              <div>
+                <div class="settings-label">All-time records</div>
+                <div class="settings-sub">Drivers, teams, wins and poles</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+        </div>
+
+        <!-- SUPPORT (Figma 2:914) -->
+        <div class="settings-group-kicker">SUPPORT</div>
+        <div class="settings-group">
+          <div class="settings-row" onclick="alert('App Store Review prompt')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-star"></i></div>
+              <div>
+                <div class="settings-label">Rate Slipstream</div>
+                <div class="settings-sub">Share your experience on the store</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+          <div class="settings-row" onclick="alert('Share Slipstream app')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-share-2"></i></div>
+              <div>
+                <div class="settings-label">Share the app</div>
+                <div class="settings-sub">Invite another Formula 1 fan</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+        </div>
+
+        <!-- ABOUT (Figma 2:919) -->
+        <div class="settings-group-kicker">ABOUT</div>
+        <div class="settings-group">
+          <div class="settings-row" onclick="alert('Privacy Policy')">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-shield"></i></div>
+              <div>
+                <div class="settings-label">Privacy policy</div>
+                <div class="settings-sub">How we handle your information</div>
+              </div>
+            </div>
+            <i class="icon-chevron-right" style="color:var(--text-muted);"></i>
+          </div>
+          <div class="settings-row">
+            <div class="settings-left">
+              <div class="settings-icon"><i class="icon-info"></i></div>
+              <div>
+                <div class="settings-label">About Slipstream</div>
+                <div class="settings-sub">Version 1.0.0 (Build 42)</div>
+              </div>
+            </div>
+            <span style="font-size:11px; color:var(--text-muted);">UK Production</span>
+          </div>
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 5: WALLPAPERS GALLERY WITH SCROLLABLE TAGS (53:3499)
+    // ============================================================================
+    function renderWallpapersGallery() {
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+      const tags = ['All', 'Cars', 'Tracks', 'Night Race', 'COTA', 'Aero & Studio', 'Sunset', '2026 Concept'];
+
+      const filteredWalls = Object.values(WALLPAPERS).filter(w => {
+        if (state.wallpaperTag === 'All') return true;
+        return w.category === state.wallpaperTag || w.tags.includes(state.wallpaperTag);
+      });
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="inner-topbar">
+          <div class="inner-back-left">
+            <button class="circle-icon-btn" onclick="navigateApp('more')"><i class="icon-chevron-left"></i></button>
+            <span class="inner-bar-label">More</span>
+          </div>
+        </div>
+
+        <div class="page-heading-block" style="padding-bottom:10px;">
+          <h1 class="page-title" style="font-size:28px;">Wallpapers</h1>
+          <div style="font-size:12.5px; color:var(--text-secondary); margin-top:4px;">
+            Choose a look. Preview before downloading.
+          </div>
+        </div>
+
+        <!-- Horizontally Scrollable Clean Tags -->
+        <div class="filter-scroll-row">
+          ${tags.map(tag => `
+            <button class="filter-pill ${state.wallpaperTag === tag ? 'active' : ''}" onclick="setWallpaperTag('${tag}')">
+              ${tag}
+            </button>
+          `).join('')}
+        </div>
+
+        <!-- 2-Column Wrapping Wallpaper Grid (53:3529) -->
+        <div class="wallpapers-grid">
+          ${filteredWalls.map(w => {
+            const isUnlocked = !!state.unlockedWallpapers[w.id];
+            return `
+              <div class="wall-card" onclick="openWallpaperPreview('${w.id}')">
+                <div class="wall-thumb-wrap">
+                  <img src="${w.image}" alt="${w.title}" />
+                  <span class="wall-status-pill ${isUnlocked ? 'unlocked' : 'locked'}">
+                    <i class="${isUnlocked ? 'icon-check' : 'icon-play-circle'}"></i>
+                    <span>${isUnlocked ? 'Unlocked' : 'Watch Ad'}</span>
+                  </span>
+                </div>
+                <div class="wall-card-info">
+                  <div class="wall-card-title">${w.title}</div>
+                  <div class="wall-card-meta">${w.kind}</div>
+                  <div class="wall-card-tags">
+                    ${w.tags.slice(0, 2).map(t => `<span class="wall-tag-chip">#${t}</span>`).join('')}
+                  </div>
+                  <div style="font-size:11px; font-weight:600; color:var(--text-secondary); display:flex; align-items:center; gap:4px;">
+                    <span>Credits & preview</span>
+                    <i class="icon-arrow-right" style="font-size:11px;"></i>
+                  </div>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+
+        <div style="padding:0 18px 18px; font-size:11px; color:var(--text-muted); line-height:1.45;">
+          Each artwork has its own usage status. Watch a short opt-in video ad to unlock full-resolution personal lock-screen downloads.
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // SCREEN 6: WALLPAPER PREVIEW & REWARDED VIDEO UNLOCK (53:3500)
+    // ============================================================================
+    function renderWallpaperPreviewScreen() {
+      const w = WALLPAPERS[state.activeWallpaperId] || WALLPAPERS.circuit;
+      const isUnlocked = !!state.unlockedWallpapers[w.id];
+      const headerImg = state.theme === 'dark' ? 'assets/header_dark.png' : 'assets/header_light.png';
+
+      return `
+        <div class="header-arc-bg">
+          <img src="${headerImg}" alt="" />
+        </div>
+
+        <div class="inner-topbar">
+          <div class="inner-back-left">
+            <button class="circle-icon-btn" onclick="navigateApp('wallpapers')"><i class="icon-chevron-left"></i></button>
+            <span class="inner-bar-label">Wallpapers</span>
+          </div>
+          <div class="top-icon-actions">
+            <button class="circle-icon-btn" title="Toggle Lock Screen Clock" onclick="toggleLockClock()"><i class="icon-clock"></i></button>
+            <button class="circle-icon-btn" title="Share Wallpaper" onclick="shareWallpaper('${w.title}')"><i class="icon-share-2"></i></button>
+          </div>
+        </div>
+
+        <div class="page-heading-block" style="padding-bottom:6px;">
+          <h1 class="page-title" style="font-size:26px;">${w.title}</h1>
+          <div style="font-size:12px; color:var(--text-secondary); margin-top:2px;">
+            Wallpaper preview · Phone crop
+          </div>
+        </div>
+
+        <!-- Bounded 9:16 Phone Crop Preview (53:3531) -->
+        <div class="phone-crop-preview-wrap" onclick="toggleLockClock()" title="Tap to toggle Lock Screen Clock preview">
+          <img src="${w.image}" alt="${w.title}" />
+          ${state.showLockClock ? `
+            <div class="lockscreen-clock-overlay">
+              <div class="ls-date">Sunday, 25 October</div>
+              <div class="ls-time">09:41</div>
+            </div>
+          ` : ''}
+        </div>
+
+        <!-- Wallpaper Tags & Metadata -->
+        <div style="padding:0 18px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px;">
+          <span style="font-size:11.5px; color:var(--text-secondary);">${w.dimensions}</span>
+          <div style="display:flex; gap:5px;">
+            ${w.tags.map(t => `<span class="wall-tag-chip" onclick="setWallpaperTag('${t}'); navigateApp('wallpapers');" style="cursor:pointer;">#${t}</span>`).join('')}
+          </div>
+        </div>
+
+        <div style="padding:6px 18px 8px; font-size:13px; color:var(--text-primary); font-weight:600;">
+          ${isUnlocked
+            ? '✓ Full-resolution HD artwork unlocked for this session.'
+            : 'Watch a short 5-second video ad to unlock & download HD wallpaper.'}
+        </div>
+
+        <!-- REWARDED VIDEO AD BUTTON / DOWNLOAD BUTTON -->
+        ${isUnlocked ? `
+          <button class="rewarded-unlock-btn unlocked-btn" onclick="downloadWallpaperFile('${w.id}')">
+            <i class="icon-download"></i>
+            <span>Download HD Wallpaper (Unlocked)</span>
+          </button>
+        ` : `
+          <button class="rewarded-unlock-btn" onclick="startRewardedVideoAd('${w.id}')">
+            <i class="icon-play-circle"></i>
+            <span>Watch Video Ad to Unlock Wallpaper</span>
+          </button>
+        `}
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px; padding:4px 18px 10px;">
+          <button class="secondary-action-btn" onclick="openUsageSheet('${w.title}')">
+            <i class="icon-file-text"></i>
+            <span>Credits & usage</span>
+          </button>
+          <button class="secondary-action-btn" onclick="shareWallpaper('${w.title}')">
+            <i class="icon-share-2"></i>
+            <span>Share artwork</span>
+          </button>
+        </div>
+
+        <div style="padding:4px 18px 18px; font-size:11px; color:var(--text-muted); line-height:1.45;">
+          Independent motorsport artwork. Not affiliated with Formula 1, the FIA or any team.
+        </div>
+      `;
+    }
+
+    // ============================================================================
+    // NAVIGATION & INTERACTION CONTROLLER
+    // ============================================================================
+    function navigateApp(targetScreen) {
+      state.screen = targetScreen;
+      state.views += 1;
+      if (targetScreen === 'home' || targetScreen === 'news') {
+        if (state.adStyle !== 'off' && (state.adCapLimit === 0 || state.impressions < state.adCapLimit)) {
+          state.impressions += 1;
+        }
+      }
+      updateTelemetryUI();
+      renderApp();
+      document.getElementById('app-scroll').scrollTop = 0;
+    }
+
+    function openNewsArticle(articleId) {
+      state.activeArticleId = articleId;
+      state.screen = 'article';
+      state.views += 1;
+      if (state.adStyle !== 'off' && (state.adCapLimit === 0 || state.impressions < state.adCapLimit)) {
+        state.impressions += (state.subpageAdPos === 'both' ? 2 : 1);
+      }
+      updateTelemetryUI();
+      renderApp();
+      document.getElementById('app-scroll').scrollTop = 0;
+    }
+
+    function openWallpapersFromMore() {
+      state.screen = 'wallpapers';
+      state.views += 1;
+      updateTelemetryUI();
+      renderApp();
+      document.getElementById('app-scroll').scrollTop = 0;
+    }
+
+    function openWallpaperPreview(wallId) {
+      state.activeWallpaperId = wallId;
+      state.screen = 'wall-preview';
+      state.views += 1;
+      updateTelemetryUI();
+      renderApp();
+      document.getElementById('app-scroll').scrollTop = 0;
+    }
+
+    function showInactiveTabAlert(tabName) {
+      alert(`The ${tabName} screen is intentionally inactive in this prototype build to keep attention focused on Home, News, and More.`);
+    }
+
+    function setPhoneTheme(theme) {
+      state.theme = theme;
+      document.getElementById('phone-viewport').setAttribute('data-phone-theme', theme);
+      document.getElementById('theme-indicator').textContent = theme === 'dark' ? 'Dark Current' : 'Light Refined';
+      document.getElementById('theme-dark-btn').classList.toggle('active', theme === 'dark');
+      document.getElementById('theme-light-btn').classList.toggle('active', theme === 'light');
+      renderApp();
+    }
+
+    function toggleThemeViaSettings() {
+      setPhoneTheme(state.theme === 'dark' ? 'light' : 'dark');
+    }
+
+    function setAdStyle(style) {
+      state.adStyle = style;
+      ['red', 'subtle', 'off'].forEach(s => {
+        const btn = document.getElementById('adstyle-' + s);
+        if (btn) btn.className = 'seg-btn' + (s === style ? ' active-red' : '');
+      });
+      renderApp();
+    }
+
+    function setSubpageAdPos(pos) {
+      state.subpageAdPos = pos;
+      ['before', 'after', 'both'].forEach(p => {
+        const btn = document.getElementById('subad-' + p);
+        if (btn) btn.className = 'seg-btn' + (p === pos ? ' active-red' : '');
+      });
+      if (state.screen === 'article') {
+        renderApp();
+      }
+    }
+
+    function setNewsFilter(cat) {
+      state.newsFilter = cat;
+      renderApp();
+    }
+
+    function setWallpaperTag(tag) {
+      state.wallpaperTag = tag;
+      renderApp();
+    }
+
+    function toggleLockClock() {
+      state.showLockClock = !state.showLockClock;
+      renderApp();
+    }
+
+    // ============================================================================
+    // REWARDED VIDEO AD SIMULATION
+    // ============================================================================
+    function startRewardedVideoAd(wallId) {
+      state.activeWallpaperId = wallId;
+      const w = WALLPAPERS[wallId] || WALLPAPERS.circuit;
+      const modal = document.getElementById('rewarded-modal');
+      const img = document.getElementById('rewarded-ad-img');
+      const badge = document.getElementById('video-timer-badge');
+      const bar = document.getElementById('video-progress-bar');
+      const claimBtn = document.getElementById('claim-reward-btn');
+      const banner = document.getElementById('reward-unlocked-banner');
+
+      img.src = w.image;
+      modal.classList.add('open');
+      banner.style.display = 'none';
+      state.rewardSecondsLeft = 5;
+      bar.style.width = '0%';
+      badge.textContent = 'Reward in 5s';
+      claimBtn.style.background = '#1E2430';
+      claimBtn.style.color = '#8A94A6';
+      claimBtn.style.cursor = 'not-allowed';
+      claimBtn.innerHTML = 'Watch 5s to Unlock HD Wallpaper...';
+
+      if (state.rewardTimer) clearInterval(state.rewardTimer);
+
+      state.rewardTimer = setInterval(() => {
+        state.rewardSecondsLeft -= 1;
+        const pct = ((5 - state.rewardSecondsLeft) / 5) * 100;
+        bar.style.width = pct + '%';
+
+        if (state.rewardSecondsLeft > 0) {
+          badge.textContent = `Reward in ${state.rewardSecondsLeft}s`;
+          claimBtn.innerHTML = `Watch ${state.rewardSecondsLeft}s to Unlock HD Wallpaper...`;
+        } else {
+          clearInterval(state.rewardTimer);
+          state.rewardTimer = null;
+          badge.textContent = '✓ Reward Granted';
+          badge.style.background = 'rgba(50, 215, 75, 0.25)';
+          badge.style.color = '#32D74B';
+          banner.style.display = 'block';
+          claimBtn.style.background = 'linear-gradient(135deg, #16A34A, #15803D)';
+          claimBtn.style.color = '#FFFFFF';
+          claimBtn.style.cursor = 'pointer';
+          claimBtn.innerHTML = '✓ Claim Unlocked Wallpaper & Download';
+        }
+      }, 1000);
+    }
+
+    function attemptCloseRewardedAd() {
+      if (state.rewardSecondsLeft > 0) {
+        const confirmClose = confirm('Close video early? You will not receive your free wallpaper unlock reward.');
+        if (!confirmClose) return;
+      }
+      if (state.rewardTimer) clearInterval(state.rewardTimer);
+      document.getElementById('rewarded-modal').classList.remove('open');
+      if (state.rewardSecondsLeft <= 0) {
+        completeRewardedUnlock();
+      }
+    }
+
+    function completeRewardedUnlock() {
+      if (state.rewardSecondsLeft > 0) return;
+      if (state.rewardTimer) clearInterval(state.rewardTimer);
+      document.getElementById('rewarded-modal').classList.remove('open');
+      state.unlockedWallpapers[state.activeWallpaperId] = true;
+      state.rewardsUnlocked += 1;
+      updateTelemetryUI();
+      renderApp();
+    }
+
+    function toggleMuteAd() {
+      state.adMuted = !state.adMuted;
+      document.getElementById('mute-ad-btn').innerHTML = state.adMuted ? '<i class="icon-volume-x"></i>' : '<i class="icon-volume-2"></i>';
+    }
+
+    function downloadWallpaperFile(wallId) {
+      const w = WALLPAPERS[wallId] || WALLPAPERS.circuit;
+      const a = document.createElement('a');
+      a.href = w.image;
+      a.download = `Slipstream_${w.title.replace(/\s+/g, '_')}_HD.png`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+    }
+
+    function openUsageSheet(title) {
+      document.getElementById('sheet-wall-title').textContent = title;
+      document.getElementById('usage-sheet-modal').classList.add('open');
+    }
+
+    function closeUsageSheet() {
+      document.getElementById('usage-sheet-modal').classList.remove('open');
+    }
+
+    function shareWallpaper(title) {
+      if (navigator.share) {
+        navigator.share({ title: `Slipstream — ${title}`, text: `Check out the ${title} motorsport wallpaper on Slipstream!` }).catch(() => {});
+      } else {
+        alert(`Share sheet triggered for "${title}"!`);
+      }
+    }
+
+    // ============================================================================
+    // REAL UK ADMOB TELEMETRY ENGINE
+    // ============================================================================
+    function updateTelemetryUI() {
+      const nativeUK_eCPM = state.customNative_eCPM;
+      const rewardedUK_eCPM = state.customRewarded_eCPM;
+
+      const nativeRev = (state.impressions * nativeUK_eCPM) / 1000;
+      const rewardRev = (state.rewardsUnlocked * rewardedUK_eCPM) / 1000;
+      const totalRev = nativeRev + rewardRev;
+
+      const totalAdEvents = state.impressions + state.rewardsUnlocked;
+      const weighted_eCPM = totalAdEvents > 0
+        ? (totalRev / totalAdEvents) * 1000
+        : 0.00; // Zero at start when no ads have fired yet!
+
+      const elViews = document.getElementById('metric-views');
+      const elImpr = document.getElementById('metric-impressions');
+      const elRewards = document.getElementById('metric-rewards');
+      const elEcpm = document.getElementById('metric-ecpm');
+      const elRev = document.getElementById('metric-rev');
+      const elCap = document.getElementById('metric-cap-status');
+
+      if (elViews) elViews.textContent = state.views;
+      if (elImpr) elImpr.textContent = state.impressions;
+      if (elRewards) elRewards.textContent = state.rewardsUnlocked;
+      if (elEcpm) elEcpm.textContent = '£' + weighted_eCPM.toFixed(2);
+      if (elRev) elRev.textContent = '£' + totalRev.toFixed(4);
+
+      if (elCap) {
+        if (state.adCapLimit > 0) {
+          elCap.textContent = `${state.impressions} / ${state.adCapLimit} Cap`;
+          elCap.style.color = state.impressions >= state.adCapLimit ? '#FF3B30' : '#E6AB4B';
+        } else {
+          elCap.textContent = 'Unlimited';
+          elCap.style.color = '#32D74B';
+        }
+      }
+    }
+
+    function resetTelemetry() {
+      state.views = 0;
+      state.impressions = 0;
+      state.rewardsUnlocked = 0;
+      state.unlockedWallpapers = {};
+      updateTelemetryUI();
+      renderApp();
+      console.log('Telemetry reset to 0');
+    }
+
+    function setAdCapLimit(limit) {
+      state.adCapLimit = limit;
+      ['cap-none', 'cap-3', 'cap-5', 'cap-10'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.classList.remove('active-red');
+      });
+      const activeBtn = document.getElementById(limit === 0 ? 'cap-none' : 'cap-' + limit);
+      if (activeBtn) activeBtn.classList.add('active-red');
+      updateTelemetryUI();
+      renderApp();
+    }
+
+    function setTelemetryRate(type, val) {
+      if (type === 'native') {
+        state.customNative_eCPM = parseFloat(val) || 4.50;
+      } else if (type === 'rewarded') {
+        state.customRewarded_eCPM = parseFloat(val) || 18.00;
+      }
+      updateTelemetryUI();
+    }
+
+    // ============================================================================
+    // RENDER DISPATCHER
+    // ============================================================================
+    
+    // Dynamic icon replacement script
+    const SVG_LOOKUP = {'home': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>', 'newspaper': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>', 'trophy': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>', 'flag': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg>', 'grid': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>', 'bell': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>', 'calendar': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>', 'search': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>', 'sliders': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><line x1="1" x2="7" y1="14" y2="14"/><line x1="9" x2="15" y1="8" y2="8"/><line x1="17" x2="23" y1="16" y2="16"/></svg>', 'file-text': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>', 'x': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>', 'arrow-right': '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>', 'chevron-left': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>', 'chevron-right': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>', 'map-pin': '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>', 'external-link': '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>', 'award': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>', 'play-circle': '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>', 'clock': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>', 'sun': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>', 'bookmark': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>', 'user': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>', 'star': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>', 'share-2': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>', 'shield': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>', 'info': '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="16" y2="12"/><line x1="12" x2="12.01" y1="8" y2="8"/></svg>', 'volume-2': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>', 'volume-x': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/></svg>', 'download': '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>', 'wifi': '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></svg>', 'signal': '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h.01"/><path d="M7 20v-4"/><path d="M12 20v-8"/><path d="M17 20V8"/><path d="M22 20V4"/></svg>', 'battery-charging': '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/><path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"/><line x1="11" x2="9" y1="7" y2="13"/><line x1="13" x2="11" y1="11" y2="17"/><line x1="22" x2="22" y1="11" y2="13"/></svg>'};
+
+    function replaceAllIconsWithSVG(root = document) {
+      if (!root) return;
+      root.querySelectorAll('i[class*="icon-"]').forEach(el => {
+        for (const cls of Array.from(el.classList)) {
+          if (cls.startsWith('icon-')) {
+            const iconName = cls.replace('icon-', '');
+            if (SVG_LOOKUP[iconName]) {
+              const span = document.createElement('span');
+              span.className = 'icon-svg-wrapper ' + cls;
+              if (el.getAttribute('style')) span.style.cssText = el.getAttribute('style');
+              span.innerHTML = SVG_LOOKUP[iconName];
+              el.replaceWith(span);
+              break;
+            }
+          }
+        }
+      });
+    }
+
+    function renderApp() {
+      const container = document.getElementById('app-scroll');
+      if (state.screen === 'home') {
+        container.innerHTML = renderHomeScreen();
+      } else if (state.screen === 'news') {
+        container.innerHTML = renderNewsScreen();
+      } else if (state.screen === 'article') {
+        container.innerHTML = renderNewsArticleSubpage();
+      } else if (state.screen === 'more') {
+        container.innerHTML = renderMoreScreen();
+      } else if (state.screen === 'wallpapers') {
+        container.innerHTML = renderWallpapersGallery();
+      } else if (state.screen === 'wall-preview') {
+        container.innerHTML = renderWallpaperPreviewScreen();
+      }
+
+      // Update Nav Tabs
+      const activeNav =
+        state.screen === 'home' ? 'home' :
+        (state.screen === 'news' || state.screen === 'article') ? 'news' :
+        (state.screen === 'more' || state.screen === 'wallpapers' || state.screen === 'wall-preview') ? 'more' : '';
+
+      replaceAllIconsWithSVG(container);
+      replaceAllIconsWithSVG(document);
+
+      ['home', 'news', 'more'].forEach(tab => {
+        const el = document.getElementById('nav-' + tab);
+        if (el) el.classList.toggle('active', tab === activeNav);
+      });
+    }
+
+    // Init on load
+    updateTelemetryUI();
+    renderApp();
+    autoScalePhone();
+  </script>
+</body>
+</html>
